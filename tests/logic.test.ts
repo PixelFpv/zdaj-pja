@@ -127,6 +127,7 @@ describe('question language', () => {
     expect(detectLanguage(q('SELECT 1'))).toBeNull();
     expect(detectLanguage(q('Zaznacz poprawne odpowiedzi:', ['The data is stored in the table', 'What the system has']))).toBe('pl');
     expect(detectLanguage(q('SELECT 1', ['What is the result of this query']))).toBe('en');
+    expect(detectLanguage(q('Co wypisze: System.out.println(!false);', ['true', 'false', '0', 'Błąd kompilacji']))).toBe('pl');
   });
 
   it('tags only English questions and resolves unclear ones by their bank', () => {

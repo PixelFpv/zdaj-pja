@@ -9,7 +9,8 @@ const requests = new Map<string, Promise<unknown>>();
 function fetchJson<T>(path: string): Promise<T> {
   let request = requests.get(path);
   if (!request) {
-    request = fetch(BASE + path).then((r) => {
+    // GitHub Pages lets browsers cache files for 10 minutes; revalidating shows new questions right after a deploy.
+    request = fetch(BASE + path, { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw new Error(`${r.status} ${path}`);
       return r.json();
     });

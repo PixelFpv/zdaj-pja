@@ -100,7 +100,8 @@ export async function storeMaterials(body, root, fetchImpl = fetch) {
  * and say nothing. Words shared by both languages ("a", "i", "to", "do") are left out.
  */
 const POLISH_WORDS = new Set('jest są się nie czy jaki jaka jakie który która które których oraz dla przez jak co na po od ze przy lub ale tak aby jeśli można należy zaznacz poniższych wszystkie tylko'.split(' '));
-const ENGLISH_WORDS = new Set('the of which what following are this that these can will has have was were an does when how true false using should must given'.split(' '));
+// "true" and "false" are left out because they are also Java and SQL literals.
+const ENGLISH_WORDS = new Set('the of which what following are this that these can will has have was were an does when how using should must given'.split(' '));
 const POLISH_LETTERS = /[ąćęłńóśźż]/;
 
 function languageScore(text) {
