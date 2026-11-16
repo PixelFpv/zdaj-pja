@@ -1,0 +1,27 @@
+{
+  "id": "2665",
+  "reason": "Brak treści pytania",
+  "question": "Stereotyp &lt;&lt;include&gt;&gt; oznacza, że:",
+  "answers": [
+    {
+      "answer": "jeden przypadek użycia jest obowiązkową częścią innego",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jeden przypadek użycia jest opcjonalną częścią innego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "aktor może używać przypadków użycia innego aktora",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "aktor może użyć konkretnego przypadku użycia",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

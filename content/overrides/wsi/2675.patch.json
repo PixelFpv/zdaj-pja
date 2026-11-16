@@ -1,0 +1,27 @@
+{
+  "id": "2675",
+  "reason": "Śmieciowy HTML",
+  "question": "Dziedziczenie to:",
+  "answers": [
+    {
+      "answer": "relacja pomiędzy klasami, łącząca klasę bardziej ogólną z bardziej wyspecjalizowaną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ukrycie struktury i implementacji obiektu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "uogólnienie zbioru połączeń pomiędzy obiektami",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "byt lub idea zmapowane na konstrukt programistyczny",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

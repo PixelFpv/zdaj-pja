@@ -12,7 +12,7 @@ import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { categorize, isUsable, MATERIAL_CATS, parsePpjQuestions, tagLanguages } from './lib.mjs';
+import { applyPatches, categorize, isUsable, MATERIAL_CATS, parsePpjQuestions, tagLanguages } from './lib.mjs';
 import { ARCHIVE_NAMES, canonicalCode, PROGRAM, PROGRAM_URL } from './program.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -57,27 +57,17 @@ const write = (rel, value) => {
   writeFileSync(p, JSON.stringify(value));
 };
 
-/** Applies upstream's per-question patches, mirroring its own implodeOverrides step. */
-function applyPatches(subject, patchDir) {
+const LOCAL_OVERRIDES = join(ROOT, 'content', 'overrides');
+
+/** Applies the *.patch.json files in a directory; index.patch.json only renames the subject. */
+function patchFromDir(subject, patchDir, label) {
   if (!existsSync(patchDir)) return subject;
-  const byId = new Map(subject.data.map((q, i) => [String(q.id), i]));
-  const data = [...subject.data];
-  let title = subject.title;
-  for (const file of readdirSync(patchDir).sort()) {
-    const patch = readJson(join(patchDir, file));
-    if (file === 'index.patch.json') {
-      title = patch.title ?? title;
-      continue;
-    }
-    const index = patch.id === undefined || patch.id === null ? undefined : byId.get(String(patch.id));
-    if (index === undefined) {
-      data.push(patch);
-    } else {
-      const old = data[index];
-      data[index] = { ...old, ...patch, id: old.id, comments: [...(old.comments ?? []), ...(patch.comments ?? [])] };
-    }
-  }
-  return { ...subject, title, data };
+  const files = readdirSync(patchDir).filter((f) => f.endsWith('.patch.json')).sort();
+  const index = files.includes('index.patch.json') ? readJson(join(patchDir, 'index.patch.json')) : {};
+  const patches = files.filter((f) => f !== 'index.patch.json').map((f) => readJson(join(patchDir, f)));
+  const { subject: patched, unmatched } = applyPatches(subject, patches);
+  for (const id of unmatched) console.warn(`${label}: patch for question ${id} matches nothing`);
+  return { ...patched, title: index.title ?? patched.title };
 }
 
 function normalizeZdajSe(bankId, q) {
@@ -191,7 +181,9 @@ async function main() {
   for (const page of index.pages) {
     const file = join(dataDir, `${page.id}.json`);
     if (!existsSync(file)) continue;
-    const subject = applyPatches(readJson(file), join(dataDir, 'overrides', 'patches', page.id));
+    // Upstream fixes first, then this repo's own (content/overrides/<bank>), which win on conflicts.
+    const upstream = patchFromDir(readJson(file), join(dataDir, 'overrides', 'patches', page.id), `upstream ${page.id}`);
+    const subject = patchFromDir(upstream, join(LOCAL_OVERRIDES, page.id), `content/overrides/${page.id}`);
     const title = titles.get(page.id) ?? subject.title ?? page.title;
     const questions = subject.data.map((q) => normalizeZdajSe(page.id, q));
     const code = BANK_COURSE[page.id];

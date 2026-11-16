@@ -1,0 +1,27 @@
+{
+  "id": "3256",
+  "reason": "Śmieciowy HTML",
+  "question": "Które z poniższych atrybutów można umieścić w encji Uczeń w modelu relacyjnym? Pamiętaj, że każda encja w modelu relacyjnym musi być w pierwszej postaci normalnej:",
+  "answers": [
+    {
+      "answer": "Przedmioty ucznia",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Data rozpoczęcia nauki",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Data urodzenia",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Oceny ucznia",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

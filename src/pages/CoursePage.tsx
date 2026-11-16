@@ -1,10 +1,10 @@
-import { BookOpenCheck, ClipboardCheck, ExternalLink, Layers, ListChecks, MessageCircleQuestion, PencilLine, Plus, Puzzle, Repeat2, Scale, Trash2, Upload, type LucideIcon } from 'lucide-react';
+import { BookOpenCheck, ClipboardCheck, ExternalLink, Layers, ListChecks, MessageCircleQuestion, Pencil, PencilLine, Plus, Puzzle, Repeat2, Scale, Trash2, Upload, type LucideIcon } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { bankCount, LoadError, Loading, Message, Rich, StudyLanguagePicker, useTitle } from '../components/Common';
+import { bankCount, fixPath, LoadError, Loading, Message, Rich, StudyLanguagePicker, useTitle } from '../components/Common';
 import { useCourse, useCourseCards, useMaterials } from '../data';
 import { useI18n, type Key } from '../i18n';
-import { buildOptions, correctAnswers, filterScope, hasKey, typedAnswer } from '../lib/cards';
+import { buildOptions, canFix, correctAnswers, filterScope, hasKey, typedAnswer } from '../lib/cards';
 import { isOwnMaterial, materialDir, viewUrl } from '../lib/github';
 import { toPlain } from '../lib/rich';
 import { normalizeAnswer } from '../lib/text';
@@ -262,6 +262,7 @@ function QuestionRow({ card, showAnswers }: { card: Card; showAnswers: boolean }
         <select className="mini-select" value={card.scope} aria-label={t('questions.setScope')} onChange={(e) => setScope(card.id, e.target.value as Scope)}>
           {SCOPES.map((s) => <option key={s} value={s}>{t(`scope.${s}`)}</option>)}
         </select>
+        {canFix(card) && <Link className="fix-link" to={fixPath(card)} title={t('fix.linkTitle')}><Pencil size={12} aria-hidden /> {t('fix.link')}</Link>}
       </div>
       <Rich text={card.front} format={card.format} />
       {card.code && <pre className="code">{card.code}</pre>}

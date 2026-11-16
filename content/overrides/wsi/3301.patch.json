@@ -1,0 +1,27 @@
+{
+  "id": "3301",
+  "reason": "Brak zaznaczonej odpowiedzi",
+  "question": "Wskaż cechy charakteryzujące metodyki klasyczne:",
+  "answers": [
+    {
+      "answer": "Nacisk na ciągły kontakt z klientem",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nacisk na dokumentację i staranne projektowanie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Konieczność okresowego przeprojektowania i ponownej implementacji fragmentów systemu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Podział projektu na kolejno wykonywane fazy",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "3183",
+  "reason": "Open Source Data to też etap (OSD → OSINF → OSINT); literówki",
+  "question": "Etapy analizy otwartych źródeł informacji i jej wyniki to:",
+  "answers": [
+    {
+      "answer": "Open Source Secure Data",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Open Source Data",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Open Source Information",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

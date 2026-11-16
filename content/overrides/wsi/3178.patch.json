@@ -1,0 +1,27 @@
+{
+  "id": "3178",
+  "reason": "Literówki",
+  "question": "Do obowiązków Scrum Mastera należą między innymi:",
+  "answers": [
+    {
+      "answer": "Pilnowanie przestrzegania procesów Scrum",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Promowanie poprawy praktyk inżynierskich",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zarządzanie priorytetami zadań",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zapewnienie zysku z przedsięwzięcia",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

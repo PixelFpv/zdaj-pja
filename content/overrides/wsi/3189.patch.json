@@ -1,0 +1,42 @@
+{
+  "id": "3189",
+  "reason": "Rozklejone opcje",
+  "question": "Red Teaming to:",
+  "answers": [
+    {
+      "answer": "Ataki fizyczne",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Ataki socjotechniczne",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Infekowanie stacji roboczych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Używanie Proxmark",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Hipnoza",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Fundacje APT",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Malware",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

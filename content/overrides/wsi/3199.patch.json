@@ -1,0 +1,22 @@
+{
+  "id": "3199",
+  "reason": "Odpowiedź-zapychacz",
+  "question": "Jak zabezpieczysz się przed atakiem hakerskim na pocztę?",
+  "answers": [
+    {
+      "answer": "SPF",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Filtry antyspamowe",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SMTP",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

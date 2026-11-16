@@ -1,0 +1,26 @@
+{
+  "id": "3258",
+  "reason": "Śmieciowy HTML; „Klauzura”",
+  "answers": [
+    {
+      "answer": "Klauzula ORDER BY instrukcji SELECT w języku SQL określa sposób sortowania odczytywanych z bazy wierszy",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Klauzula FROM instrukcji SELECT w języku SQL określa warunki, jakie muszą spełniać odczytywane wiersze",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Klauzula WHERE instrukcji SELECT w języku SQL określa warunki, jakie muszą spełniać odczytywane wiersze",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Klauzula ORDER BY instrukcji SELECT w języku SQL określa tabele, z których będą odczytywane dane",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -58,6 +58,25 @@ Pytania można też dopisać do tych plików ręcznie:
 
 `scope` przyjmuje `all`, `colloquium` lub `exam`. Fiszka zamiast `a` ma pole `back` i pustą listę `a`.
 
+## Poprawianie pytań
+
+Na stronie: przycisk **Popraw** przy pytaniu na liście pytań przedmiotu albo pod odpowiedzią w trybach nauki. Formularz pozwala zmienić treść, odpowiedzi i klucz albo zgłosić pytanie do usunięcia, z krótkim powodem. Wysłanie otwiera zgłoszenie na GitHubie z podglądem „było / jest”. Tak jak przy dodawaniu pytań, zgłoszenia właściciela i współpracowników są stosowane automatycznie (workflow `fix-question.yml`), a pozostałe po nadaniu etykiety `approved`. Poprawić można pytania z zdaj-se i pytania dodane przez stronę. Pytań z PPJ-Quiz i z materiałów nie da się poprawić w ten sposób.
+
+Poprawki pytań dodanych przez stronę zmieniają od razu `content/questions/<przedmiot>.json`. Pytania z zdaj-se są pobierane przy każdym `npm run sync`, więc nie poprawia się ich w `public/data`. Poprawki trafiają do `content/overrides/<bank>/<id>.patch.json`, gdzie `<bank>` to nazwa pliku banku (np. `wsi`, `sbd2015`), a `<id>` to id pytania. Są nakładane po poprawkach z zdaj-se i mają ten sam format:
+
+```json
+{
+  "id": "3252",
+  "reason": "Jednoznaczny identyfikator wiersza to klucz główny, nie obcy",
+  "question": "Nowa treść (opcjonalnie)",
+  "answers": [{ "answer": "Odpowiedź", "correct": true, "isMarkdown": false }]
+}
+```
+
+Podane pola zastępują stare, a `answers` zawsze zastępuje całą listę. `"removed": true` usuwa pytanie (np. zepsuty duplikat), a `reason` to tylko notatka. Jeśli pytanie zniknie z zdaj-se, sync wypisze ostrzeżenie o poprawce, która do niczego nie pasuje.
+
+`npm run audit` (po `npm run sync`) wypisuje podejrzane pytania we wszystkich bankach: bez treści, bez poprawnej odpowiedzi albo ze wszystkimi zaznaczonymi, z zapychaczami („nie pamiętam”), śmieciowym HTML z Worda, sklejonymi lub powtórzonymi odpowiedziami i duplikaty. `npm run audit -- wsi sbd` sprawdza tylko wybrane banki. Część zgłoszeń wymaga oceny, np. pytanie, w którym naprawdę wszystkie odpowiedzi są poprawne.
+
 ## Dodawanie i zatwierdzanie materiałów
 
 Na stronie: **Dodaj materiały**. Formularz otwiera zgłoszenie na GitHubie, do którego przeciąga się pliki. Pliki właściciela i współpracowników trafiają na stronę automatycznie. Cudze zgłoszenia czekają: otwórz plik w zgłoszeniu i nadaj etykietę `approved`, żeby go przyjąć, albo zamknij zgłoszenie, żeby odrzucić.

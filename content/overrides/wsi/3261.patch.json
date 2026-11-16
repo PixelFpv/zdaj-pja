@@ -1,0 +1,26 @@
+{
+  "id": "3261",
+  "reason": "Brak zaznaczonej odpowiedzi",
+  "answers": [
+    {
+      "answer": "Inny sposób oceny wagi zadań",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Większa elastyczność procesu w Kanban niż w Scrum",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Więcej ról w Kanban niż w Scrum",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Inny sposób sterowania płynnością procesu tworzenia oprogramowania",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

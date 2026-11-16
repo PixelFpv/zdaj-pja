@@ -1,0 +1,26 @@
+{
+  "id": "2670",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "KodAlbumu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "AutorzyUtworów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "OpinieSłuchaczy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "TytułyUtworów",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

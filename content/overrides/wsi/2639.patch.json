@@ -1,0 +1,22 @@
+{
+  "id": "2639",
+  "reason": "Odpowiedź-zapychacz",
+  "question": "W architekturze klient-serwer do głównych ról klienta należy:",
+  "answers": [
+    {
+      "answer": "przetwarzanie zapytań SQL",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wstępna walidacja danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zapewnienie wygodnego interfejsu użytkownika",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

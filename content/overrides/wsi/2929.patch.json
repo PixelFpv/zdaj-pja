@@ -1,0 +1,26 @@
+{
+  "id": "2929",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "Instrukcja INSERT języka SQL służy do usunięcia danych z bazy danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Instrukcja INSERT języka SQL służy do modyfikacji danych w bazie danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Instrukcja INSERT języka SQL służy do wstawienia danych do bazy danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Instrukcja INSERT języka SQL służy do odczytania danych z bazy danych",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "3298",
+  "reason": "Brak zaznaczonej odpowiedzi",
+  "question": "Które z poniższych stwierdzeń są prawdziwe w relacyjnym modelu danych?",
+  "answers": [
+    {
+      "answer": "klucz główny to jednoznaczny identyfikator wiersza w tabeli",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w tabeli relacyjnej bazy danych wiersze mogą się powtarzać",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w relacyjnej bazie danych jedyną logiczną strukturą przechowywania danych są tabele",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "klucz obcy to wskaźnik do wiersza w innej tabeli",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

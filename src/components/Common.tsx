@@ -1,5 +1,6 @@
+import { Pencil } from 'lucide-react';
 import { useEffect, useMemo, type ReactNode } from 'react';
-import { backPlain, correctAnswers } from '../lib/cards';
+import { backPlain, canFix, correctAnswers, questionId } from '../lib/cards';
 import { renderRich } from '../lib/rich';
 import { useI18n } from '../i18n';
 import { setStudyLang, useStore } from '../store';
@@ -57,7 +58,18 @@ export function CardFront({ card }: { card: Card }) {
   );
 }
 
-export function CardBack({ card }: { card: Card }) {
+export const fixPath = (card: Card) =>
+  `/c/${encodeURIComponent(card.courseId)}/fix/${encodeURIComponent(card.sourceId)}/${encodeURIComponent(questionId(card))}`;
+
+/** Opens the fix form in a new tab, so a study session in progress is not lost. */
+export function FixLink({ card }: { card: Card }) {
+  const { t } = useI18n();
+  if (!canFix(card)) return null;
+  return <a className="fix-link" href={`#${fixPath(card)}`} target="_blank" rel="noreferrer" title={t('fix.linkTitle')}><Pencil size={12} aria-hidden /> {t('fix.link')}</a>;
+}
+
+/** `fixLink` is off where the back sits inside a button, such as a flip card. */
+export function CardBack({ card, fixLink = true }: { card: Card; fixLink?: boolean }) {
   const { t } = useI18n();
   const correct = correctAnswers(card);
   return (
@@ -79,6 +91,7 @@ export function CardBack({ card }: { card: Card }) {
         </>
       )}
       {card.why && <p className="why">{card.why}</p>}
+      {fixLink && <FixLink card={card} />}
     </>
   );
 }

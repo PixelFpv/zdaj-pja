@@ -1,0 +1,32 @@
+{
+  "id": "3285",
+  "reason": "Rozklejone opcje; śmieciowy HTML",
+  "question": "Funkcje i zalety MTD:",
+  "answers": [
+    {
+      "answer": "Wykrywanie OS exploits, podatności, zmian konfiguracji, urządzeń jailbroken/rooted w sposób wyrafinowany",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zapewnienie analizy podatności/ryzyka dla urządzeń mobilnych/OS, sieci oraz aplikacji",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Realizacja bezpiecznego dostępu do wewnętrznych stron WWW z Internetu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Konfiguracja elementów fizycznego bezpieczeństwa urządzenia (kod blokady, szyfrowanie…)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wykrywanie urządzeń jailbroken/rooted",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

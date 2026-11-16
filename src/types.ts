@@ -80,6 +80,8 @@ export interface Card {
   courseId: string;
   sourceId: string;
   sourceLabel: string;
+  /** Where a bank card comes from; unset for the user's own questions and decks. */
+  origin?: Bank['source'];
   front: string;
   format: Format;
   code?: string;

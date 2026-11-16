@@ -1,0 +1,26 @@
+{
+  "id": "2673",
+  "reason": "Relacja to tabela (zbiór krotek), a nie związek między tabelami",
+  "answers": [
+    {
+      "answer": "reprezentowana w relacyjnej bazie danych jako tabela",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "podzbiorem iloczynu kartezjańskiego",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "związkiem pomiędzy tabelami bazy danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "uporządkowaną listą encji",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

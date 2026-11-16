@@ -1,0 +1,22 @@
+{
+  "id": "3389",
+  "reason": "Brak zaznaczonej odpowiedzi",
+  "question": "Wyzwania związane z mobilnością to:",
+  "answers": [
+    {
+      "answer": "Skala Kardaszowa",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Produktywność",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wybieranie impulsowe",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -247,3 +247,126 @@ export function mergeQuestions(existing, incoming, hash) {
     added,
   };
 }
+
+/**
+ * Applies per-question patches to a zdaj-se subject ({ title, data }), mirroring upstream's implodeOverrides step.
+ * A patch with an id replaces the fields it lists (answers as a whole list); `removed: true` drops the question.
+ * A patch for an unknown id is added as a new question when it has a question and answers, otherwise reported.
+ * Returns the patched subject and the ids of patches that matched nothing.
+ */
+export function applyPatches(subject, patches) {
+  const data = [...subject.data];
+  const byId = new Map(data.map((q, i) => [String(q.id), i]));
+  const removed = new Set();
+  const unmatched = [];
+  for (const patch of patches) {
+    const index = patch.id === undefined || patch.id === null ? undefined : byId.get(String(patch.id));
+    if (index === undefined) {
+      if (patch.question && patch.answers && !patch.removed) data.push(patch);
+      else unmatched.push(String(patch.id));
+    } else if (patch.removed) {
+      removed.add(index);
+    } else {
+      const old = data[index];
+      data[index] = { ...old, ...patch, id: old.id, comments: [...(old.comments ?? []), ...(patch.comments ?? [])] };
+    }
+  }
+  return { subject: { ...subject, data: data.filter((_, i) => !removed.has(i)) }, unmatched };
+}
+
+const PLACEHOLDER = /nie pami[eę]tam|nie znam|co[sś] tam|co[sś] innego|do ustalenia|do weryfikacji|bezsensown|\?\?\?|by[lł]o [lł][aą]cznie|to samo co/i;
+const JUNK_HTML = /Mso\w+|gtx-trans|<table|<colgroup|<o:p>/i;
+// Images count as text, so answers made only of formula pictures stay distinct.
+const plain = (html) => `${html ?? ''}`.replace(/<img[^>]*src="([^"]*)"[^>]*>/gi, ' $1 ').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+
+/** An answer whose HTML holds several non-empty paragraphs or lines is usually several options pasted together. */
+const looksMerged = (a) => `${a.t ?? ''}`.split(/<\/p>|<br\s*\/?>\s*<br\s*\/?>/i).filter((part) => /\p{L}{2}/u.test(plain(part))).length > 1;
+
+/** Flags questions that look broken: no text, no or every answer correct, placeholders, pasted Word HTML, merged or repeated options, duplicates. */
+export function auditQuestions(questions) {
+  const problems = [];
+  const seen = new Map();
+  for (const q of questions) {
+    const flag = (issue) => problems.push({ id: String(q.id), issue });
+    const answers = q.a ?? [];
+    const text = plain(q.q);
+    if (text.replace(/[^\p{L}]/gu, '').length < 5) flag(`no question text: "${text}"`);
+    if (answers.length && !q.back) {
+      const correct = answers.filter((a) => a.c).length;
+      if (!correct) flag('no correct answer');
+      else if (correct === answers.length && answers.length > 3) flag('every answer marked correct');
+    }
+    if ([q.q, ...answers.map((a) => a.t)].some((t) => PLACEHOLDER.test(plain(t)))) flag('placeholder or note instead of content');
+    if ([q.q, ...answers.map((a) => a.t)].some((t) => JUNK_HTML.test(t ?? ''))) flag('pasted Word/HTML junk');
+    if (answers.some(looksMerged)) flag('several options merged into one answer');
+    const texts = answers.map((a) => plain(a.t));
+    if (new Set(texts).size < texts.length) flag('two identical answers');
+    const key = `${text}|${[...texts].sort().join('|')}`;
+    if (seen.has(key)) flag(`duplicate of ${seen.get(key)}`);
+    else seen.set(key, String(q.id));
+  }
+  return problems;
+}
+
+const FORMATS = ['html', 'md', 'text'];
+/** Bank ids may contain Polish letters ("prawne_aspekty_zarządzania") but never dots or slashes. */
+const BANK_ID = /^[\p{L}\p{N}][\p{L}\p{N}_-]{0,63}$/u;
+const QUESTION_ID = /^[\w-]{1,64}$/;
+
+/**
+ * Extracts and validates the JSON block of a "fix question" issue: either a corrected question
+ * ({ bank, id, reason, q, a[], back? }) or a removal ({ bank, id, reason, removed: true }).
+ * Only zdaj-se banks and questions shared through this site can be fixed.
+ */
+export function parseFixIssue(body) {
+  const match = /```json\s*([\s\S]*?)```/.exec(body ?? '');
+  if (!match) throw new Error('No ```json block found in the issue body.');
+  const data = JSON.parse(match[1]);
+  if (!data || typeof data !== 'object') throw new Error('Expected a JSON object.');
+  if (!BANK_ID.test(data.bank ?? '') || /^mined-|^ppj-quiz$/.test(data.bank)) throw new Error('This question bank cannot be fixed here.');
+  if (!QUESTION_ID.test(`${data.id ?? ''}`)) throw new Error('Invalid question id.');
+  if (!isText(data.reason, 1000)) throw new Error('Say what was wrong (reason).');
+  const fix = { bank: data.bank, id: `${data.id}`, reason: data.reason.trim() };
+  if (data.removed === true) return { ...fix, removed: true };
+  if (!isText(data.q)) throw new Error('Missing question text.');
+  if (!FORMATS.includes(data.f)) throw new Error('Invalid question format.');
+  if (!optionalText(data.back)) throw new Error('Invalid back side.');
+  const answers = data.a ?? [];
+  if (!Array.isArray(answers) || answers.length > LIMITS.answers) throw new Error('Invalid answers.');
+  if (answers.some((a) => !isText(a?.t) || typeof a.c !== 'boolean' || !FORMATS.includes(a.f))) throw new Error('Invalid answer.');
+  if (!data.back && (answers.length < 2 || !answers.some((a) => a.c))) throw new Error('Give at least two answers and mark a correct one.');
+  return {
+    ...fix,
+    q: data.q.trim(),
+    f: data.f,
+    a: answers.map((a) => ({ t: a.t.trim(), c: a.c, f: a.f })),
+    ...(data.back ? { back: data.back.trim() } : {}),
+  };
+}
+
+/** Turns a fix of a zdaj-se question into a content/overrides patch, on top of an earlier patch for it. */
+export function fixToPatch(fix, existing, issue) {
+  const base = { id: fix.id, reason: fix.reason, ...(issue ? { issue } : {}) };
+  if (fix.removed) return { ...base, removed: true };
+  const { removed, ...earlier } = existing ?? {};
+  return {
+    ...earlier,
+    ...base,
+    question: fix.q,
+    isMarkdown: fix.f === 'md',
+    answers: fix.a.map((a) => ({ answer: a.t, correct: a.c, isMarkdown: a.f === 'md' })),
+  };
+}
+
+/** Applies a fix to a content/questions file. The id stays, so progress on the question is kept. */
+export function applyCommunityFix(file, fix) {
+  const index = (file?.questions ?? []).findIndex((q) => q.id === fix.id);
+  if (index < 0) throw new Error(`Question ${fix.id} is not in this course.`);
+  const questions = [...file.questions];
+  if (fix.removed) questions.splice(index, 1);
+  else {
+    const { back, ...old } = questions[index];
+    questions[index] = { ...old, q: fix.q, f: fix.f, a: fix.a, ...(fix.back ? { back: fix.back } : {}) };
+  }
+  return { ...file, questions };
+}

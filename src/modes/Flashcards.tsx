@@ -66,7 +66,7 @@ export function Flashcards({ pool, backTo }: ModeProps) {
       <button type="button" className={`flip ${flipped ? 'flipped' : ''}`} onClick={() => setFlipped(!flipped)} aria-label={t('flash.flip')}>
         <span className="flip-inner">
           <span className="flip-face front"><span className="flip-content"><CardFront card={card} /></span></span>
-          <span className="flip-face back"><span className="flip-content"><CardBack card={card} /></span></span>
+          <span className="flip-face back"><span className="flip-content"><CardBack card={card} fixLink={false} /></span></span>
         </span>
       </button>
       <p className="hint">{t('flash.hint')}</p>

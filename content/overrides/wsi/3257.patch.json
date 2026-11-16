@@ -1,0 +1,27 @@
+{
+  "id": "3257",
+  "reason": "Śmieciowy HTML",
+  "question": "Zaznacz prawidłowe odpowiedzi:",
+  "answers": [
+    {
+      "answer": "FALSE AND NULL = FALSE",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "TRUE OR NULL = NULL",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "NOT NULL = TRUE",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "NOT NULL = NULL",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

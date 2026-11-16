@@ -1,0 +1,57 @@
+{
+  "id": "3188",
+  "reason": "Rozklejone opcje",
+  "question": "White hats:",
+  "answers": [
+    {
+      "answer": "Blue Team members",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Pentesters",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Red Team members",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Researchers",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Hardware Engineers (security tools)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Software Engineers",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Black Team members",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Rubber Ducky",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Ninja Team",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "P4 members",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

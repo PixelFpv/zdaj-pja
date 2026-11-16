@@ -1,0 +1,22 @@
+{
+  "id": "3198",
+  "reason": "Odpowiedź-zapychacz",
+  "question": "Arsenał broni do walki z fałszowaniem wiadomości:",
+  "answers": [
+    {
+      "answer": "SPF",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DKIM",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DMARC",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

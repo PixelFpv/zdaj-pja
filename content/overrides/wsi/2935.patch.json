@@ -1,0 +1,27 @@
+{
+  "id": "2935",
+  "reason": "Przypadek użycia reprezentuje pojedynczą funkcjonalność z wartością biznesową",
+  "question": "Z poniższej listy wybierz własności charakteryzujące przypadki użycia:",
+  "answers": [
+    {
+      "answer": "Może być wykorzystywany przez dokładnie jednego Aktora",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Reprezentuje pojedynczą funkcjonalność systemu posiadającą wartość biznesową",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Interakcja w ramach przypadku użycia może przebiegać na wiele różnych sposobów",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może być wykorzystany przez dowolną liczbę Aktorów",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

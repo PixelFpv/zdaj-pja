@@ -1,0 +1,31 @@
+{
+  "id": "3387",
+  "reason": "Brak zaznaczonej odpowiedzi; rozklejone opcje",
+  "answers": [
+    {
+      "answer": "MAM (Mobile Application Management)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "EuroM.I.N.D. (European Monitoring Investigation and Enforcement Division)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "MCD (Mobile Content Defense)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "MDM (Mobile Device Management)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "A.R.M.O.R. (Altered, Rebuild Mobility and Operational Response Application)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

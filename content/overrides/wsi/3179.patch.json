@@ -1,0 +1,26 @@
+{
+  "id": "3179",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "PESEL",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "NumeryWszystkichGrup",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DataUrodzenia",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "PrzedmiotyStudenta",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

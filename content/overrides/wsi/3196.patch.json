@@ -1,0 +1,22 @@
+{
+  "id": "3196",
+  "reason": "Odpowiedź-zapychacz",
+  "question": "Role pentestera:",
+  "answers": [
+    {
+      "answer": "Eksploitacja",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Post-eksploitacja",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Eskalacja uprawnień",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

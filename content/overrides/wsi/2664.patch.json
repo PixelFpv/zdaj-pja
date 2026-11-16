@@ -1,0 +1,27 @@
+{
+  "id": "2664",
+  "reason": "Brak treści pytania",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące kopii zapasowych baz danych:",
+  "answers": [
+    {
+      "answer": "kopia pełna zawiera wszystkie dane bazy danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kopia różnicowa zawiera zmiany dokonane po ostatniej kopii pełnej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kopia przyrostowa zawsze zawiera wszystkie zmiany dokonane po ostatniej kopii pełnej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kopia różnicowa zawiera tylko zmiany dokonane po ostatniej kopii różnicowej",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

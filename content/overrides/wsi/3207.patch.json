@@ -1,0 +1,22 @@
+{
+  "id": "3207",
+  "reason": "Dwie identyczne odpowiedzi",
+  "question": "Które z poniższych stwierdzeń są prawdziwe:",
+  "answers": [
+    {
+      "answer": "Klauzula WHERE instrukcji SELECT w języku SQL określa warunki, jakie muszą spełniać odczytywane wiersze",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Klauzula ORDER BY instrukcji SELECT w języku SQL określa warunki, jakie muszą spełniać odczytywane wiersze",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Klauzula WHERE instrukcji SELECT w języku SQL określa sposób sortowania odczytywanych z bazy wierszy",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

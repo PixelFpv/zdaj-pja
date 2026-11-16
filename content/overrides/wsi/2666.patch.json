@@ -1,0 +1,27 @@
+{
+  "id": "2666",
+  "reason": "Brak treści pytania",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące architektury klient-serwer:",
+  "answers": [
+    {
+      "answer": "Klientem może być przeglądarka internetowa",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Większość danych przechowywana i przetwarzana jest po stronie klienta",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Klientem może być dedykowana aplikacja stworzona w jakimś języku programowania",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Serwer ma zawsze przypisanego dokładnie jednego klienta",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

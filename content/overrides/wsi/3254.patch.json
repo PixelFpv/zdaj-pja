@@ -1,0 +1,31 @@
+{
+  "id": "3254",
+  "reason": "Rozklejone opcje; literówka",
+  "answers": [
+    {
+      "answer": "Dystrybucja informacji na temat nowych rodzajów niebezpiecznego oprogramowania i oznak jego obecności",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wyłączanie komputerów po pracy",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Test oprogramowania na obecność niebezpiecznego kodu przed instalacją",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zdefiniowanie oznak wskazujących na prawdopodobną obecność niebezpiecznego oprogramowania",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zakup oprogramowania tylko ze sprawdzonych źródeł",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

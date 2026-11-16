@@ -1,0 +1,22 @@
+{
+  "id": "3200",
+  "reason": "Zapychacze w odpowiedziach; zduplikowana opcja",
+  "question": "Wymagania: uczeń należy do jednej klasy, jedna klasa ma wielu uczniów. Jak zdefiniować tabele w modelu relacyjnym?",
+  "answers": [
+    {
+      "answer": "Tabela Uczen: idUcznia, imię, nazwisko<br>Tabela Klasa: idKlasy, PoziomKlasy<br>Tabela pośrednicząca: idKlasy, idUcznia",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Tabela Uczen: idUcznia, imię, nazwisko<br>Tabela Klasa: idKlasy, PoziomKlasy, idUcznia",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Tabela Uczen: idUcznia, imię, nazwisko, idKlasy<br>Tabela Klasa: idKlasy, PoziomKlasy",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

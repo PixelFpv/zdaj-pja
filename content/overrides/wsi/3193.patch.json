@@ -1,0 +1,26 @@
+{
+  "id": "3193",
+  "reason": "Śmieciowy HTML; literówka",
+  "answers": [
+    {
+      "answer": "Szukamy błędów w kodzie bez uruchamiania go",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Testujemy system bez znajomości kodu źródłowego",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wprowadzamy losowe błędy do systemu i sprawdzamy, czy działa tak samo",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Testujemy system, posiłkując się znajomością kodu",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -41,6 +41,9 @@ function useJson<T>(path: string | null): Loaded<T> {
   return result.path === path ? result : { data: null, error: false };
 }
 
+/** One question bank as published, in every language. */
+export const useBank = (bankId: string | null) => useJson<RawQuestion[]>(bankId ? `banks/${encodeURIComponent(bankId)}.json` : null);
+
 export const useCatalog = () => useJson<Catalog>('catalog.json');
 
 export function useCourse(courseId: string | undefined): { course: Course | null; loading: boolean; error: boolean } {

@@ -1,0 +1,32 @@
+{
+  "id": "3264",
+  "reason": "Brak zaznaczonej odpowiedzi; rozklejone opcje; literówki",
+  "question": "Składowe pentestu to:",
+  "answers": [
+    {
+      "answer": "Ustalenie zakresu testu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Post-eksploatacja",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Bug Bounty",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Certyfikacja ISO",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Enumeracja",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

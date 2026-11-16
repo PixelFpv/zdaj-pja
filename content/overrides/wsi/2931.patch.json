@@ -1,0 +1,27 @@
+{
+  "id": "2931",
+  "reason": "Kopia dziennika nie jest „jedynie pomocnicza”; literówki",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące kopii zapasowej dziennika transakcji:",
+  "answers": [
+    {
+      "answer": "Jest bezużyteczna, jeśli nie dysponujemy kopią pełną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Pełni jedynie funkcję pomocniczą i nie należy jej uwzględniać przy planowaniu strategii wykonywania kopii zapasowych baz danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Pozwala na odtwarzanie stanu bazy danych do punktu w czasie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Kopia zapasowa dziennika transakcji zawiera wszystkie wpisy do dziennika od czasu wykonania poprzedniej kopii zapasowej dziennika",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

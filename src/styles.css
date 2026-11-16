@@ -373,3 +373,8 @@ span.rich { display: inline; min-width: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* Small "fix question" link under a question or its answer */
+.fix-link { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); font-size: 0.8rem; text-decoration: underline; }
+.fix-link:hover { color: var(--ink); }
+.question-meta .fix-link { margin-left: auto; }

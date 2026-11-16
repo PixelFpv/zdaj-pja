@@ -1,0 +1,26 @@
+{
+  "id": "3253",
+  "reason": "Aktor reprezentuje kategorię (rolę) użytkowników",
+  "answers": [
+    {
+      "answer": "takie pojęcie nie istnieje",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "reprezentuje kategorię użytkowników o określonych potrzebach i uprawnieniach",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "reprezentuje konkretną osobę",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "może być specjalnym przypadkiem innego Aktora",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

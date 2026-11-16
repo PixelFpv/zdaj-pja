@@ -1,0 +1,21 @@
+{
+  "id": "3195",
+  "reason": "Brak zaznaczonej odpowiedzi",
+  "answers": [
+    {
+      "answer": "Architekt",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Black Team",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Audytor",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

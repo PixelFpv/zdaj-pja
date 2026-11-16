@@ -1,0 +1,27 @@
+{
+  "id": "3444",
+  "reason": "Śmieciowy HTML",
+  "question": "Które z poniższych elementów powinno zawierać minimalne user story w Scrum?",
+  "answers": [
+    {
+      "answer": "wskazanie użytkownika, opis funkcjonalności",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wskazanie użytkownika, opis funkcjonalności, wartość biznesowa",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wskazanie użytkownika, wartość biznesowa",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wskazanie użytkownika, opis funkcjonalności, oszacowanie rozmiaru",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

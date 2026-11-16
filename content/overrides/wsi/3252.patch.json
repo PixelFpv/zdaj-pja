@@ -1,0 +1,26 @@
+{
+  "id": "3252",
+  "reason": "Jednoznaczny identyfikator wiersza to klucz główny, nie obcy (por. 3298)",
+  "answers": [
+    {
+      "answer": "klucz główny to jednoznaczny identyfikator wiersza w tabeli",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w tabeli relacyjnej bazy danych wiersze mogą się powtarzać",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "klucz główny w tabeli może być tylko jeden",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kluczy obcych w tabeli może być kilka",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

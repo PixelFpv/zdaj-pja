@@ -1,0 +1,32 @@
+{
+  "id": "3263",
+  "reason": "Brak zaznaczonej odpowiedzi; rozklejone opcje",
+  "question": "Narzędzia Red Team to:",
+  "answers": [
+    {
+      "answer": "USBSpear",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Proxmark",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Omega 13",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "USB Ninja",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "CTF",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2739",
+  "reason": "Podpowiedź w treści odpowiedzi",
+  "answers": [
+    {
+      "answer": "łatwiejsza konserwacja systemu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "brak konieczności instalacji oprogramowania po stronie klienta",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wygodniejsza i szybsza praca z dużymi ilościami danych",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2640",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "Scrum Master",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Product Owner",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "cały zespół",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zamawiający",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -2,13 +2,14 @@ import type { Answer, Bank, Card, Deck, Format, RawQuestion, Scope } from '../ty
 import { shuffle } from './text';
 import { toPlain } from './rich';
 
-export function questionToCard(q: RawQuestion, courseId: string, sourceId: string, sourceLabel: string, scope: Scope, overrides: Record<string, Scope>): Card {
+export function questionToCard(q: RawQuestion, courseId: string, sourceId: string, sourceLabel: string, scope: Scope, overrides: Record<string, Scope>, origin?: Bank['source']): Card {
   const id = `${sourceId}:${q.id}`;
   return {
     id,
     courseId,
     sourceId,
     sourceLabel,
+    origin,
     front: q.q,
     format: q.f,
     code: q.code,
@@ -23,7 +24,7 @@ export function questionToCard(q: RawQuestion, courseId: string, sourceId: strin
 }
 
 export const bankCards = (bank: Bank, courseId: string, questions: RawQuestion[], overrides: Record<string, Scope>) =>
-  questions.map((q) => questionToCard(q, courseId, bank.id, bank.title, bank.scope, overrides));
+  questions.map((q) => questionToCard(q, courseId, bank.id, bank.title, bank.scope, overrides, bank.source));
 
 export function deckCards(deck: Deck, overrides: Record<string, Scope>): Card[] {
   const sourceId = `deck-${deck.id}`;
@@ -44,6 +45,12 @@ export function deckCards(deck: Deck, overrides: Record<string, Scope>): Card[] 
     };
   });
 }
+
+/** zdaj-se questions and questions shared through this site can be corrected through a GitHub issue. */
+export const canFix = (card: Card) => card.origin === 'zdajse' || card.origin === 'community';
+
+/** The question's id inside its bank. */
+export const questionId = (card: Card) => card.id.slice(card.sourceId.length + 1);
 
 export const correctAnswers = (card: Card) => card.answers.filter((a) => a.c);
 export const hasKey = (card: Card) => correctAnswers(card).length > 0 || !!card.back?.trim();

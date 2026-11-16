@@ -1,0 +1,27 @@
+{
+  "id": "2671",
+  "reason": "Śmieciowy HTML; literówki",
+  "question": "Testy jednostkowe to testy:",
+  "answers": [
+    {
+      "answer": "Sprawdzające wynik otrzymany z oczekiwanym",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W przypadku programów w językach obiektowych – testujemy metody klas",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Testujące najmniejsze elementy systemu (np. pojedyncze metody)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Polegające na wprowadzaniu losowych danych do systemu",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

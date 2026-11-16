@@ -1,0 +1,31 @@
+{
+  "id": "3269",
+  "reason": "Rozklejone opcje",
+  "answers": [
+    {
+      "answer": "Bulk phishing",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Harpoon phishing",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Spear phishing",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Clone phishing",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Whaling",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

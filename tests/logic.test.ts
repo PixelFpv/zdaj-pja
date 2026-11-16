@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { publishLink } from '../src/lib/github';
-import { categorize, detectLanguage, loadIssueQuestions, mergeQuestions, parseIssueBody, parseMaterialIssue, parsePpjQuestions, safeMaterialName, storeMaterials, tagLanguages } from '../scripts/lib.mjs';
+import { applyCommunityFix, applyPatches, auditQuestions, categorize, fixToPatch, parseFixIssue, detectLanguage, loadIssueQuestions, mergeQuestions, parseIssueBody, parseMaterialIssue, parsePpjQuestions, safeMaterialName, storeMaterials, tagLanguages } from '../scripts/lib.mjs';
 import { trackedPath } from '../src/lib/analytics';
 import { looksLikeUtf8 } from '../src/lib/extract';
 import { generateCards } from '../src/lib/generate';
@@ -251,5 +251,92 @@ describe('issue intake', () => {
     const second = mergeQuestions(first.file, incoming, hash);
     expect(second.added).toBe(0);
     expect(second.file.questions).toHaveLength(1);
+  });
+});
+
+describe('question patches', () => {
+  const subject = {
+    title: 'WSI',
+    data: [
+      { id: 1, question: 'Stare', answers: [{ answer: 'a', correct: false }], comments: [{ comment: 'x' }] },
+      { id: 2, question: 'Duplikat', answers: [] },
+    ],
+  };
+
+  it('replaces listed fields, removes questions and reports unknown ids', () => {
+    const { subject: out, unmatched } = applyPatches(subject, [
+      { id: '1', answers: [{ answer: 'a', correct: true }] },
+      { id: 2, removed: true },
+      { id: 99, reason: 'gone upstream' },
+      { id: 100, question: 'Nowe', answers: [{ answer: 'b', correct: true }] },
+    ]);
+    expect(out.data.map((q) => q.id)).toEqual([1, 100]);
+    expect(out.data[0]).toMatchObject({ question: 'Stare', answers: [{ answer: 'a', correct: true }], comments: [{ comment: 'x' }] });
+    expect(unmatched).toEqual(['99']);
+    expect(subject.data).toHaveLength(2);
+  });
+});
+
+describe('bank audit', () => {
+  const a = (t: string, c = false) => ({ t, c, f: 'html' as const });
+  const issues = (questions: object[]) => auditQuestions(questions).map((p: { issue: string }) => p.issue);
+
+  it('flags broken questions', () => {
+    expect(issues([{ id: '1', q: '- (8)', a: [a('x', true)] }])[0]).toMatch(/no question text/);
+    expect(issues([{ id: '1', q: 'Które są poprawne?', a: [a('x'), a('y')] }])).toEqual(['no correct answer']);
+    expect(issues([{ id: '1', q: 'Które są poprawne?', a: [a('x', true), a('(nie pamiętam czwartej)')] }])).toEqual(['placeholder or note instead of content']);
+    expect(issues([{ id: '1', q: 'Które są poprawne?', a: [a('poufność<p></p>\n<p>dostępność</p>', true), a('y')] }])).toEqual(['several options merged into one answer']);
+    expect(issues([{ id: '1', q: 'Które są poprawne?', a: [a('x', true), a('X')] }])).toEqual(['two identical answers']);
+  });
+
+  it('leaves clean questions, image answers and trailing empty paragraphs alone', () => {
+    expect(issues([
+      { id: '1', q: 'Które są poprawne?', a: [a('<img src="a.gif">', true), a('<img src="b.gif">')] },
+      { id: '2', q: 'Testy BlackBox to testy:', a: [a('Bez znajomości kodu<p></p>\n<p>&nbsp;</p>', true), a('Z kodem')] },
+    ])).toEqual([]);
+  });
+
+  it('flags repeated questions', () => {
+    const q = { q: 'Kto ustala priorytety?', a: [a('PO', true), a('SM')] };
+    expect(issues([{ id: '1', ...q }, { id: '2', ...q }])).toEqual(['duplicate of 1']);
+  });
+});
+
+describe('question fixes', () => {
+  const issue = (data: object) => `<!-- zdaj-pja:fix-question -->\nsummary\n\n\`\`\`json\n${JSON.stringify(data)}\n\`\`\`\n`;
+  const answers = [{ t: 'klucz główny', c: true, f: 'html' }, { t: 'klucz obcy', c: false, f: 'html' }];
+
+  it('accepts a corrected question and a removal', () => {
+    expect(parseFixIssue(issue({ bank: 'wsi', id: '3252', reason: ' zły klucz ', q: ' Pytanie ', f: 'html', a: answers })))
+      .toEqual({ bank: 'wsi', id: '3252', reason: 'zły klucz', q: 'Pytanie', f: 'html', a: answers });
+    expect(parseFixIssue(issue({ bank: 'prawne_aspekty_zarządzania', id: 7, reason: 'duplikat', removed: true })))
+      .toEqual({ bank: 'prawne_aspekty_zarządzania', id: '7', reason: 'duplikat', removed: true });
+  });
+
+  it('rejects unsafe or incomplete fixes', () => {
+    const ok = { bank: 'wsi', id: '1', reason: 'x', q: 'Q', f: 'html', a: answers };
+    expect(() => parseFixIssue(issue({ ...ok, bank: '../scripts' }))).toThrow(/cannot be fixed/);
+    expect(() => parseFixIssue(issue({ ...ok, bank: 'mined-wsi' }))).toThrow(/cannot be fixed/);
+    expect(() => parseFixIssue(issue({ ...ok, id: '../../x' }))).toThrow(/question id/);
+    expect(() => parseFixIssue(issue({ ...ok, reason: ' ' }))).toThrow(/reason/);
+    expect(() => parseFixIssue(issue({ ...ok, a: [answers[1], answers[1]] }))).toThrow(/correct/);
+    expect(() => parseFixIssue(issue({ ...ok, f: 'svg' }))).toThrow(/format/);
+  });
+
+  it('writes a zdaj-se patch on top of an earlier one', () => {
+    const fix = { bank: 'wsi', id: '1', reason: 'r', q: 'Q', f: 'md', a: [{ t: '`a`', c: true, f: 'md' }, { t: 'b', c: false, f: 'html' }] };
+    expect(fixToPatch(fix, { id: '1', removed: true, comments: [] }, 12)).toEqual({
+      id: '1', reason: 'r', issue: 12, comments: [], question: 'Q', isMarkdown: true,
+      answers: [{ answer: '`a`', correct: true, isMarkdown: true }, { answer: 'b', correct: false, isMarkdown: false }],
+    });
+    expect(fixToPatch({ bank: 'wsi', id: '1', reason: 'dup', removed: true }, { question: 'Q' }, 3)).toEqual({ id: '1', reason: 'dup', issue: 3, removed: true });
+  });
+
+  it('changes or removes a shared question in place', () => {
+    const file = { courseId: 'wsi', questions: [{ id: 'a', q: 'Old', f: 'md', scope: 'exam', a: [] , back: 'b' }, { id: 'b', q: 'Keep', f: 'md', a: [] }] };
+    const fixed = applyCommunityFix(file, { bank: 'community-wsi', id: 'a', reason: 'r', q: 'New', f: 'md', a: answers });
+    expect(fixed.questions[0]).toEqual({ id: 'a', q: 'New', f: 'md', scope: 'exam', a: answers });
+    expect(applyCommunityFix(file, { bank: 'community-wsi', id: 'a', reason: 'r', removed: true }).questions.map((q: { id: string }) => q.id)).toEqual(['b']);
+    expect(() => applyCommunityFix(file, { bank: 'community-wsi', id: 'zzz', reason: 'r', removed: true })).toThrow(/not in this course/);
   });
 });

@@ -1,0 +1,27 @@
+{
+  "id": "2674",
+  "reason": "Śmieciowy HTML; literówki",
+  "question": "Stereotyp &lt;&lt;extend&gt;&gt; oznacza, że:",
+  "answers": [
+    {
+      "answer": "Aktor może używać przypadków użycia innego aktora",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Aktor może użyć konkretnego przypadku użycia",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeden przypadek użycia jest obowiązkową częścią innego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeden przypadek użycia jest opcjonalną częścią innego",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

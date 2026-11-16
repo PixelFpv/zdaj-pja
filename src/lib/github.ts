@@ -1,4 +1,4 @@
-import type { Course, MaterialCat, RawQuestion } from '../types';
+import type { Answer, Course, Format, MaterialCat, RawQuestion } from '../types';
 
 export const REPO: string = import.meta.env.VITE_GITHUB_REPO || 'PixelFpv/zdaj-pja';
 const MATERIALS_REPO = 'bibixx/zdaj-se-pjatk-files';
@@ -67,4 +67,27 @@ export function publishLink(courseId: string, courseName: string, questions: Raw
   const name = `pytania-${courseId}.json`;
   const body = `<!-- zdaj-pja:add-questions -->\n${attachHint.replace('{file}', name)}\n\n`;
   return { url: `${base}&body=${encodeURIComponent(body)}`, file: { name, content: json } };
+}
+
+export interface QuestionFix {
+  bank: string;
+  id: string;
+  reason: string;
+  removed?: boolean;
+  q?: string;
+  f?: Format;
+  a?: Answer[];
+  back?: string;
+}
+
+/**
+ * A prefilled "fix question" issue. The readable summary above the JSON is for whoever approves it;
+ * it is left out when the link would get too long.
+ */
+export function fixIssueUrl(fix: QuestionFix, summary: string) {
+  const title = `[fix] ${fix.bank}#${fix.id}: ${fix.reason.replace(/\s+/g, ' ').slice(0, 60)}`;
+  const json = `\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
+  const base = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=`;
+  const full = `${base}${encodeURIComponent(`<!-- zdaj-pja:fix-question -->\n${summary}\n\n${json}`)}`;
+  return full.length <= MAX_URL ? full : `${base}${encodeURIComponent(`<!-- zdaj-pja:fix-question -->\n${json}`)}`;
 }

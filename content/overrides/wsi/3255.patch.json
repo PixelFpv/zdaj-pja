@@ -1,0 +1,32 @@
+{
+  "id": "3255",
+  "reason": "Rozklejone opcje; literówka",
+  "question": "Zaznacz elementy bezpieczeństwa IT (z wersji sześcioelementowej):",
+  "answers": [
+    {
+      "answer": "poufność",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dostępność",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "czujność",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "autentyczność",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "elastyczność",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}
