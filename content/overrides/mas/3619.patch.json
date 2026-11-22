@@ -1,0 +1,16 @@
+{
+  "id": "3619",
+  "reason": "Użytkownicy biznesowi wolą standardowe rozwiązania GUI",
+  "answers": [
+    {
+      "answer": "TAK",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "NIE",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

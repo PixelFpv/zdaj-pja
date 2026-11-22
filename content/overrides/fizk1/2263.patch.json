@@ -1,0 +1,26 @@
+{
+  "id": "2263",
+  "reason": "Pierwsza prędkość kosmiczna prostopadła do pola daje orbitę kołową",
+  "answers": [
+    {
+      "answer": "hiperboli",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "paraboli",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "okręgu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "elipsie (różnej od okręgu)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

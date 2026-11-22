@@ -1,0 +1,21 @@
+{
+  "id": "3455",
+  "reason": "Brak klucza: w kodzie odwrotnym są dwa zera, a negacja odwraca wszystkie bity",
+  "answers": [
+    {
+      "answer": "jedyną operacją niepowodującą błędu jest dzielenie przez zero",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "istnieją dwie interpretacje zera",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "można zanegować każdą liczbę negując wszystkie bity",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

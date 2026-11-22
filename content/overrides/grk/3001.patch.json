@@ -1,0 +1,31 @@
+{
+  "id": "3001",
+  "reason": "W rzucie ukośnym promienie są równoległe; rzut ortogonalny nie zawsze zachowuje długości",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>w rzucie ukośnym promienie rzutujące przecinają się w jednym punkcie</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span>z punktu widzenia realizmu generowanego obrazu 2D końcowe rozwiązywanie problemu </span></span></p>\n<p>&nbsp;</p>\n<p><span><span><span>widoczności brył&nbsp;</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>bryła widzenia zawiera obiekty, które na pewno będą widoczne na ekranie</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>w rzutowaniu ortogonalnym odległość odcinków zawsze zostaje zachowana</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

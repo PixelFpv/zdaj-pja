@@ -1,0 +1,26 @@
+{
+  "id": "2599",
+  "reason": "Barwy nasycone leżą na obwiedni wykresu chromatyczności CIE",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">&nbsp;w modelu HSV składowa S reprezentuje nasycenie barwy&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w modelu CIE XYZ barwy nasycone znajdują się na obwiedni wykresu chrominacji we współrzędnych XY&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">&nbsp;w modelu barw HLS barwa biała leży na powierzchni bocznej ostrosłupa&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w modelu RGB przy reprezentacji barwy za pomocą 24 bitów barwa czarna ma współrzędne (255, 255, 255)&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

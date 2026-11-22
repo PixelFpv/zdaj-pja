@@ -1,0 +1,28 @@
+{
+  "id": "3048",
+  "reason": "Plusy zamiast spacji w treści",
+  "answers": [
+    {
+      "answer": "Zaimplementowano wyłącznie po stronie przeglądarki klienta",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wspiera rekurencyjne wywoływanie wzorców",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Umożliwia przetwarzanie dowolnych dokumentów HTML",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Działa wyłącznie po stronie serwera",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ],
+  "question": "Język XSLT:",
+  "isMarkdown": false
+}

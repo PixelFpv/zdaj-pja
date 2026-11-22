@@ -1,0 +1,26 @@
+{
+  "id": "2994",
+  "reason": "Brak klucza: wszystkie zdania są fałszywe (z-bufor pamięta najbliższy punkt)",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>metoda badania normalnych do ścian obiektów jest uniwersalną metodą rozwiązywania problemu przesłaniania</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>w metodzie z-bufora konieczne jest sortowanie wielokątów</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>w metodzie z-bufora przy wyznaczaniu barwy piksela o współrzędnych x,y zawsze pamięta się współrzędną z ostatnio analizowanego punktu o współrzędnych x,y,z</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3470",
+  "reason": "Identyfikator w cudzysłowie (\"alamakota\") jest poprawny w PL/SQL (por. sbd2015 2508)",
+  "answers": [
+    {
+      "answer": "\"alamakota\"",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Lala ma psa",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT5",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "V_SELECT",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

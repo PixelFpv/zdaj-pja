@@ -1,0 +1,21 @@
+{
+  "id": "2356",
+  "reason": "1 C = 1 A·s, a nie A/s",
+  "answers": [
+    {
+      "answer": "1 Volt [V]",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 Coulomb [C]",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 Amper na 1 sekundę [A/s]",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2630",
+  "reason": "Brak klucza: DHCP",
+  "answers": [
+    {
+      "answer": "<span>DNS&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>DHCP</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>SNMP</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>DHCM&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

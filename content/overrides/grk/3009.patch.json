@@ -1,0 +1,26 @@
+{
+  "id": "3009",
+  "reason": "Przy filtrowaniu barwa piksela zależy od wielu tekseli",
+  "answers": [
+    {
+      "answer": "<p><span><span>przy odwzorowywaniu tekstury na złożony obiekt czasami stosuje się odwzorowanie na </span></span></p>\n<p>&nbsp;</p>\n<p><span><span><span>pośrednią powierzchnię</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>metoda bump-mapping wprowadza zniekształcenie powierzchni obiektu</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>teksel to odpowiednik piksela na płaszczyźnie</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>przy teksturowaniu barwa piksela zawsze jest określana przez barwę jednego teksel</span><span>a&nbsp;</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

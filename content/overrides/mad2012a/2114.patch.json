@@ -1,0 +1,27 @@
+{
+  "id": "2114",
+  "reason": "Zbędne dopiski w treści i odpowiedziach",
+  "question": "<span>Niech G będzie danym grafem prostym o n wierzchołkach i m krawędziach. Która z własności jest prawdziwa?</span>",
+  "answers": [
+    {
+      "answer": "<span>Jeśli n=m, to G jest spójny.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Jeśli G jest grafem pełnym, to m=n*n.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Jeśli m&gt;n, to między dowolnymi dwoma wierzchołkami istnieje co najmniej jedna droga.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Jeśli m &gt; n, to graf G ma cykl.</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

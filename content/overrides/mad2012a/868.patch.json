@@ -1,0 +1,26 @@
+{
+  "id": "868",
+  "reason": "Brak klucza: wszystkie zdania są fałszywe",
+  "answers": [
+    {
+      "answer": "$\\{a, c\\}\\subseteq A\\times A$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$\\{a, b\\}\\in A\\times A$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$\\{a, c\\}\\in A$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

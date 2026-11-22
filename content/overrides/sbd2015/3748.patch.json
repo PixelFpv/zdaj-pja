@@ -1,0 +1,26 @@
+{
+  "id": "3748",
+  "reason": "Powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "<p><span>napisowych o stałej długości n znaków</span></p>\n<div><span><br></span></div>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "napisowych o zmiennej długości do n znaków",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>liczby całkowitej o max. długości n cyfr</span></p>\n<div><span><br></span></div>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>nie jest prawidłowym typem danych wg standardu języka SQL</span></p>\n<div><span><br></span></div>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

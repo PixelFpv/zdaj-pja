@@ -1,0 +1,27 @@
+{
+  "id": "2827",
+  "reason": "Zgubiony warunek w treści (por. rbd 337)",
+  "question": "Relacja R ma atrybut a. Jaka liczba może być wynikiem wykonania instrukcji SELECT Count(*) FROM R WHERE a<a;",
+  "answers": [
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;zawsze 0&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">zawsze 0</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:3,&quot;3&quot;:1}\" data-sheets-userformat=\"{&quot;2&quot;:577,&quot;3&quot;:{&quot;1&quot;:0},&quot;9&quot;:0,&quot;12&quot;:0}\">1</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;dowolna liczba cau0142kowita&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">dowolna liczba całkowita</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;zawsze tyle jaka jest liczebnou015bu0107 relacji R&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">zawsze tyle jaka jest liczebność relacji R</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

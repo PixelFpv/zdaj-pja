@@ -1,0 +1,26 @@
+{
+  "id": "2752",
+  "reason": "Brak klucza: w kodzie odwrotnym są dwa zera, a negacja odwraca wszystkie bity",
+  "answers": [
+    {
+      "answer": "every number has a non-ambiguous representation",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "to create a reverse value we reverse only the first bit",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "there are more negative values than positive",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

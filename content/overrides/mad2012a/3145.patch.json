@@ -1,0 +1,21 @@
+{
+  "id": "3145",
+  "reason": "Brak klucza (por. 898)",
+  "answers": [
+    {
+      "answer": "Kres górny dowolnego zbioru jest elementem tego zbioru",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "każdy element największy w zbiorze uprządkowanym jest elementem maksymalnym&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W każdym zbiorze uprządkowanym istnieje conajwyżej jeden element maksymalny",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

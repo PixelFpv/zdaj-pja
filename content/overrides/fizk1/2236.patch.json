@@ -1,0 +1,21 @@
+{
+  "id": "2236",
+  "reason": "Krążek obraca się swobodnie, więc moment pędu układu jest zachowany",
+  "answers": [
+    {
+      "answer": "wzrośnie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zmaleje",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pozostanie bez zmian",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

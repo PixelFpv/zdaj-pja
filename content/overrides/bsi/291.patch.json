@@ -1,0 +1,46 @@
+{
+  "id": "291",
+  "reason": "MD5 i Haval to funkcje skrótu, nie algorytmy z kluczem tajnym",
+  "answers": [
+    {
+      "answer": "DES,RC4,MD5,Haval",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "RSA,DES,AES,SHA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ElGamal,RSA,DSA,MD5",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DES,TDES,RC5,RC6",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Haval,Snefru,RSA,SHA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DSA,RSA,ElGamal",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "RC5,RC4,RC6,TDES",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "RC5,RC4,MD5,DSA",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "911",
+  "reason": "To relacja równoważności: zwrotna i przechodnia, ale nie antysymetryczna ({1} r ∅ i ∅ r {1})",
+  "answers": [
+    {
+      "answer": "r jest relacją antysymetryczną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją zwrotną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją przechodnią",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

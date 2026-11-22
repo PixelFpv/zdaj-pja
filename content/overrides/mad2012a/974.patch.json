@@ -1,0 +1,21 @@
+{
+  "id": "974",
+  "reason": "Dla X={a}, a≠∅ mamy a∉P(X), więc przecięcie jest puste",
+  "answers": [
+    {
+      "answer": "2",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1, jeżeli $X=\\{\\o\\}$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "0, jeżeli $X\\ne \\{\\o\\}$",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2303",
+  "reason": "Literówka w treści",
+  "question": "Okres drgań wahadła matematycznego:",
+  "answers": [
+    {
+      "answer": "jest zależny od przyspieszenia grawitacyjnego",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest niezależny od przyspieszenia grawitacyjnego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest niezależny od długości wahadła",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

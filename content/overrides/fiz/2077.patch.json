@@ -1,0 +1,26 @@
+{
+  "id": "2077",
+  "reason": "Samo przejście światła z wody do powietrza nie jest skuteczną metodą polaryzacji",
+  "answers": [
+    {
+      "answer": "Passing light through a Polaroid filter.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Reflection of light off a nonmetallic surface.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Passing light from water to air.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Passing light through a birefringent material such as Calcite.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

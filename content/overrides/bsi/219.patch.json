@@ -1,0 +1,26 @@
+{
+  "id": "219",
+  "reason": "Literówka w adresach IP",
+  "answers": [
+    {
+      "answer": "w programie ETHEREAL ustawić filtr „host 192.168.1.1 and host 192.168.1.2” i na komputerze klienta wydać polecenie ping 10.1.1.1",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w programie ETHEREAL ustawić filtr „host 10.1.1.1 and host 10.1.1.2” i na komputerze klienta wydać polecenie ping 10.1.1.1",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w programie ETHEREAL ustawić filtr „host 192.168.1.1 and host 192.168.1.2” i na komputerze klienta wydać polecenie ping 192.168.1.2",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w programie ETHEREAL ustawić filtr „host 192.168.1.1 and host 192.168.1.2” i na komputerze klienta wydać polecenie ping 192.168.1.1",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

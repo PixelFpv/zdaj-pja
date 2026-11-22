@@ -1,0 +1,21 @@
+{
+  "id": "3454",
+  "reason": "Kopiec systemowy służy do przydzielania i zwalniania pamięci dynamicznej",
+  "answers": [
+    {
+      "answer": "archiwizacja danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "udzielanie odpowiedzi na zapytanie o dostępności segmentu pamięci o żądanej wielkości",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "efektywna rezerwacja i zwalnianie zaalokowanej pamięci dyanmicznej",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

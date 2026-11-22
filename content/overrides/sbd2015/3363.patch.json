@@ -1,0 +1,26 @@
+{
+  "id": "3363",
+  "reason": "Dołączone kolumny (included columns) też realizują strategię tylko indeks (por. 2502)",
+  "answers": [
+    {
+      "answer": "<span id=\"docs-internal-guid-e43797cc-7fff-ca2b-aee2-9e3be266ac23\"><span>polega na tym, że gdy wszystkie kolumny użyte w zapytaniu są zawarte w indeksie, serwer nie musi sięgać do danych.</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-91917056-7fff-20e9-7071-94fd7d5fd1cb\"><span>polega na tym, że istnieje tylko jeden indeks na kluczu głównym tabeli.</span></span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-d886e322-7fff-610c-d305-6c976b691f34\"><span>może być osiągnięta przy pomocy indeksu złożonego (jeden indeks na kilku kolumnach).</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-ae875dd4-7fff-84bc-2296-14d4c99f5277\"><span>może być osiągnięta przy pomocy indeksu z dołączonymi kolumnami (included columns).</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

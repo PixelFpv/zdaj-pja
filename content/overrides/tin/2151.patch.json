@@ -1,0 +1,28 @@
+{
+  "id": "2151",
+  "reason": "Literówka w znaczniku zamykającym (zamówienie) robiła z przykładu niepoprawny XML",
+  "answers": [
+    {
+      "answer": "Zawartość tekstową",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawartość elementową",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawartość mieszaną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dwa atrybuty",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ],
+  "question": "Pokazany niżej element XML \"zamowienie\" posiada:<br><br>\n&lt;zamowienie&gt;<br>\n&lt;klient&gt;Janko Chanowski&lt;/klient&gt;<br>\n&lt;towar&gt;MS Word PL&lt;/towar&gt;<br>\n&lt;/zamowienie&gt;",
+  "isMarkdown": false
+}

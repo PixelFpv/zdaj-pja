@@ -1,0 +1,26 @@
+{
+  "id": "520",
+  "reason": "Zysk brutto = wynik na działalności gospodarczej ± wynik zdarzeń nadzwyczajnych (losowych)",
+  "answers": [
+    {
+      "answer": "Przy obliczeniu zysku brutto przedsiębiorstwa konieczne jest obliczenie marży brutto.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wynik na działalności gospodarczej pomniejszony o obowiązkowe obciążenia podatkowe.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wynik na sprzedaży +/ -  wynik na działalności finansowej.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wynik na działalności gospodarczej +/ - wynik na działalności losowej.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2588",
+  "reason": "Trzeci piksel odcinka (2,1)-(10,5) to (4,2)",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">nachylenie odcinka ma znaczenie&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">przy przejściu do kolejnej kolumny (wiersza) dokonuje się wyboru jednego z dwóch pikseli&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">trzeci piksel odcinka o wierzchołkach (2,1), (10, 5) ma współrzędne (4,2)&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

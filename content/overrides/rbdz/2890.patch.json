@@ -1,0 +1,26 @@
+{
+  "id": "2890",
+  "reason": "Ujednolicone z rbd 463",
+  "answers": [
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;jest uu017cywany przez programistu00f3w aplikacji&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">jest używany przez programistów aplikacji</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;jest uu017cywany przez analityku00f3w&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">jest używany przez analityków</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;abstrahuje od szczegu00f3u0142u00f3w implementacyjnych bazy danych&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">abstrahuje od szczegółów implementacyjnych bazy danych</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;su0142uu017cy do okreu015blenia wymagau0144 uu017cytkowniku00f3w&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">służy do określenia wymagań użytkowników</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

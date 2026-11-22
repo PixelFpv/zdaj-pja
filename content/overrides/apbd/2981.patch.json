@@ -1,0 +1,26 @@
+{
+  "id": "2981",
+  "reason": "CLR wykonuje kod pośredni (MSIL/IL), a nie kod maszynowy",
+  "answers": [
+    {
+      "answer": "Potrafi uruchomić kod napisany w MSIL",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Potrafi uruchomić kod napisany w IL",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jest częścią platformy .NET",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Potrafi uruchomić kod napisany w języku maszynowym",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

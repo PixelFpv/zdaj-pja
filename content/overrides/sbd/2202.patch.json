@@ -1,0 +1,31 @@
+{
+  "id": "2202",
+  "reason": "Kopia dziennika pozwala odtworzyć bazę do punktu w czasie",
+  "answers": [
+    {
+      "answer": "Jest bezużyteczna, jeśli nie odtworzymy wcześniej pełnej kopii zapasowej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Pozwala wyczyścić dziennik transakcji",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawiera zmiany w bazie danych wykonane od ostatniej kopii zapasowej dziennika transakcji",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawiera zmiany w bazie danych wykonane od ostatniej kopii różnicowej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Pozwala na przywrócenie stanu bazy danych do określonego punktu w czasie",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

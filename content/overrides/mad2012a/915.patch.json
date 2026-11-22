@@ -1,0 +1,21 @@
+{
+  "id": "915",
+  "reason": "Relacja X∩Y={1,2,3} jest symetryczna i nie jest przeciwzwrotna ({1,2,3} r {1,2,3})",
+  "answers": [
+    {
+      "answer": "r jest relacją symetryczną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją przeciwzwrotną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją spójną",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

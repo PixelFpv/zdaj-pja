@@ -1,0 +1,26 @@
+{
+  "id": "3090",
+  "reason": "Relacja ≤ jest antysymetryczna",
+  "answers": [
+    {
+      "answer": "symetryczną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "antysymetryczną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "przechodnią",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwrotną",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

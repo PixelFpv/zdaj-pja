@@ -1,0 +1,26 @@
+{
+  "id": "3234",
+  "reason": "Brak klucza: wynik to relacja równoważności, nie musi być pełna",
+  "answers": [
+    {
+      "answer": "relacją pełą",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "relacją spójną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "relacją porządku częściowego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

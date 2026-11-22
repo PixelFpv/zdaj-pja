@@ -1,0 +1,27 @@
+{
+  "id": "2014",
+  "reason": "Zbędny dopisek „Treść pytania” w treści",
+  "question": "A football is kicked into the air at an angle of 45 degrees with the horizontal. At the very top of the ball's path, its velocity is _______.",
+  "answers": [
+    {
+      "answer": "entirely vertical",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "entirely horizontal",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "both vertical and horizontal",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "not enough information given to know",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

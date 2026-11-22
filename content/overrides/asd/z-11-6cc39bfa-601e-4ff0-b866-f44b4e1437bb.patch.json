@@ -1,0 +1,21 @@
+{
+  "id": "z-11-6cc39bfa-601e-4ff0-b866-f44b4e1437bb",
+  "reason": "Brak klucza (por. 3507)",
+  "answers": [
+    {
+      "answer": "zbudować kopiec w czasie liniowo-logarytmicznym",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "z dwóch kopców zrobić jeden w czasie logarytmicznym",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "drzewa lewicowe nie mają nic wspólnego z kopcami",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

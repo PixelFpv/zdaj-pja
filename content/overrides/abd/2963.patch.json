@@ -1,0 +1,27 @@
+{
+  "id": "2963",
+  "reason": "Literówka sample/simple, dopisek w treści",
+  "question": "Jakie rodzaje kopii zapasowych możemy wykorzystywać przy ustawieniu \"recovery model\" na \"simple\" w MS SQL Server?",
+  "answers": [
+    {
+      "answer": "pełną (full)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "różnicową (differential)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dziennika transakcji (transactional log)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nie można wykonywać kopii zapasowych",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

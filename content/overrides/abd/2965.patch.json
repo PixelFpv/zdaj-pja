@@ -1,0 +1,27 @@
+{
+  "id": "2965",
+  "reason": "Brak klucza",
+  "question": "W trybie Windows authentication do serwera MS SQL mogą logować się użytkownicy:",
+  "answers": [
+    {
+      "answer": "z systemu Windows, ale tylko należący do grupy administratorów&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "uwierzytelniani przez SQL Server&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "z Active Directory jeśli komputer należy do domeny&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "z systemu Windows&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

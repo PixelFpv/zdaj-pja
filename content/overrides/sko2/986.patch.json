@@ -1,0 +1,26 @@
+{
+  "id": "986",
+  "reason": "Przesyłanie strumieniowe korzysta z RTP i RTSP, nie tylko z UDP",
+  "answers": [
+    {
+      "answer": "RTP",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "RTSP",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "UDP",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "TCP",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

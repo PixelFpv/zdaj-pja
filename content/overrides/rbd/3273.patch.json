@@ -1,0 +1,26 @@
+{
+  "id": "3273",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "dowolna kolumna",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dowolne wyrażenie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kolumna występująca po GROUP BY",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "stała",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

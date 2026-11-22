@@ -1,0 +1,26 @@
+{
+  "id": "129",
+  "reason": "Brak poprawnej odpowiedzi (por. 3201)",
+  "answers": [
+    {
+      "answer": "10^6 bajtów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2^30 bajtów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2^33 bitów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2^20 bajtów",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2289",
+  "reason": "λ = c·T, nie c/T; odległość między kolejnymi dolinami to długość fali",
+  "answers": [
+    {
+      "answer": "odległość pomiędzy źródłem fali, a odbiornikiem fali",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wielkość dana wzorem 'lambda' = (c / T), gdzie c - prędkość fali, T - okres<br>fali",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "odległość pomiędzy kolejnymi dolinami fali",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

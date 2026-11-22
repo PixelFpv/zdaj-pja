@@ -1,0 +1,26 @@
+{
+  "id": "2111",
+  "reason": "Sklejona opcja",
+  "answers": [
+    {
+      "answer": "reflection and transmission at an angle of 0 degrees",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "refraction at an angle of 41.8 degrees",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "all of the above will occur",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dispersion",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

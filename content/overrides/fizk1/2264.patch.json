@@ -1,0 +1,26 @@
+{
+  "id": "2264",
+  "reason": "Kierunek AB to (1,1,1)/√3, więc Fx = 1/√3 N",
+  "answers": [
+    {
+      "answer": "0 N",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 N",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2^0.5 N",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 / 3^0.5 N",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "173",
+  "reason": "Brak klucza: 1,4 i 8,8 nie mają skończonego rozwinięcia binarnego",
+  "answers": [
+    {
+      "answer": "argumenty reprezentowane są dokładnie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wynik będzie dokładny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nie trzeba będzie zaokrąglać wyniku",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

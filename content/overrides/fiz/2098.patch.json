@@ -1,0 +1,26 @@
+{
+  "id": "2098",
+  "reason": "Załamanie to zmiana kierunku przy przejściu przez granicę ośrodków; odbicie to „bouncing off”",
+  "answers": [
+    {
+      "answer": "passing through a boundary",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "bouncing off a boundary",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "changing speed at a boundary",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "changing direction when crossing a boundary",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

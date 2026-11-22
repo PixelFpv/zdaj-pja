@@ -1,0 +1,26 @@
+{
+  "id": "720",
+  "reason": "Warunki z > i < pomijają pensje równe granicom klasy, więc nie są równoważne BETWEEN; literówki",
+  "answers": [
+    {
+      "answer": "SELECT AVG(sal ) FROM emp, salgrade WHERE grade = 2 AND sal BETWEEN losal AND hisal GROUP BY grade",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT AVG(sal ) FROM emp, salgrade WHERE grade = 2 AND sal &gt; losal AND sal &lt; hisal GROUP BY grade",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT AVG(sal ) FROM emp WHERE  sal &gt; (SELECT losal FROM salgrade WHERE grade = 2) AND sal &lt; (SELECT hisal FROM salgrade WHERE grade = 2)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT AVG(sal ) FROM emp, salgrade WHERE grade = 2 AND sal BETWEEN losal AND hisal ;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

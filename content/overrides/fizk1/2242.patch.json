@@ -1,0 +1,26 @@
+{
+  "id": "2242",
+  "reason": "Ciężar to siła (700 N), 70 kg to masa",
+  "answers": [
+    {
+      "answer": "700 ((kg * m) / s^2)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "0.7 Watt",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "70 kg",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "700 N",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3019",
+  "reason": "Brak klucza: wszystkie zdania są fałszywe",
+  "answers": [
+    {
+      "answer": "Metoda malarska wymaga korzystania z pomocniczego buforu pamięcio pojęmności określonej przez bufor ekranu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Metoda wektora normalnego pozwala eliminować powierzchnie niewidoczne w obiektach typu prostopadłościan z wyciętym w środku otworem",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Metoda z-bufora jest wykorzystywana w grafice 2D",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "3092",
+  "reason": "Dopisek w treści",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące indeksów w MS SQL Server:",
+  "answers": [
+    {
+      "answer": "Indeks pogrupowany lepiej wspiera sortowanie niż niepogrupowany",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może istnieć tylko jeden indeks niepogrupowany na jednej tabeli",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może istnieć tylko jeden indeks pogrupowany na jednej tabeli",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks niepogrupowany układa dane w pliku w kolejności klucza indeksu",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

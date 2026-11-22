@@ -4041,8 +4041,13 @@
       "scope": "colloquium",
       "a": [
         {
-          "t": "4610",
+          "t": "464",
           "c": true,
+          "f": "md"
+        },
+        {
+          "t": "4610",
+          "c": false,
           "f": "md"
         },
         {
@@ -4051,16 +4056,12 @@
           "f": "md"
         },
         {
-          "t": "461",
-          "c": false,
-          "f": "md"
-        },
-        {
           "t": "2410",
           "c": false,
           "f": "md"
         }
-      ]
+      ],
+      "why": "g i h to ta sama tablica; po g[0] = h[2] = 2 ma ona postać {2, 3, 2}, więc wypisze 4, 6 i 4."
     },
     {
       "id": "fdba48b1aa68",

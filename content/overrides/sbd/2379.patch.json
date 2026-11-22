@@ -1,0 +1,26 @@
+{
+  "id": "2379",
+  "reason": "Ujednolicone z 738: FETCH pobiera rekord i przesuwa wskaźnik",
+  "answers": [
+    {
+      "answer": "<span>pobrania zawartości rekordu ze źródła danych</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>usunięcia poprzedniego rekordu</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<table>\n<tbody>\n<tr>\n<td>pobrania zawartości rekordu ze źródła danych i przejścia do następnego rekordu</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>przejścia do następnego rekordu</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "z-08-f59ca72a-d800-4aed-ac28-cf2fdaef847c",
+  "reason": "Ograniczony czas oczekiwania gwarantują odpytywanie i token ring, a nie CSMA/CD z losowym odczekiwaniem",
+  "answers": [
+    {
+      "answer": "odpytywanie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "token ring",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "CSMA/CA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "CSMA/CD",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Ethernet",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "slotted Aloha",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

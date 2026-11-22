@@ -1,0 +1,31 @@
+{
+  "id": "2598",
+  "reason": "Brak klucza: wszystkie zdania są fałszywe (full color to 256 poziomów)",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">w modelu HSV barwa biała leży na powierzchni bocznej ostrosłupa&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w modelu barw RGB w przypadku korzystania z systemu “full color” każda ze składowych jest reprezentowana przez 32 poziomów&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w modelu barw RGB w przypadku korzystania z systemu “full color” każda ze składowych jest reprezentowana przez 512 poziomów&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w modelu CMY odcienie szarości są reprezentowane przez pkt leżące na osi Y&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

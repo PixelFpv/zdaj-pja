@@ -1,0 +1,26 @@
+{
+  "id": "2782",
+  "reason": "Brak poprawnej odpowiedzi (por. 2684)",
+  "answers": [
+    {
+      "answer": "each parameter change of the surface of the disc is irreversible",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "the interference of newly-written bits with the old ones would have caused too much noise (hum?)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "bits are so densely encapsulated that changing one of them would have caused a cascade of further changes",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "the surface of the disc is subjected to irreversible thermal damage",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

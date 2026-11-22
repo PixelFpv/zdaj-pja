@@ -1,0 +1,21 @@
+{
+  "id": "2334",
+  "reason": "Między ładunkami różnoimiennymi potencjał jest zerowy, ale natężenie nie",
+  "answers": [
+    {
+      "answer": "tylko potencjał elektrostatyczny jest równy zeru",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>zarówno potencjał elektrostatyczny jak i natężenie pola elektrostatycznego są równe zeru</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>zarówno potencjał elektrostatyczny jak i natężenie pola elektrostatycznego są różne od zera</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

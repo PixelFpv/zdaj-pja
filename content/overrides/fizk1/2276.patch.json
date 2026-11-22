@@ -1,0 +1,26 @@
+{
+  "id": "2276",
+  "reason": "Prostopadły i ortogonalny do płaszczyzny to to samo",
+  "answers": [
+    {
+      "answer": "wektor równoległy do wektora A",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wektor równoległy do wektora B",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wektor prostopadły do płaszczyzny rozpiętej przez te wektory",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wektor ortogonalny do płaszczyzny rozpiętej przez te wektory",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

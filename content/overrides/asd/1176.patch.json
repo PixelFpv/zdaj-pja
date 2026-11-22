@@ -1,0 +1,21 @@
+{
+  "id": "1176",
+  "reason": "Pesymistyczna złożoność pamięciowa nie musi być nie lepsza od oczekiwanej obliczeniowej (zwykle jest mniejsza)",
+  "answers": [
+    {
+      "answer": "mogą być sobie równe",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pierwsza jest (zawsze) nie lepsza od drugiej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pierwsza jest (zawsze) gorsza od drugiej",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2274",
+  "reason": "W polu centralnym masy punktowej prędkość mniejsza od pierwszej kosmicznej daje elipsę",
+  "answers": [
+    {
+      "answer": "parabola",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "elipsa (różna od okręgu)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "hiperbola",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "okrąg",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

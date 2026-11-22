@@ -1,0 +1,26 @@
+{
+  "id": "3216",
+  "reason": "Brak klucza: wiemy tylko, że któreś nie zdało",
+  "answers": [
+    {
+      "answer": "Jeśli Jan nie zdał to Ola zdała.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jan lub Ola zdali egzamin.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jan i Ola nie zdali egzaminu.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

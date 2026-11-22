@@ -1,0 +1,21 @@
+{
+  "id": "3312",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "<span>mają priorytety</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>stosuje się do obsługi urządzeń zewnętrznych&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>mogą być generowane przez procesor&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2880",
+  "reason": "Interfejs użytkownika wchodzi w skład programu klienta (por. rbd 405)",
+  "answers": [
+    {
+      "answer": "<span data-sheets-value=\"{\" 1\":2,\"2\":\"program=\"\" peu0142niu0105cy=\"\" rolu0119=\"\" serwera=\"\" mou017ce=\"\" stau0107=\"\" siu0119=\"\" klientem=\"\" innego=\"\" serwera\"}\"=\"\" data-sheets-userformat=\"{\" 2\":513,\"3\":{\"1\":0},\"12\":0}\"=\"\">program pełniący rolę serwera może stać się klientem innego serwera</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;interfejs uu017cytkownika wchodzi w sku0142ad programu klienta&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">interfejs użytkownika wchodzi w skład programu klienta</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;serwer po realizacji usu0142ugi staje siu0119 klientem innego serwera&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">serwer po realizacji usługi staje się klientem innego serwera</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;klient i serwer mogu0105 siu0119 znajdowau0107 na ru00f3u017cnych komputerach&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">klient i serwer mogą się znajdować na różnych komputerach</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

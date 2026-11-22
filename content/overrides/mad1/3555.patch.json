@@ -1,0 +1,31 @@
+{
+  "id": "3555",
+  "reason": "f⁻¹({1,2,3}) = {1,2} ∪ [3, ∞) i f⁻¹(N+) = {1,2} ∪ [3, ∞), a nie N+",
+  "answers": [
+    {
+      "answer": "<span>Jeśli f: R -&gt; R, f(x) = min({x,3}), to f^{-1}( {1, 2, 3} ) = N+.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Jeśli f: R -&gt; R, f(x) = min({x,3}), to f^{-1}( {1,2,3} ) = {1, 2, 3}.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Jeśli f: R -&gt; R, f(x) = min({x,3}), to f( {1,2,3} ) = N+.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Jeśli f: R -&gt; R, f(x) = min({x,3}), to f^{-1}(N+) = N+.</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

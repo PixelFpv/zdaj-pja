@@ -1,0 +1,26 @@
+{
+  "id": "711",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "SELECT ename, sal, deptno FROM emp WHERE (sal, deptno) IN (SELECT MIN(sal), deptno FROM emp GROUP BY deptno);",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT ename, deptno, sal FROM emp e WHERE sal = (SELECT MIN(sal)FROM emp WHERE deptno = e. deptno);",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT ename, sal, deptno FROM emp WHERE sal IN (SELECT MIN(sal)FROM emp GROUP BY deptno)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT ename MIN(sal), deptno FROM emp GROUP BY deptno)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

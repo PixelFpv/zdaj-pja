@@ -1,0 +1,26 @@
+{
+  "id": "2787",
+  "reason": "Klucz publiczny do szyfrowania ogłasza odbiorca",
+  "answers": [
+    {
+      "answer": "The sender",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "The sender and the receiver",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "The receiver",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "The router",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

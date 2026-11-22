@@ -1,0 +1,26 @@
+{
+  "id": "3275",
+  "reason": "Brak klucza: oba złączenia są poprawne",
+  "answers": [
+    {
+      "answer": "SELECT Imie, Nazwisko FROM Klienci, Produkty, Zakupy WHERE Klienci.Id_Klienta = Zakupy.Id_Klienta AND Produkty.Id_Produktu = Zakupy.Id_Produktu AND Nazwa = 'Pralka';",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT Imie, Nazwisko FROM Produkty WHERE Nazwa = 'Pralka';",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT Imie, Nazwisko FROM Klienci, Produkty WHERE Nazwa = 'Pralka';",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT Imie, Nazwisko FROM Klienci INNER JOIN Zakupy ON Klienci.Id_Klienta = Zakupy.Id_Klienta INNER JOIN Produkty ON Produkty.Id_Produktu = Zakupy.Id_Produktu WHERE Nazwa = 'Pralka';",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

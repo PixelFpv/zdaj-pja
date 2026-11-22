@@ -1,0 +1,31 @@
+{
+  "id": "1931",
+  "reason": "Port równoległy nie jest zawsze wolniejszy od szeregowego (por. 117)",
+  "answers": [
+    {
+      "answer": "uzywany do podlączenia klawiatury",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nieodpowiedni do pracy z drukarką",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "instalowany we wspólczesnych notebookach",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawsze wolniejszy niż szeregowy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

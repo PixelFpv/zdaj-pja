@@ -1,0 +1,26 @@
+{
+  "id": "262",
+  "reason": "RID 1001 to konto utworzone przez administratora; grupa Users ma SID S-1-5-32-545",
+  "answers": [
+    {
+      "answer": "z grupą USERS",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wbudowanym kontem użytkownika, którego nazwa pierwotna(przed ewentualną zmianą) brzmi ADMINISTRATOR",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wbudowanym kontem użytkownika, którego nazwa pierwotna(przed ewentualną zmianą) brzmi GUEST",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "założonym przez administratora kontem USR",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

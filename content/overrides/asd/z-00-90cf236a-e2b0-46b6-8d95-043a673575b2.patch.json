@@ -1,0 +1,21 @@
+{
+  "id": "z-00-90cf236a-e2b0-46b6-8d95-043a673575b2",
+  "reason": "Brak klucza: MST ma wagę 1+1+1+2+3+4+4=16",
+  "answers": [
+    {
+      "answer": "Suma wag krawędzi tworzących drzewo rozpinające grafu $G$ będące rezultatem działania algorytmu Kruskala jest równa dokładnie $16$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Liczba krawędzi grafu odrzuconych (ze względu na możliwość utworzenia cyklu) w trakcie konstrukcji drzewa rozpinającego, tuż po ustaleniu jego finalnej postaci, jest równa dokładnie $8$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Suma wag krawędzi tworzących drzewo rozpinające grafu  będące rezultatem działania algorytmu Kruskala jest równa dokładnie $18$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

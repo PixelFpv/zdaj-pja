@@ -1,0 +1,21 @@
+{
+  "id": "979",
+  "reason": "Brak klucza: a_n = 2ⁿ − 1",
+  "answers": [
+    {
+      "answer": "$a_n=2^n+1$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$\\forall n &gt; 0: a_n &lt; n$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

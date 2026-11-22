@@ -1,0 +1,21 @@
+{
+  "id": "2344",
+  "reason": "Pusta odpowiedź",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>Power refers to how fast work is done upon an object</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>Powerful people or powerful machines are simply people or machines which always do a lot of work.</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>&nbsp;</p>\n<p><span>If person A and person B do the same job but person B does it faster, then person A does more work but person B has more power.</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

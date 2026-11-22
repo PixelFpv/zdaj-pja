@@ -1,0 +1,22 @@
+{
+  "id": "2553",
+  "reason": "Zbędny dopisek w treści",
+  "question": "<strong>Tabela (relacja) {Klucze - dużymi literami}. Dany schemat relacyjny Książka (NAZWISKO_AUTORA, TYTUŁ, Imie_Autora, Kategoria) z zależnościami funkcyjnymi F = { Nazwisko_Autora -&gt; Imie_Autora Nazwisko_Autora, Tytuł -&gt; Kategoria } jest w:</strong>",
+  "answers": [
+    {
+      "answer": "<p><span>drugiej postaci normalnej</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>trzeciej postaci normalnej</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span>pierwszej postaci normalnej</span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

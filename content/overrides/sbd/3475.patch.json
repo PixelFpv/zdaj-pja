@@ -1,0 +1,26 @@
+{
+  "id": "3475",
+  "reason": "INT jest poprawnym typem PL/SQL (podtyp NUMBER), a pierwsza deklaracja jest poprawna",
+  "answers": [
+    {
+      "answer": "DECLARE<br>&nbsp; &nbsp; v_ala Varchar2(10);<br>&nbsp; &nbsp; v_ile Int; v_data Date;<br>BEGIN<p></p>\n<p>...</p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DECLARE v_ile INT:=0;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DECLARE v_ile sal%TYPE;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DECLARE v_ile emp.sal%TYPE;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

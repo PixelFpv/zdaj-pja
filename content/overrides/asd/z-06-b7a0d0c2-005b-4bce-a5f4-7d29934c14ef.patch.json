@@ -1,0 +1,21 @@
+{
+  "id": "z-06-b7a0d0c2-005b-4bce-a5f4-7d29934c14ef",
+  "reason": "Brak klucza: każda kolejka ma najwyżej 3 elementy, po ostatnim przebiegu tablica jest posortowana",
+  "answers": [
+    {
+      "answer": "Maksymalna długość dowolnej kolejki (tj. maksymalna liczba jednocześnie przechowywanych elementów) w trakcie wykonania rozważanego algorytmu jest równa dokładnie $3$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Maksymalna długość dowolnej kolejki (tj. maksymalna liczba jednocześnie przechowywanych elementów) w trakcie wykonania rozważanego algorytmu jest równa dokładnie $5$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Tuż po sortowaniu obiektów względem $3$-ej pozycji składowej (liczonej od prawej do lewej strony), zawartość tablicy $E$ jest następująca: $\\\\{104,110,150,287,384,428,524,552,599,632,723\\\\}$",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

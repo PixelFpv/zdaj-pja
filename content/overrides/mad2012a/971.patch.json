@@ -1,0 +1,26 @@
+{
+  "id": "971",
+  "reason": "Brak klucza: żadna nierówność nie zachodzi zawsze",
+  "answers": [
+    {
+      "answer": "Zawsze zachodzi: $|A|&gt;|f(A)|$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawsze zachodzi: $|f^{-1}(B)|&gt;|B|$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawsze zachodzi: $f(f^{-1}(B))=B$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

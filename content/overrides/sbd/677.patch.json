@@ -1,0 +1,26 @@
+{
+  "id": "677",
+  "reason": "Kod → Poczta to zależność od części klucza {Ulica, Kod}, więc schemat nie jest w 2NF",
+  "answers": [
+    {
+      "answer": "I postać normalna;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "II postać normalna,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "III postać normalna,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "postać normalna Boyce'a-Codda.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

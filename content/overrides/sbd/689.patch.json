@@ -1,0 +1,26 @@
+{
+  "id": "689",
+  "reason": "Lepszy jest schemat z tabelą Osoby (por. to samo pytanie w RBD i RBDZ)",
+  "answers": [
+    {
+      "answer": "Filmy(id_filmu, tytuł, reżyser, gaża_reżysera)<br>Aktorzy(id_aktora, nazwisko,rola, id_filmu, gaża)<br>Scenarzyści(id_scenarzysty, nazwisko, id_filmu, gaża)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Filmy(id_filmu, tytuł, id_reżysera, gaża_reżysera)<br>Osoby(id_osoby, nazwisko)<br>Aktorzy(id_aktora, id_filmu, rola, gaża)<br>Scenarzyści(id_scenarzysty, id_filmu, gaża)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Filmy(id_filmu, tytuł, id_reżysera)<br>Osoby(id_osoby, nazwisko)<br>Zespół(id_osoby, id_filmu, rola, gaża)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zespół(tytuł_filmu, nazwisko_osoby, rola, gaża)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

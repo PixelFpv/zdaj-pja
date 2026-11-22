@@ -1,0 +1,26 @@
+{
+  "id": "2770",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "increases the number of representable values",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "increases the range of representable values",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "increases the precision in the whole range of representability",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

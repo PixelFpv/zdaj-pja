@@ -1,0 +1,21 @@
+{
+  "id": "2797",
+  "reason": "Złożoność pesymistyczną odnosi się do wszystkich danych, a nie do rozkładu ani do algorytmów",
+  "answers": [
+    {
+      "answer": "all possible data",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "specific layout of some random variable",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "all possible to imagine algorithms",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

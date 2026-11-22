@@ -1,0 +1,21 @@
+{
+  "id": "3220",
+  "reason": "Brak klucza: a jest bratem kogoś, więc jest mężczyzną",
+  "answers": [
+    {
+      "answer": "b nie jest płci męskiej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "a≠b",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "a jest płci męskiej",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

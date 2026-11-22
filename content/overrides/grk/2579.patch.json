@@ -1,0 +1,27 @@
+{
+  "id": "2579",
+  "reason": "Zbędna numeracja w treści",
+  "question": "Transformacje geometryczne na płaszczyźnie",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">Trzecia składowa we współrzędnych jednorodnych powinna być równa 1</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">Trzecia składowa we współrzędnych jednorodnych powinna być równa 2&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">&nbsp;przy składaniu transformacji kolejność mnożenia macierzy nie może być dowolna&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">Transformacje geometryczne są wykonywane w odniesieniu do krawędzi figur&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

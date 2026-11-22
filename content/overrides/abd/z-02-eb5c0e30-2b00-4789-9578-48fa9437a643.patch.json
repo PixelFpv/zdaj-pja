@@ -1,0 +1,26 @@
+{
+  "id": "z-02-eb5c0e30-2b00-4789-9578-48fa9437a643",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Indeksy mogą negatywnie odbić się na czasie wykonania operacji związanych z modyfikacją danych w tabeli (INSERT, UPDATE, DELETE).",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Rozmiar indeksu/indeksów może czasem przekroczyć rozmiar tabeli na której jest założony",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Na tabeli w PostgreSQL możemy założyć wyłącznie jeden indeks na każdej tabeli",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W PostgreSQL nie występują indeksu pogrupowane (clustered).",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

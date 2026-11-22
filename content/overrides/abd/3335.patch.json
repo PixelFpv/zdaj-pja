@@ -1,0 +1,26 @@
+{
+  "id": "3335",
+  "reason": "Kopia bazy zawiera procedury składowane i wyzwalacze",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p>Jedna, pełna kopia zapasowa może być rozdystrybuowana na kilka plików</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Kopia zapasowa bazy danych użytkownika nie zawiera uprawnień na poziomie obiektów</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Jeden plik może zawierać wiele kopii zapasowych różnych baz danych.</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Kopia zapasowa zawiera również obiekty takie jak procedury składowane czy wyzwalacze.</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

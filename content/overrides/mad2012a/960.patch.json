@@ -1,0 +1,31 @@
+{
+  "id": "960",
+  "reason": "Brak poprawnej odpowiedzi: wybór wycieczki i przewodnika z reszty to (n−k)·C(n,k)",
+  "answers": [
+    {
+      "answer": "$(n-1){n\\choose k}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$n\\cdot {n\\choose k-1}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$n\\cdot {n-k\\choose k}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$n\\cdot k!$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$(n-k){n\\choose k}$",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

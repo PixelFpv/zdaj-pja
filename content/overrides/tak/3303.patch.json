@@ -1,0 +1,21 @@
+{
+  "id": "3303",
+  "reason": "Brak klucza (por. 3306)",
+  "answers": [
+    {
+      "answer": "<p class=\"MsoNormal\"><span>wszystkie liczby całkowite z przedziału reprezentowalności są</span></p>\n<p class=\"MsoNormal\"><span>reprezentowane bez błędu</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">każda z wartości z przedziału -8..7 może być reprezentowana,</p>\n<p><span>choć niektóre z błędem&nbsp;</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">liczba tych wartości, które są reprezentowane bez błędu jest</p>\n<p><span>skończona&nbsp;</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

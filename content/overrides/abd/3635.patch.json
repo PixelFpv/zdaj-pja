@@ -1,0 +1,26 @@
+{
+  "id": "3635",
+  "reason": "Brak klucza: operator -> z = wspiera indeks B-drzewa na wyrażeniu, GIN wspiera @>",
+  "answers": [
+    {
+      "answer": "Index B+ drzewo na kolumnie data",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nie da się indeksować tego zapytania",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks gin na kolumnie data",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks B+ drzewo na wyrażeniu ((data-&gt;'published'))",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

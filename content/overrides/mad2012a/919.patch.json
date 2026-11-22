@@ -1,0 +1,21 @@
+{
+  "id": "919",
+  "reason": "Funkcji „na” zbiór {0,1} jest 2⁵ − 2 (bez dwóch stałych)",
+  "answers": [
+    {
+      "answer": "$5^2$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$2^5 -2$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$2^5$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

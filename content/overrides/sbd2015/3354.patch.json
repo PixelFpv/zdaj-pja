@@ -1,0 +1,26 @@
+{
+  "id": "3354",
+  "reason": "ROLLBACK może wystąpić w bloku PL/SQL",
+  "answers": [
+    {
+      "answer": "<span id=\"docs-internal-guid-b9ff243d-7fff-b978-a13a-b3fb333c7cd2\"><span>ALTER</span></span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-5b4b152c-7fff-d5b5-33f3-30ff6163ca99\"><span>ROLLBACK</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-d2194d18-7fff-ee04-aba1-5efa9efcd36c\"><span>SELECT</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-1191300c-7fff-098f-12d3-04d4b8e502b8\"><span>INSERT</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

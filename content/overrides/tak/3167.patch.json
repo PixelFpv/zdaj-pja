@@ -1,0 +1,16 @@
+{
+  "id": "3167",
+  "reason": "Odpowiedź-zapychacz",
+  "answers": [
+    {
+      "answer": "Dokładne",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Przemienne",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

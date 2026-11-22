@@ -1,0 +1,26 @@
+{
+  "id": "2258",
+  "reason": "Energia kinetyczna zależy tylko od różnicy wysokości (zasada zachowania energii)",
+  "answers": [
+    {
+      "answer": "długość równi",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kąta nachylenia równi",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "różnicy wysokości między pozycją początkową (spoczynkową), a bieżącą",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wysokości równi",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

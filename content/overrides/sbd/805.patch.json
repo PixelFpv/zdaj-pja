@@ -1,0 +1,26 @@
+{
+  "id": "805",
+  "reason": "Przy otwieraniu bazy Oracle czyta też plik kontrolny i dzienniki powtórzeń",
+  "answers": [
+    {
+      "answer": "pliku kontrolnym,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pliku śladu,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dzienniku powtórzeń,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pliku inicjalizacyjnym instancji.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

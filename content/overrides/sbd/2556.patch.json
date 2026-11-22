@@ -1,0 +1,21 @@
+{
+  "id": "2556",
+  "reason": "COMMIT nie jest uprawnieniem nadawanym przez GRANT",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>ALTER</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p lang=\"en-US\"><span>&nbsp;EXECUTE</span></p>\n<p>&nbsp;</p>\n<p lang=\"en-US\">&nbsp;</p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>COMMIT</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1742",
+  "reason": "Nie wszystkie instrukcje DDL mogą być w transakcji (np. CREATE/ALTER DATABASE)",
+  "answers": [
+    {
+      "answer": "Instrukcja BEGIN TRANSACTION zakłada transakcję powodując, że serwer nie będzie automatycznie zakładał transakcji na wykonywanych instrukcjach DML",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Transakcje można zagnieżdżać",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dotyczą wszystkich instrukcji DDL",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dotyczą wszystkich instrukcji DML",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

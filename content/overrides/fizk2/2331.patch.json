@@ -1,0 +1,21 @@
+{
+  "id": "2331",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>elementarny ładunek elektryczny [e]</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p>&nbsp;</p>\n<table class=\"MsoNormalTable\" width=\"100%\" border=\"0\" cellpadding=\"0\">\n<tbody>\n<tr>\n<td>\n<p class=\"MsoNormal\"><span>1 Coulomb [C]</span></p>\n</td>\n</tr>\n</tbody>\n</table>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>1 Amper [A]</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

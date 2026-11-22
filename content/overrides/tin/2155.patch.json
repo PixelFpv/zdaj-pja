@@ -1,0 +1,28 @@
+{
+  "id": "2155",
+  "reason": "W treści był komentarz &lt;!-- --&gt;, który nie pasuje do żadnej odpowiedzi; klucz (deklaracja XML) dotyczy &lt;?xml ...?&gt;",
+  "answers": [
+    {
+      "answer": "Deklarację XML",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Instrukcję przetwarzania",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Encję parametryczną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Element tekstowy",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ],
+  "question": "Wyrażenie &lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt; w dokumencie XML sklasyfikujemy jako:",
+  "isMarkdown": false
+}

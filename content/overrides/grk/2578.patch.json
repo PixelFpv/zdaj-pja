@@ -1,0 +1,27 @@
+{
+  "id": "2578",
+  "reason": "Trzecia współrzędna jednorodna po normalizacji to 1, nie 1/2",
+  "question": "Transformacje geometryczne na płaszczyźnie",
+  "answers": [
+    {
+      "answer": "<p class=\"MsoNoSpacing\"><span lang=\"PL\">przy składaniu transformacji kolejność mnożenia macierzy nie moze byc dowolna</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">&nbsp;Transformacje geometryczne są wykonywane w odniesieniu do wierzchołków</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">&nbsp;Trzecia składowa we współrzędnych jednorodnych powinna być równa 1/2&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">Transformacje geometryczne są wykonywane w odniesieniu do krawędzi figur&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

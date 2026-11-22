@@ -1,0 +1,21 @@
+{
+  "id": "895",
+  "reason": "Gdy jest tylko jedna klasa abstrakcji, ich przecięcie to cały zbiór X",
+  "answers": [
+    {
+      "answer": "Przecięcie wszystkich klas abstrakcji danej relacji równoważności w zbiorze X jest zbiorem pustym",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Suma wszystkich klas abstrakcji danej relacji równoważności w zbiorze X jest równa X",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Relacja $r=\\{(x,y)\\in N\\times N: x^2 mod 3 = y^2 mod 3\\}$ ma 3 klasy abstrakcji",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

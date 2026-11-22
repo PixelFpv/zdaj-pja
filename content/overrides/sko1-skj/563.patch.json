@@ -1,0 +1,26 @@
+{
+  "id": "563",
+  "reason": "Przełączniki zwiększają liczbę domen kolizyjnych, a liczby domen rozgłoszeniowych nie zmieniają",
+  "answers": [
+    {
+      "answer": "zmniejszenie ilości domen rozgłoszeniowych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zmniejszenie ilości domen kolizyjnych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwiększenie ilości domen kolizyjnych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwiększenie ilości domen rozgłoszeniowych",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

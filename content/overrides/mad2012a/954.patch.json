@@ -1,0 +1,26 @@
+{
+  "id": "954",
+  "reason": "Dla A={2,{2}}, B={2} mamy |A|=2, a |A∩B|=1",
+  "answers": [
+    {
+      "answer": "$A={2,{2}}, B={2,2}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$B=\\o , A$ dowolny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$A=\\o , B$ dowolny",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$B=\\o , A=\\{\\o \\}$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2605",
+  "reason": "Odpowiedzi 2 i 3 mówiły to samo z różnym kluczem; rozstaw oczu też się uwzględnia",
+  "answers": [
+    {
+      "answer": "przy wyznaczaniu par obrazów uwzględnia się rozstaw oczu obserwatora",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">przy wyznaczaniu par obrazów uwzględnia się &nbsp;odległość obserwatora od ekranu&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">istotne jest uwzględnienie w obliczeniach odległości obserwatora od ekranu&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

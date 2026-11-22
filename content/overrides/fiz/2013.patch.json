@@ -1,0 +1,26 @@
+{
+  "id": "2013",
+  "reason": "Zaznaczone były dwie sprzeczne odpowiedzi; prędkość rośnie, przyspieszenie stałe",
+  "answers": [
+    {
+      "answer": "speed increases",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "acceleration increases",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "both of these",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of these",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

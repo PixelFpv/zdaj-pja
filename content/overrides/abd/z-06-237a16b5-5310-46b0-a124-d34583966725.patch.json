@@ -1,0 +1,26 @@
+{
+  "id": "z-06-237a16b5-5310-46b0-a124-d34583966725",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Im wyższy ustawimy poziom izolacji (np. serializable) tym lepsza jest wydajność bazy danych.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Domyślnym poziomem izolacji jest READ UNCOMMITTED.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Problem niepowtarzalnego odczytu może wystąpić na domyślnym poziomie izolacji,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Problem fantomów może wystąpić na poziomie READ COMMITTED.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

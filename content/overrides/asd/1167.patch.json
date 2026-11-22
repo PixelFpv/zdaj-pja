@@ -1,0 +1,31 @@
+{
+  "id": "1167",
+  "reason": "Graf ma cykle (a→b→a), więc nie jest acykliczny; d jest izolowany",
+  "answers": [
+    {
+      "answer": "acykliczny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "drzewem",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pełny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "spójny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "784",
+  "reason": "Aplikacja ASP na IIS korzysta z ODBC i skryptów VB, nie z powiązań bazodanowych Oracle",
+  "answers": [
+    {
+      "answer": "ODBC,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "powiązania bazodanowe,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wielowymiarowość,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "skrypty Visual Basica.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "3055",
+  "reason": "Odpowiedź-zapychacz",
+  "answers": [
+    {
+      "answer": "<span>bo c. fibonaciego rosnie wykladniczo szybko</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>bo c.fibonaciego rosnie logartymicznie wolno</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

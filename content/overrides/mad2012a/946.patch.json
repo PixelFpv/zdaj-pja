@@ -1,0 +1,31 @@
+{
+  "id": "946",
+  "reason": "Brak klucza: L jest równoważne p dla r=0, więc żadne zdanie nie jest prawdziwe",
+  "answers": [
+    {
+      "answer": "$\\lnot L$ jest tautologią",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dla p=0, r=1, q=0 L jest fałszywe",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dla p=0, r=0, q=0 L jest prawdziwe",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "L jest tautologią",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

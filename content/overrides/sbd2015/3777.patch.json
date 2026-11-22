@@ -1,0 +1,21 @@
+{
+  "id": "3777",
+  "reason": "Otwarcie zwykłego kursora nie zakłada blokad (tylko FOR UPDATE)",
+  "answers": [
+    {
+      "answer": "Tak",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "po otwarciu kursora na odczytywane wiersze nakładane są blokady uniemożliwiające innym użytkownikom wykonywanie operacji na tych wierszach",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

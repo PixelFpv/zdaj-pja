@@ -1,0 +1,26 @@
+{
+  "id": "2571",
+  "reason": "W wypełnianiu przeglądaniem wierszami (scan-line) nie wskazuje się punktu początkowego (por. 2581)",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">Dwa przecinające się odcinki mogą mieć więcej niż jeden punkt wspólny&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w metodzie wypełniania na zasadzie przeglądania wierszami konieczne jest wskazanie punktu początkowego&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">dwa przecinające się odcinki mogą nie mieć wspólnego piksela&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">efekt aliasingu można usunąć korzystając z metody Gouraud&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

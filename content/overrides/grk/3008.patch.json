@@ -1,0 +1,26 @@
+{
+  "id": "3008",
+  "reason": "Przy filtrowaniu barwa piksela zależy od wielu tekseli",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>wzór tekstury jest zawsze odwzorowany bezpośrednio na docelowy obiekt</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>przy teksturowaniu barwa piksela zawsze jest określana przez barwę jednego teksel</span><span>a</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>teksel to odpowiednik piksela na płaszczyźnie</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>w procesie teksturowani</span><span>a zawsze stosuje się odwzorowyw.</span><span> jeden teksel -&gt; jeden piksel</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

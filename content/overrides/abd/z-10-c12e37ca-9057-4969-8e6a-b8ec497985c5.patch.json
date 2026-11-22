@@ -1,0 +1,26 @@
+{
+  "id": "z-10-c12e37ca-9057-4969-8e6a-b8ec497985c5",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "żadne z wymienionych nie są silniejsze od pozostałych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "na poziomie bazy danych (database level permissions)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "na poziomie tabeli (object level permissions)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "na poziomie schematu (schemat permissions)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2376",
+  "reason": "Brak klucza (por. 1913)",
+  "answers": [
+    {
+      "answer": "<table>\n<tbody>\n<tr>\n<td>0</td>\n</tr>\n</tbody>\n</table>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>spację</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<table>\n<tbody>\n<tr>\n<td>nic nie zwróci</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>null</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

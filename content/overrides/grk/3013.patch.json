@@ -1,0 +1,26 @@
+{
+  "id": "3013",
+  "reason": "Brak klucza: w rzucie perspektywicznym bryła widzenia jest ostrosłupem",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>w rzucie perspektywicznym bryła widzenia jest prostopadłościanem</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span>w rzucie perspektywicznym odcinki równoległe do siebie i równoległe do płaszczyzny rzutu</span></span></p>\n<p>&nbsp;</p>\n<p><span><span><span>przecinają się </span><span>w jednym punkcie</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>w rzucie ukośnym perspektywicznym &nbsp;bryła widzenia jest ostrosłupem</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>bryła widzenia zwiera obiekty które na pewno będą widoczne na ekranie</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

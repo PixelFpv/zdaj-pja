@@ -1,0 +1,26 @@
+{
+  "id": "2610",
+  "reason": "Brak klucza: Nr_Działu → Nazwa_Działu to zależność przechodnia, więc 2NF bez 3NF",
+  "answers": [
+    {
+      "answer": "drugiej postaci normalnej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "postaci B-C",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pierwszej postaci normalnej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "trzeciej postaci normalnej",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

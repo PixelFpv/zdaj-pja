@@ -1,0 +1,26 @@
+{
+  "id": "1912",
+  "reason": "INTO w SELECT … INTO występuje przed GROUP BY (por. 2375)",
+  "answers": [
+    {
+      "answer": "INTO",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "FROM",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "HAVING",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "WHERE",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

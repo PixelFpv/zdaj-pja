@@ -1,0 +1,31 @@
+{
+  "id": "629",
+  "reason": "Ujednolicone z 573: rośnie opóźnienie i przepustowość bisekcyjna, maleje liczba traconych ramek",
+  "answers": [
+    {
+      "answer": "zmniejszy się maksymalny możliwy dystans pomiędzy węzłami",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wzrośnie bisekcyjna przepustowość sieci (sumaryczna przepustowość, gdy połowa węzłów nadaje, połowa odbiera)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "niektóre protokoły np. ARP przestaną pracować prawidłowo",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "opóźnienie transmisji pomiędzy węzłami zwiększy się",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dzięki zmniejszeniu liczby kolizji zmniejszy się liczba traconych ramek",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

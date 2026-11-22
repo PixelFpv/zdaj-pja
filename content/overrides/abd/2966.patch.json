@@ -1,0 +1,26 @@
+{
+  "id": "2966",
+  "reason": "Wyższy poziom izolacji pogarsza wydajność; SET TRANSACTION ISOLATION LEVEL dotyczy bieżącej sesji",
+  "answers": [
+    {
+      "answer": "przy poziomie serializable nie występuje problem fantomów&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ustawienie poziomu izolacji dotyczy wyłącznie bieżącego połączenia&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "serializable jest domyślnym poziomem izolacji&nbsp;<p></p>\n<p>&nbsp;</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wyższy poziom izolacji (np. serializable) poprawia wydajności bazy danych&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

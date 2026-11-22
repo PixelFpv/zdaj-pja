@@ -1,0 +1,21 @@
+{
+  "id": "3460",
+  "reason": "Maszynę Turinga programuje się, definiując stany i przejścia",
+  "answers": [
+    {
+      "answer": "za pomocą kart perforowanych Holleitha",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w ogóle nie trzeba programować maszyny turinga",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "definiująć graf stanów i przejść między nimi",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2257",
+  "reason": "f = v/2L, więc zależy też od prędkości fali w strunie",
+  "answers": [
+    {
+      "answer": "prędkości rozchodzenia się fali (prędkości fazowej) w strunie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "siły napinającej struny",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "długość struny",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "liniowej gęstości masy struny",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

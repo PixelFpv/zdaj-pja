@@ -1,0 +1,26 @@
+{
+  "id": "3059",
+  "reason": "Brak poprawnej odpowiedzi: funkcji {0,1}³ → {0,1} jest 2^(2³) = 256",
+  "answers": [
+    {
+      "answer": "<span>2</span><sup>9&nbsp;</sup><span>= 512</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>2</span><sup>12</sup><span>&nbsp;= 4096</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>2</span><sup>16</sup><span>&nbsp;= 65536</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2^8 = 256",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

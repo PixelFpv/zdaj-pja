@@ -1,0 +1,26 @@
+{
+  "id": "3773",
+  "reason": "Komplementariusz ma równy udział w zyskach i stratach bez względu na rodzaj i wartość wkładu (art. 51 KSH)",
+  "answers": [
+    {
+      "answer": "Ma prawo do udziału w zyskach",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Ma obowiązek udziału w stratach",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Ma prawo do równego udziału w zyskach i stratach",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Ma prawo do równego udziału w zyskach i stratach w zależności od rodzaju i wysokości wniesionego wkładu",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

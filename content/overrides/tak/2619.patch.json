@@ -1,0 +1,26 @@
+{
+  "id": "2619",
+  "reason": "Brak poprawnej odpowiedzi (por. 3585)",
+  "answers": [
+    {
+      "answer": "zaimponować lady Lovelance",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "sprawnie dodawać i odejmować mechanicznie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "móc policzyć wartośc każdej funkcji, nie tylko wielomianowej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tabularyzować wartości wielomianów przybliżających znane funkcje",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

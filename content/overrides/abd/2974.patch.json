@@ -1,0 +1,27 @@
+{
+  "id": "2974",
+  "reason": "Brak klucza (por. 1990)",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące replikacji w MS SQL Server:",
+  "answers": [
+    {
+      "answer": "przy domyślnej konfiguracji replikacji transakcyjnej można modyfikować dane po stronie subskrybenta i nie będą one nadpisywane&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "publikator może znajdować się na tym samym serwerze co dystrybutor&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "replikacja migawkowa (snapshot) jest dwukierunkowa",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "można skonfigurować środowisko replikacji bez publikatora",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

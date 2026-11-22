@@ -1,0 +1,26 @@
+{
+  "id": "887",
+  "reason": "Zaprzeczeniem ↔ jest alternatywa wykluczająca, a nie z>y ∧ z≠x+1",
+  "answers": [
+    {
+      "answer": "$(\\exists x)(\\forall y)(\\exists z)[z=x+1\\leftrightarrow z&gt;y]$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$(\\forall x)(\\exists y)(\\forall z)[z&gt;y\\land z\\ne x+1]$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$(\\forall x)(\\exists y)(\\forall z)[z&gt;y\\land z=x+1]$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

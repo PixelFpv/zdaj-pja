@@ -1,0 +1,26 @@
+{
+  "id": "3395",
+  "reason": "Nazewnictwo kontrolerów w RoR to przejaw zasady Convention over Configuration",
+  "answers": [
+    {
+      "answer": "Don't Repeat Yourself",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Model View Controller",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Lokalności odwołań",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Convention over Configuration",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

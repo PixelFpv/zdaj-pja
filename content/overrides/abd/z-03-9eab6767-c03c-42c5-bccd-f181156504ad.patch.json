@@ -1,0 +1,26 @@
+{
+  "id": "z-03-9eab6767-c03c-42c5-bccd-f181156504ad",
+  "reason": "Brak klucza (por. 3324)",
+  "answers": [
+    {
+      "answer": "Indeks oparty na B+ drzewie (niepogrupowany)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeksy oparty na B+ drzewie (pogrupowany)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks typu hash",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks typu WDS",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

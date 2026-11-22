@@ -1,0 +1,16 @@
+{
+  "id": "1162",
+  "reason": "Powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "0 1 2 3 4 5 6",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 0 4 5 3 6 2",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

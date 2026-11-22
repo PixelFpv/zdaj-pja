@@ -1,0 +1,26 @@
+{
+  "id": "3626",
+  "reason": "Kod → Poczta to zależność od części klucza {Ulica, Kod}, więc schemat jest tylko w 1NF (por. 365)",
+  "answers": [
+    {
+      "answer": "Jest w I postaci normalnej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jest w II postaci normalnej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jest w III postaci normalnej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>jest w postaci normalnej Boyce'a-Codda</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

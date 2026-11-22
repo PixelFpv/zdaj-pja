@@ -1,0 +1,17 @@
+{
+  "id": "3628",
+  "reason": "Literówka",
+  "question": "Associations can be directly implemented in Java",
+  "answers": [
+    {
+      "answer": "Yes",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "No",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3268",
+  "reason": "Brak klucza: recepta zawiera wiele leków, lek jest na wielu receptach",
+  "answers": [
+    {
+      "answer": "wiele - wiele",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wymagającym dodatkowej tabeli łączącej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jeden - wiele",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wiele - jeden",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

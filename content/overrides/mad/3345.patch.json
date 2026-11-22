@@ -1,0 +1,26 @@
+{
+  "id": "3345",
+  "reason": "Brak poprawnej odpowiedzi: liczba nieporządków 5 elementów to 44",
+  "answers": [
+    {
+      "answer": "196",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "25",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "55",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "44",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

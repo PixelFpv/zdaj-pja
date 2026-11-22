@@ -1,0 +1,21 @@
+{
+  "id": "3229",
+  "reason": "Brak klucza: rozkład 2,1,1,1 na 4 sposoby",
+  "answers": [
+    {
+      "answer": "równa 4, gdy urny nie są puste",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest równa 4, gdy dokładnie jedna urna zawiera 2 kule i żadna nie zawiera więcej niz 2 kul",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest mniejsza od liczby rozmieszczeń, gdy kule są odróżnialne",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

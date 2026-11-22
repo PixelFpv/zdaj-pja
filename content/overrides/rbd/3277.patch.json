@@ -1,0 +1,26 @@
+{
+  "id": "3277",
+  "reason": "Brak klucza: TRUE OR cokolwiek = TRUE",
+  "answers": [
+    {
+      "answer": "True",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Null",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "0",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "False",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

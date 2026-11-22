@@ -1,0 +1,21 @@
+{
+  "id": "3462",
+  "reason": "Brak klucza: -86 + -86 przekracza zakres, pozostałe sumy są poprawne",
+  "answers": [
+    {
+      "answer": "10101010+10101010=01010100",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "11111111+00000001=00000000",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "11111111+11111111=11111110",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

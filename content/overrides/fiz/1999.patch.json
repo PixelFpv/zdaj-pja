@@ -1,0 +1,27 @@
+{
+  "id": "1999",
+  "reason": "Zbędny dopisek „Treść pytania” w treści",
+  "question": "Which one of the following statements is NOT true of a free-falling object? An object in a state of free fall ____.",
+  "answers": [
+    {
+      "answer": "falls with a constant speed of -10 m/s.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "falls with a acceleration of -10 m/s/s.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "falls under the sole influence of gravity.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "falls with downward acceleration which has a constant magnitude.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2750",
+  "reason": "Brak klucza: OCR rozpoznaje tekst ze skanów",
+  "answers": [
+    {
+      "answer": "we can recognize handwriting",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "we can recognize signatures",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "we prepare text documents for printing",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

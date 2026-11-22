@@ -1,0 +1,21 @@
+{
+  "id": "3341",
+  "reason": "Brak klucza: liczba surjekcji 5→3 to 3!·S(5,3)",
+  "answers": [
+    {
+      "answer": "3!*S(5,3)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2!*S(5,2)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "5!*S(3,2)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3456",
+  "reason": "Uniwersalna maszyna Turinga może wykonać też własny kod (por. 3594)",
+  "answers": [
+    {
+      "answer": "potrafi wykonać swój własny kod",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "potrawi wykonać kod dowolnej maszyny Turinga dla dowolnych danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "rozumie programy napisane w dowolnym języku programowania",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

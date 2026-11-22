@@ -1,0 +1,26 @@
+{
+  "id": "153",
+  "reason": "Brak klucza: 11111111 to -127, a 11110000 to -112",
+  "answers": [
+    {
+      "answer": "11111111 reprezentuje wartość 0",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "11110000 reprezentuje wartość -16",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "11110000 reprezentuje wartość -15",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

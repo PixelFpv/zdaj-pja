@@ -1,0 +1,26 @@
+{
+  "id": "z-08-cdb56fae-7093-4747-907e-92c8fbd8ad7c",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Gdy zastosujemy strategię \"tylko indeks\", serwer musi odczytać dane ze stron z danymi tabeli.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Strategia \"tylko indeks\" może być osiągnięta jednym indeksem",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeden indeks może być założony na więcej niż jedną kolumnę.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dołączone kolumny \"included columns\" ułatwiają użycie strategii \"tylko indeks\".",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3324",
+  "reason": "PostgreSQL nie ma indeksów pogrupowanych, ma B-drzewa (niepogrupowane) i hash",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p align=\"left\">Indeks typu hash</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p align=\"left\">Indeksy oparty na B drzewie (pogrupowany)</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p align=\"left\">Indeks oparty na B drzewie (niepogrupowany)</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Indeks typu WDS</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

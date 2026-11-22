@@ -1,0 +1,21 @@
+{
+  "id": "3243",
+  "reason": "Brak klucza; odpowiedź-zapychacz",
+  "answers": [
+    {
+      "answer": "Wynik będzie równy jednej z nich, mimo że żadnaz nich nie jest 0",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wynik będzie zależał od kolejności podania argumentów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

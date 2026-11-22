@@ -1,0 +1,26 @@
+{
+  "id": "775",
+  "reason": "Osadzony SQL to instrukcje SQL w kodzie języka programowania (np. C)",
+  "answers": [
+    {
+      "answer": "cache serwera bazy danych,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "słownika danych,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "języka programowania,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "PL/SQL.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

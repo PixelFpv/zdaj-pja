@@ -1,0 +1,26 @@
+{
+  "id": "3276",
+  "reason": "Brak klucza: a <> a nigdy nie jest prawdą",
+  "answers": [
+    {
+      "answer": "1",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dowolna liczba całkowita",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zawsze 0",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zawsze jest taka, jak liczebność relacji R",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

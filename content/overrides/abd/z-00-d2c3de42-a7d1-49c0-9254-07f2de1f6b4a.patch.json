@@ -1,0 +1,26 @@
+{
+  "id": "z-00-d2c3de42-a7d1-49c0-9254-07f2de1f6b4a",
+  "reason": "Brak klucza (por. 3635)",
+  "answers": [
+    {
+      "answer": "Indeks B+ drzewo na kolumnie data",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks GIN na kolumnie data",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indekst GIST na kolumnie data",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Indeks B+ drzewo na wyrażeniu ((data->'published'))",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2746",
+  "reason": "Brak klucza (por. tak 183)",
+  "answers": [
+    {
+      "answer": "the result will be equal to one of them, regardless that the second one isn’t 0",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "the result depends on which number we denormalize",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "when adding two negative numbers, we will get a positive one",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

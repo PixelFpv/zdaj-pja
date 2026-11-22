@@ -1,0 +1,27 @@
+{
+  "id": "2006",
+  "reason": "Zbędny dopisek „Treść pytania” w treści",
+  "question": "On takeoff, a rocket accelerates from rest at a rate of 50.0 m/s2 for exactly 1 minute. The rocket's speed after this minute of steady acceleration will be ____ m/s.",
+  "answers": [
+    {
+      "answer": "50.0",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "500",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "3.00 x 103",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "3.60 x 103",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

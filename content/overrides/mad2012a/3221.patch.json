@@ -1,0 +1,21 @@
+{
+  "id": "3221",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Trzy elementy maksymalne, w tym jeden największy.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Trzy elementy największe, z których żaden nie jest maksymalny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Trzy elementy maksymalne, z których żaden nie jest największy",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

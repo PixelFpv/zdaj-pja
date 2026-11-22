@@ -1,0 +1,26 @@
+{
+  "id": "3356",
+  "reason": "Specyfikacja pakietu jest obowiązkowa, opcjonalne jest ciało (por. 2474)",
+  "answers": [
+    {
+      "answer": "<span id=\"docs-internal-guid-c495ca0b-7fff-d5c6-7146-0eb04d6477a8\"><span>Część publiczna (specyfikacja) pakietu jest opcjonalna</span></span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-dfe47372-7fff-f6f1-ec73-0c5ccc542513\"><span>Zmienne zadeklarowane w części prywatnej pakietu są widoczne w jego części publicznej</span></span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-a0b15513-7fff-16a1-e67d-14bceb3f541e\"><span>Składa się z części publicznej (specyfikacji pakietu) i prywatnej (ciała pakietu)</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span id=\"docs-internal-guid-b1fd523c-7fff-379f-395b-ab3bfe707426\"><span>Deklaracja zmiennych może odbywać się w części prywatnej pakietu</span></span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

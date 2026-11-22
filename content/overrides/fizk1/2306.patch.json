@@ -1,0 +1,27 @@
+{
+  "id": "2306",
+  "reason": "Literówka w treści",
+  "question": "O momencie bezwładności można powiedzieć:",
+  "answers": [
+    {
+      "answer": "posługując się pojęciem momentu bezwładności można wyrazić energię kinetyczną<br>obracającego się ciała sztywnego",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "moment bezwładności ciała zależy od wyboru osi obrotu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "moment bezwładności ciała zależy od kształtu ciała i od rozmieszczenia masy w<br>ciele",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "to miara bezwładności ciała w ruchu obrotowym",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

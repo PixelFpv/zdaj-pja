@@ -1,0 +1,21 @@
+{
+  "id": "3148",
+  "reason": "Brak klucza: wszystkie te zbiory mają moc continuum",
+  "answers": [
+    {
+      "answer": "tyle, ile wszystkich ciągów binarnych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nieprzeliczalnie wiele",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tyle, ile punktów otwartego odcinka (0,1)",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

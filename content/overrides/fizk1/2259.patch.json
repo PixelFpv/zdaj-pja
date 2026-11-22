@@ -1,0 +1,27 @@
+{
+  "id": "2259",
+  "reason": "Brak klucza: składowe x wynoszą +1/√2 i -1/√2, suma 0",
+  "question": "Na ciało A położone w punkcie o współrzędnych (0,0,0) działa ciało B, położone w punkcie o współrzędnych (1,1,0), siłą F1 = 1 N, oraz ciało C położone w punkcie o współrzędnych (-1,0,1), siłą F2 = 1 N. Jaka jest składowa Fx siły działającej na ciało A?",
+  "answers": [
+    {
+      "answer": "2^0.5 N",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "3^0.5 N",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 N",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "0 N",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

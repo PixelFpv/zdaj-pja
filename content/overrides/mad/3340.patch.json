@@ -1,0 +1,21 @@
+{
+  "id": "3340",
+  "reason": "Brak klucza: wartość oczekiwana 10·0,1 = 1",
+  "answers": [
+    {
+      "answer": "Spodziewamy się jednego zacięcia",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Spodziewamy się pierwszego zacięcia dopiero w ostatnim cyklu danego dnia",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Spodziewamy się pięciu zacięć",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

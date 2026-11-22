@@ -1,0 +1,21 @@
+{
+  "id": "3147",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "ujemna",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "równa&nbsp;√2",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "równa continuum",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

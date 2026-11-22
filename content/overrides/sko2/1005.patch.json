@@ -1,0 +1,26 @@
+{
+  "id": "1005",
+  "reason": "ABR gwarantuje minimalną przepustowość (MCR)",
+  "answers": [
+    {
+      "answer": "stosuje kontrolę przeciążenia",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ma określone ograniczenia dotyczące maksymalnego opóźnienia i maksymalnej zmienności opóźnień",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "służy głównie do komunikacji głosu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest używana dla komunikacji, która może mieć zmienną przepustowośc, ale wymaga minimalnej przepustowości",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

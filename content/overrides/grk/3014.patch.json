@@ -1,0 +1,21 @@
+{
+  "id": "3014",
+  "reason": "W rzucie równoległym bryła widzenia nie jest ostrosłupem",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>w rzucie ukośnym promienie rzutujące są do siebie równoległe</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>w rzucie ukośnym &nbsp;równoległym bryła widzenia jest ostrosłupem</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span>w rzucie równoległym ortogonalnym odcinki równoległe do siebie pozostają równoległe po </span></span></p>\n<p>&nbsp;</p>\n<p><span><span><span>wykonaniu rzutowania na płaszczyznę ekranu&nbsp;</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

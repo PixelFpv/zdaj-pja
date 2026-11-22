@@ -1,0 +1,26 @@
+{
+  "id": "1930",
+  "reason": "Brak klucza (por. 163)",
+  "answers": [
+    {
+      "answer": "zwieksza liczbe reprezentowanych wartości",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwieksza zakres reprezentowalności",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwieksza dokladnośc w calym przedziale reprezentowalności",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "961",
+  "reason": "Brak klucza: podziałów na dwa rozłączne zbiory (bez kolejności) jest 2⁹",
+  "answers": [
+    {
+      "answer": "$2^{10}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "100",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$2^9$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${10\\choose 2}$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

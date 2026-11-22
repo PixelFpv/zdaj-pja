@@ -1,0 +1,26 @@
+{
+  "id": "929",
+  "reason": "Brak poprawnej odpowiedzi: suma 2+4+…+2^n = 2^(n+1) − 2",
+  "answers": [
+    {
+      "answer": "$2^{n+1}+1$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$2^{n+1}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$2^{n+1}-1$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$2^{n+1}-2$",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

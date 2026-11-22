@@ -1,0 +1,26 @@
+{
+  "id": "2167",
+  "reason": "Finalne specyfikacje W3C to Rekomendacje (W3C Recommendation)",
+  "answers": [
+    {
+      "answer": "<span>Rekomendacji</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;standardów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>&nbsp; &nbsp;&nbsp;&nbsp;</span><span>wzorców</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>&nbsp;&nbsp;&nbsp;</span><span>propozycji</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

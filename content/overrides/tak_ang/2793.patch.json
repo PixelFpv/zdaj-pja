@@ -1,0 +1,21 @@
+{
+  "id": "2793",
+  "reason": "Literówki w liczbach binarnych",
+  "answers": [
+    {
+      "answer": "1000 0000 + 0000 0001 = 1000 0001",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1111 0000 + 1000 1111 = 1111 1111",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "0111 1111 + 1000 0000 = 1111 1111",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

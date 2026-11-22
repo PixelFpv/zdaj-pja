@@ -1,0 +1,21 @@
+{
+  "id": "3236",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "(p^q)→p",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "p→(p→p)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "(p→p)→p",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -380,17 +380,17 @@
       "f": "text",
       "a": [
         {
-          "t": "skojarzeń <adres sprzętowy-adres IP>",
+          "t": "skojarzeń adresów IP z adresami MAC",
           "c": true,
           "f": "text"
         },
         {
-          "t": "skojarzeń <adres sprzętowy-nazwa hosta>",
+          "t": "skojarzeń nazw domenowych z adresami IP",
           "c": false,
           "f": "text"
         },
         {
-          "t": "skojarzeń <adres IP-nazwa hosta>",
+          "t": "skojarzeń nazw NetBIOS z adresami IP",
           "c": false,
           "f": "text"
         },
@@ -541,7 +541,7 @@
       "scope": "exam",
       "a": [
         {
-          "t": "+sa ustawiane na wartosc FULL CONTROL",
+          "t": "są ustawiane na wartość FULL CONTROL",
           "c": false,
           "f": "text"
         },

@@ -1,0 +1,21 @@
+{
+  "id": "2743",
+  "reason": "Asemblery są używane do dziś (por. tak 180)",
+  "answers": [
+    {
+      "answer": "allowed for creating symbolic addresses",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "were created in 1950s",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "are used to this day",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3474",
+  "reason": "Brak klucza (por. sbd2015 2511)",
+  "answers": [
+    {
+      "answer": "Jest wyświetlany w sekundach",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zależy od kosztów operacji wejścia / wyjścia oraz procesora",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może być różny w zależności czy jest to pierwsze uruchomienie zapytania czy kolejne (zapytanie korzysta z bufora)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może być inny, jeśli zapytanie będziemy testować na innym komputerze",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

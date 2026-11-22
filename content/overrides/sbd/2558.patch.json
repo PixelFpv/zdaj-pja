@@ -1,0 +1,26 @@
+{
+  "id": "2558",
+  "reason": "To związek wiele–wiele wymagający tabeli łączącej",
+  "answers": [
+    {
+      "answer": "<p><span>jeden - wiele</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>wiele - jeden</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>wiele- wiele</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span> <span>wymagającą dodatkowej tabeli łączącej</span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

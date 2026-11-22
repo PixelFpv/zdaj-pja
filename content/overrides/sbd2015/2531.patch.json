@@ -1,0 +1,26 @@
+{
+  "id": "2531",
+  "reason": "Zbędny dopisek w odpowiedzi",
+  "answers": [
+    {
+      "answer": "<span>Jest bezużyteczna, jeśli nie odtworzymy wcześniej pełnej kopii zapasowej</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Odpowied<span>Pozwala na przywrócenie stanu bazy danych do określonego punktu w czasie</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Zawiera zmiany w bazie danych wykonane od ostatniej kopii różnicowej</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Pozwala wyczyścić dziennik transakcji &nbsp; &nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

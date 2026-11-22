@@ -1,0 +1,21 @@
+{
+  "id": "3152",
+  "reason": "Brak klucza: 2^(n−1) − 2^(n−2) = 2^(n−2)",
+  "answers": [
+    {
+      "answer": "(n-2)<sup>2</sup>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2<sup>n-1</sup>-2<sup>n-2</sup>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2<sup>n</sup>-2",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

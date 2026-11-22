@@ -1,0 +1,21 @@
+{
+  "id": "2993",
+  "reason": "Do obliczenia oświetlenia potrzebne są normalne ścian",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>przy obliczaniu oświetlenia sceny trzeba rozwiązać problem widoczn. ścian ze źródła św.</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>obliczone </span><span>barwy wszystkich ścian są takie same</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>w trakcie obliczeń konieczne jest wyznaczenie normalnych do poszczególnych ścian</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

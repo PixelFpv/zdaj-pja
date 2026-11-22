@@ -1,0 +1,26 @@
+{
+  "id": "2282",
+  "reason": "III prawo Keplera: T² ∝ a³; odpowiedź 2 odwraca potęgi, a 3 jest równoważna 4",
+  "answers": [
+    {
+      "answer": "kwadraty czasów obiegu planet wokół Słońca mają się tak do siebie, jak<br>sześciany dużych półosi trajektorii",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "sześciany czasów obiegu planet wokół Słońca mają się tak do siebie, jak<br>kwadraty dużych półosi trajektorii",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "T(1)^2 * R(2)^3 = T(2)^2 * R(1)^3, gdzie T(i) - czas obiegu planety i, R(i) -<br>duża półoś trajektorii orbity planety i",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "(R(2)^3) / (R(1)^3) = (T(2)^2) / (T(1)^2), gdzie T(i) - czas obiegu planety<br>i, R(i) - duża półoś trajektorii orbity planety i",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

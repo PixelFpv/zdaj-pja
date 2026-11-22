@@ -1,0 +1,21 @@
+{
+  "id": "1606",
+  "reason": "Odpowiedzi straciły obrazki ze wzorami i zostało samo „rotacji”",
+  "answers": [
+    {
+      "answer": "O(h) = O(log n) rotacji (w najgorszym przypadku na każdym poziomie ścieżki)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W każdym przypadku dokładnie jedną rotację <img src=\"49bec4b7-77f3-52f9-81e0-c3b6b1b18a1e.gif\" border=\"0\\\" data-zdaj-se=\"true\">",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Co najwyżej dwie rotacje",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

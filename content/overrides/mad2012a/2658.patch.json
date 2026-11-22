@@ -1,0 +1,21 @@
+{
+  "id": "2658",
+  "reason": "Dla X = ∅ mamy X ⊆ P(X), więc X ⊄ P(X) oznacza, że X jest niepusty",
+  "answers": [
+    {
+      "answer": "że X jest niepusty",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "że X jest co najmniej dwuelementowy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "że X jest pusty",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1996",
+  "reason": "Ciało porusza się na wschód i zwalnia, więc przyspieszenie jest skierowane na zachód",
+  "question": "If an object is moving eastward and slowing down, then the direction of its acceleration vector is ____.",
+  "answers": [
+    {
+      "answer": "eastward",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "westward",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "neither",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "not enough info to tell",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

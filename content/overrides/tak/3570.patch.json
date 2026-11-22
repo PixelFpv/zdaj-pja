@@ -1,0 +1,21 @@
+{
+  "id": "3570",
+  "reason": "Liczby Fibonacciego rosną wykładniczo, nie logarytmicznie",
+  "answers": [
+    {
+      "answer": "- istotnie szybszy od algorytmu Euklides1 z odejmowaniem dzięki temu, że liczby Fibonacciego rosną wykładniczo szybko",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">- istotnie szybszy od algorytmu Euklides1 z odejmowaniem dzięki temu, że liczby Fibonacciego rosną logarytmicznie wolno</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">- istotnie szybszy od algorytmy Euklides1 z odejmowaniem dzięki temu, że indeksy Fibonacciego rosną wykładniczo szybko ze względu na ich wartości</p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

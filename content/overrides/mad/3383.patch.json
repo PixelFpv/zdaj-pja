@@ -1,0 +1,21 @@
+{
+  "id": "3383",
+  "reason": "Podzbiorów o parzystej liczbie elementów zbioru 5-elementowego jest 2⁴ = 16",
+  "answers": [
+    {
+      "answer": "równa 16",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "parzysta",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "równa 20",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

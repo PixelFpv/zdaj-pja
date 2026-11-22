@@ -1,0 +1,16 @@
+{
+  "id": "1212",
+  "reason": "Odpowiedzi 2 i 3 były identyczne z różnym kluczem; top(pop(push(s,top(s))))=top(s) jest zawsze prawdziwe",
+  "answers": [
+    {
+      "answer": "¬empty(s)›top(s)?top(push(pop(s),e))",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "¬empty(s)›top(s)(pop(push(s,top(s))))=top(s)",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

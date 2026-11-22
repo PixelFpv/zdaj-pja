@@ -1,0 +1,21 @@
+{
+  "id": "3223",
+  "reason": "Brak klucza (por. 937): P(1 orzeł) = 5/32 < 1/6",
+  "answers": [
+    {
+      "answer": "Prawdopodobieństwo tego, że orzeł wypada dokładnie raz, jest mniejsze niż 1/6",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Prawdopodobieństwo tego, że orzeł wypada co najmniej 2 razy, jest większe niż 3/4",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Prawdopodobieństwo tego, że orzeł wypada (dokładnie) 2 razy z rzędu, jest większe niż 1/10",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

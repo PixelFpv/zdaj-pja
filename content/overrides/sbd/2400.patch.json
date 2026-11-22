@@ -1,0 +1,26 @@
+{
+  "id": "2400",
+  "reason": "Funkcja PL/SQL może mieć parametry OUT (por. 2206)",
+  "answers": [
+    {
+      "answer": "Funkcje definiowane w bazie danych moga być użyte w poleceniach SQL.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nazwa funkcji może zostać przeciążona.<p></p>\n<p>&nbsp;</p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Można użyć instrukcji DQL.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nie można zadeklarować parametru typu OUT.<p></p>\n<p>&nbsp;</p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

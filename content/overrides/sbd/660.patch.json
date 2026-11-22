@@ -1,0 +1,21 @@
+{
+  "id": "660",
+  "reason": "Sklejona odpowiedź",
+  "answers": [
+    {
+      "answer": "zawsze 0",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dowolna liczba całkowita",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tyle jaka jest liczebność relacji R.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

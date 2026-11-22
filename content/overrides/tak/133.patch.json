@@ -1,0 +1,26 @@
+{
+  "id": "133",
+  "reason": "Brak klucza: żadna odpowiedź nie jest zawsze prawdziwa",
+  "answers": [
+    {
+      "answer": "8 bitów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "16 bitów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "różnych sekwencji bitów w zależności od wybranego font",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

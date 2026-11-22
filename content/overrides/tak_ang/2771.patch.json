@@ -1,0 +1,31 @@
+{
+  "id": "2771",
+  "reason": "Port równoległy nie jest zawsze wolniejszy od szeregowego",
+  "answers": [
+    {
+      "answer": "used to connect a keyboard",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "inadequate to work with a printer",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "installed in modern notebooks",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "always slower than a serial port",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2534",
+  "reason": "Zintegrowanie oznacza, że dane są jednolite (por. z-02)",
+  "answers": [
+    {
+      "answer": "Dane, raz umieszczone w hurtowni, zazwyczaj zostają nie zmienione.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Gromadzone są dane historyczne i każdy fakt oznaczony jest stemplem czasowym.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dane są jednolite.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zbierane dane dotyczą tematu, a nie działań.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

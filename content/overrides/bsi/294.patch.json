@@ -1,0 +1,61 @@
+{
+  "id": "294",
+  "reason": "Każdy zestaw zawiera algorytm symetryczny albo funkcję skrótu (SHA, MD5, Snefru, Haval nie są asymetryczne)",
+  "answers": [
+    {
+      "answer": "ElGamal, DES, DSA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "MD5,SHA,IDEA,RC5",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "TDES,DES,IDEA,AES",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SHA,RSA,DSA,MD5",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "MD5,RC5,RSA,DSA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DSA,RSA,MD5,Snefru",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Haval,DSA,RSA,ElGamal",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "MD5,RC5,RC4,RC6",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "IDEA,DSA,RSA,DES",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "TDES,DES,MD5,SHA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadna z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

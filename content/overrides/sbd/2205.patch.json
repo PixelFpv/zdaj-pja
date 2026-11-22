@@ -1,0 +1,26 @@
+{
+  "id": "2205",
+  "reason": "Domyślny tryb parametru to IN, nie IN OUT",
+  "answers": [
+    {
+      "answer": "Domyślnym typem parametru jest IN OUT",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Deklarując parametr procedury nie podaje się jego typu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Deklarując parametr procedury można mu nadać wartość domyślną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jedynym typem parametru jest IN OUT",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

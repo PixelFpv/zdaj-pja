@@ -1,0 +1,26 @@
+{
+  "id": "3738",
+  "reason": "Forfaiting dotyczy należności z terminem od 6 miesięcy do kilku lat; do 210 dni dotyczy faktoringu",
+  "answers": [
+    {
+      "answer": "Do 6 miesięcy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Od 6 miesięcy do 210 dni",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Od 6 miesięcy do 10 lat",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Od 6 miesięcy do 5 lat",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

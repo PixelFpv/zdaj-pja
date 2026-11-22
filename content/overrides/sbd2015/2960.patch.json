@@ -1,0 +1,26 @@
+{
+  "id": "2960",
+  "reason": "W procedurze T-SQL można wykonywać DDL (por. 2498)",
+  "answers": [
+    {
+      "answer": "W procedurze mogą być wykonywane polecenia DQL",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W procedurze mogą być wykonywane polecenia DDL",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W procedurze mogą być wykonywane polecenia DML",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W procedurach T-SQL można używać parametrów",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

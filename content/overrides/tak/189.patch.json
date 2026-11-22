@@ -1,0 +1,26 @@
+{
+  "id": "189",
+  "reason": "Brak klucza: w kodzie odwrotnym zero ma dwie postacie, a negacja odwraca wszystkie bity",
+  "answers": [
+    {
+      "answer": "każda liczba ma jednoznaczne przedstawienie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "aby zmienić wartość na przeciwną zmieniamy tylko pierwszy bit na przeciwny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest więcej liczb ujemnych niż dodatnich",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2304",
+  "reason": "λ = 2π/72,1 = 8,71 cm, T = 2π/2,72 = 2,31 s, f = 0,433 Hz",
+  "answers": [
+    {
+      "answer": "7.81 cm, T = 2.31 ms, f = 4.33 Hz",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "8.71 cm, T = 2.31 s, f = 0.433 Hz",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "7.81 cm, T = 2.31 s, f = 0.433 Hz",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "8.71 m, T = 2.31 ms, f = 4.33 Hz",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

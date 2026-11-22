@@ -1,0 +1,31 @@
+{
+  "id": "3004",
+  "reason": "Brak klucza: JPEG używa transformaty kosinusowej, Huffman jest bezstratny",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>w kompresji JPEG wykorzystuje się tranformatę sinusową</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>kompresja Hufmana jest kompresją stratną&nbsp;</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>wynik zastosow. maski [121, 242, 121] do zestawu pikseli [123, 321, 223] jest równy 1</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>kompresja liczby barw w obrazie jest</span><span> kompresją bezstratną</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

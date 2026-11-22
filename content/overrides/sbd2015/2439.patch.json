@@ -1,0 +1,26 @@
+{
+  "id": "2439",
+  "reason": "Brak klucza: wszystkie instrukcje są niepoprawne",
+  "answers": [
+    {
+      "answer": "UPDATE Osoby SET Id_działu=NULL WHERE COUNT(*)&lt;5;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT Osoby.Nazwisko, Działy.Nazwa FROM Osoby, Działy WHERE Osoby.Id_działu=Działy.Id_działu GROUP BY Osoby.Nazwisko HAVING COUNT(Działy.Id_działu)&lt;2;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DELETE FROM Osoby WHERE Osoby.Nazwisko='KOWALSKI' AND Działy.Id_działu=22;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadna z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

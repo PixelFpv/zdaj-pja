@@ -1,0 +1,21 @@
+{
+  "id": "3228",
+  "reason": "Brak klucza: losowania są niezależne",
+  "answers": [
+    {
+      "answer": "mniejsze, niż prawdopodobieństwo przegranej w tym losowaniu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "równe 25%",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mniejsze od 25%",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

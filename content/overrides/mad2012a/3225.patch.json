@@ -1,0 +1,26 @@
+{
+  "id": "3225",
+  "reason": "Brak klucza: żadna zależność nie zachodzi zawsze",
+  "answers": [
+    {
+      "answer": "Zawsze zachodzi: |f<sup>-1</sup>(B)|≥|B|",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawsze zachodzi: f(f<sup>-1</sup>(B))=B",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zawsze zachodzi: |A|&gt;|f(A)|",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

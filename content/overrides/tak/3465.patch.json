@@ -1,0 +1,21 @@
+{
+  "id": "3465",
+  "reason": "Alfa-beta daje ten sam wynik co minimaks, tylko szybciej",
+  "answers": [
+    {
+      "answer": "rozważamy arianty złożone z następujących po sobie ruchów",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "dostajemy ten sam wynik, co w strategii minimaksowej, tyle że szybciej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "korzystamy ze statycznej funkcji oceny pozycji",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

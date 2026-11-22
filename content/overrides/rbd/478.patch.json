@@ -1,0 +1,26 @@
+{
+  "id": "478",
+  "reason": "Zestawy rekordów (Recordset) są podstawowym obiektem ADO",
+  "answers": [
+    {
+      "answer": "formularze",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "raporty",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zestawy rekordów",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "użytkownicy",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

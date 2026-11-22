@@ -1,0 +1,26 @@
+{
+  "id": "2028",
+  "reason": "Brak klucza: droga hamowania rośnie z kwadratem prędkości, 3× szybciej = 9× dalej = 180 m",
+  "answers": [
+    {
+      "answer": "20.0 m",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "60.0 m",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "90.0 m",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "180. m",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3577",
+  "reason": "ENIAC liczył w systemie dziesiętnym",
+  "answers": [
+    {
+      "answer": "<p class=\"MsoNormal\"><span>pracował w systemie dwójkowym</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">miał pamięć RAM</p>\n<p class=\"MsoNormal\">&nbsp;</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\"><span>był zrealizowany w technologii lampowej</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

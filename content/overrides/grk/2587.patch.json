@@ -1,0 +1,26 @@
+{
+  "id": "2587",
+  "reason": "Podwójne buforowanie pozwala liczyć nowy obraz podczas wyświetlania poprzedniego",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">Częstość wyświetlania obrazów na ekranie jest dowolna&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">Pamięć z podwójnym buforem umożliwia zrównoleglenie obliczeń związanych z nowym obrazem i wyświetlanie poprzedniego obrazu&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">przy wyświetlaniu rastrowym wszystkie piksele są wyświetlane równocześnie&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w torze między pamięcią obrazu a monitorem CRT konieczne jest stosowanie przetworników cyfrowo-analogowych</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2145",
+  "reason": "Dokument jest poprawny składniowo, ale atrybut id nie jest zadeklarowany w DTD, więc nie jest valid",
+  "answers": [
+    {
+      "answer": "<p class=\"\\&quot;\\\\&quot;\\\\\\\\&quot;MsoListParagraphCxSpFirst\\\\\\\\&quot;\\\\&quot;\\&quot;\">Poprawny ale tylko składniowo (well formed)</p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Poprawny ale tylko strukturalnie (valid)</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Poprawny składniowo i strukturalnie</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;&nbsp;Niepoprawny",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

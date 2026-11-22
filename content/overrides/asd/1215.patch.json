@@ -1,0 +1,21 @@
+{
+  "id": "1215",
+  "reason": "Operacja dominująca służy do złożoności obliczeniowej (czasowej), nie pamięciowej",
+  "answers": [
+    {
+      "answer": "złożoności optymistycznej pamięciowej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "złożoności oczekiwanej pamięciowej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "złożoności oczekiwanej obliczeniowej",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

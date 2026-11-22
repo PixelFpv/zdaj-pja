@@ -1,0 +1,26 @@
+{
+  "id": "874",
+  "reason": "Brak klucza: wszystkie równości są fałszywe",
+  "answers": [
+    {
+      "answer": "$A\\cap (B\\setminus C) = (A\\cap B)$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$A\\setminus (B\\cap C) = (A\\setminus B)\\cup (B\\setminus C)$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$(A\\setminus B)\\cup B = A$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

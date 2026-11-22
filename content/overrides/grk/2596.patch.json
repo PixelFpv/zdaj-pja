@@ -1,0 +1,26 @@
+{
+  "id": "2596",
+  "reason": "W rzucie równoległym bryła widzenia to prostopadłościan (równoległościan), w perspektywicznym ostrosłup",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">w rzucie równoległym ortogonalnym odcinki równoległe do siebie pozostają równoległe po wykonaniu rzutowania na płaszczyznę ekranu</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w rzucie ukośnym perspektywicznym bryła widzenia jest ostrosłupem",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w rzucie ukośnym równoległym bryła widzenia jest ostrosłupem&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w rzucie ukośnym promienie rzutujące są do siebie równoległe",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

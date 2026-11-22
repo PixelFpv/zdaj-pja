@@ -1,0 +1,21 @@
+{
+  "id": "z-03-b8eb3258-1e8b-4ebb-8e41-1e9513bbd017",
+  "reason": "Brak klucza: [0]→0,16,8,4 [1]→5 [2]→18,14,6 [3]→11,19, 6 kolizji",
+  "answers": [
+    {
+      "answer": "Postać tablicy $HT$ jest następująca $[0] \\rightarrow 0,18,6$, $[1] \\rightarrow 19$, $[2] \\rightarrow 8,14$, $[3] \\rightarrow$, $[4] \\rightarrow 16,4$, $[5] \\rightarrow 11,5$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Postać tablicy $HT$ jest następująca $[0] \\rightarrow 18,14,6$, $[1] \\rightarrow 5$, $[2] \\rightarrow 0,16,8,4$, $[3] \\rightarrow 11,19$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Łączna liczba kolizji elementów, które wystąpiły w trakcie budowy tablicy haszującej $HT$ jest równa dokładnie $6$",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

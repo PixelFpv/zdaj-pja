@@ -1,0 +1,26 @@
+{
+  "id": "2296",
+  "reason": "Brak klucza: a = (5/7)g sin α = 0,1g, więc α ≈ 8°",
+  "answers": [
+    {
+      "answer": "5 stopni",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "16 stopni",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "8 stopni",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "10 stopni",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

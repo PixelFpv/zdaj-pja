@@ -1,0 +1,26 @@
+{
+  "id": "1004",
+  "reason": "MPLS ma mechanizmy QoS (inżynieria ruchu)",
+  "answers": [
+    {
+      "answer": "technologia ATM nie może być wykorzystywana przez warstwę IP",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "technologia MPLS nie posiada mechanizmów QoS",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "technologia ATM tworzy połączenia, korzystające z etykiet na każdym etapie trasy",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "technologia ATM jest technologią warstwy sieci",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

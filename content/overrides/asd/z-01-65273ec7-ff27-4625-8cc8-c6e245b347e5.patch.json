@@ -1,0 +1,21 @@
+{
+  "id": "z-01-65273ec7-ff27-4625-8cc8-c6e245b347e5",
+  "reason": "Brak klucza: jedna rotacja w prawo (przy wstawianiu 9); InOrder jest posortowany; 5 liści",
+  "answers": [
+    {
+      "answer": "Etykiety wierzchołków drzewa $T$ wypisane w kolejności InOrder tworzą ciąg: $8,3,2,1,6,15,11,9,13,16$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Łączna liczba rotacji pojedynczych w prawo wykonanych w trakcie budowy drzewa $T$ jest równa dokładnie $1$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Liczba wierzchołków zewnętrznych drzewa $T$ jest równa dokładnie $6$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

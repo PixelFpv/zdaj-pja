@@ -1,0 +1,21 @@
+{
+  "id": "3146",
+  "reason": "Brak klucza: kontrapozycja",
+  "answers": [
+    {
+      "answer": "Jeśli garnek nie potrafi pływać, to butelka potrafi pływać&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeśli garnek nie potrafi pływać, to i butelka nie potrafi pływać",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeśli garnek potrafi pływać, to i butelka potrafi pływać",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

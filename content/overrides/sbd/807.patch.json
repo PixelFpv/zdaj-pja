@@ -1,0 +1,26 @@
+{
+  "id": "807",
+  "reason": "Transakcje READ ONLY korzystają z segmentów wycofań (spójny odczyt)",
+  "answers": [
+    {
+      "answer": "dziennik powtórzeń,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pliki śladu,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "segmenty wycofań,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kopia zapasowa.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

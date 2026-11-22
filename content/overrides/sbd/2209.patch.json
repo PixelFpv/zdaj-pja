@@ -1,0 +1,26 @@
+{
+  "id": "2209",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "jest zakładana automatycznie przez serwer baz danych od ostatniej instrukcji DML",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zmiana zatwierdzona przez COMMIT może być ('cośtam') wycofane przez ROLLBACK",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "to ciąg instrukcji DML i DQL wykonywanych w bazie danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą być zatwierdzane przez programistę na żądanie",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

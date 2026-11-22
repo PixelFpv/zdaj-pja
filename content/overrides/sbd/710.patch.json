@@ -1,0 +1,26 @@
+{
+  "id": "710",
+  "reason": "Zniekształcona składnia w odpowiedzi",
+  "answers": [
+    {
+      "answer": "SELECT deptno, ename, hiredate FROM emp WHERE (hiredate, deptno) IN (SELECT MAX(hiredate), deptno FROM emp GROUP BY deptno);",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT deptno, ename, hiredate FROM emp e WHERE hiredate = (SELECT MAX(hiredate) FROM emp WHERE  deptno=e.deptno GROUP BY deptno);",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT deptno, ename, hiredate FROM emp WHERE hiredate = (SELECT MAX(hiredate) FROM emp GROUP BY deptno);",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT deptno, ename, MAX(hiredate)  FROM emp GROUP BY deptno;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

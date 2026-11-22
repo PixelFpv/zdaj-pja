@@ -1,0 +1,26 @@
+{
+  "id": "2523",
+  "reason": "Literówki w zapytaniach",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p><span lang=\"EN-US\">SELECT Deptno INTO v_deptno FROM dept WHERE deptno &gt; 0;</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span lang=\"EN-US\">SELECT Deptno INTO v_deptno FROM dept WHERE deptno = 30;</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span lang=\"EN-US\">SELECT Deptno INTO v_deptno FROM dept WHERE deptno &lt; 20;</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"Tre\"><span lang=\"EN-US\">SELECT Deptno INTO v_deptno FROM dept WHERE deptno = 10</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

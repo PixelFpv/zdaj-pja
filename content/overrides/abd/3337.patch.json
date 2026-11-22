@@ -1,0 +1,26 @@
+{
+  "id": "3337",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p>Wszystkie pliki z grupy plików (filegroup) muszą znajdować się w tym samym folderze.</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Istnieje zawsze jedna domyślna grupa plików (filegroup), do której trafiają nowe obiekty, gdy nie określimy, do której grupy mają trafić.</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Nie ma możliwości aby bezpośrednio określić, do którego pliku trafi tabela, lecz możemy określić, do której grupy plików (filegroup) trafi</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Plik bazy danych może należeć do wielu grup plików.</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

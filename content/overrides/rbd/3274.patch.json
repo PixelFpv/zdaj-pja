@@ -1,0 +1,26 @@
+{
+  "id": "3274",
+  "reason": "Brak klucza: jedna waluta może obowiązywać w wielu państwach",
+  "answers": [
+    {
+      "answer": "wymagającą dodatkowej tabeli łączącej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jeden - wiele",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wiele - jeden",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wiele - wiele",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

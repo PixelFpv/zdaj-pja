@@ -1,0 +1,26 @@
+{
+  "id": "989",
+  "reason": "RTSP nie wymaga ani UDP, ani RTP",
+  "answers": [
+    {
+      "answer": "określa dla odbiorcy format, w jakim kodowane są media",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wymaga stosowania UDP",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wymaga stosowania RTP",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "przechowuje media kodowane z różną jakością",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

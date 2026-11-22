@@ -1,0 +1,26 @@
+{
+  "id": "2284",
+  "reason": "Kinematyka opisuje ruch bez badania jego przyczyn",
+  "answers": [
+    {
+      "answer": "to nie dział fizyki, tylko matematyki",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "badaniu możliwości osiągnięcia przez ciało stanu spoczynku",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "samym ruchu ciał, bez badania przyczyn powstania tego ruchu",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wyznaczania energii kinetycznej ciał",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2526",
+  "reason": "Literówka w aliasie tabeli",
+  "answers": [
+    {
+      "answer": "<span lang=\"EN-US\">SELECT deptno, ename, hiredate FROM emp e WHERE hiredate = (SELECT MAX(hiredate) FROM emp WHERE deptno=e.deptno);</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">SELECT deptno, ename, hiredate FROM emp WHERE (hiredate, deptno) IN (SELECT MAX(hiredate), deptno FROM emp GROUP BY deptno);</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">SELECT deptno, ename, hiredate FROM emp WHERE hiredate = (SELECT MAX(hiredate) FROM emp GROUP BY deptno);</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\"><span lang=\"EN-US\">SELECT deptno, ename, MAX(hidate) FROM emp GROUP BY deptno;</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

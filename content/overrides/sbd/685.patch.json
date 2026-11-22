@@ -1,0 +1,27 @@
+{
+  "id": "685",
+  "reason": "Atrybut Akademik zamiast Klub w schemacie",
+  "question": "Dany jest schemat relacyjny R={Student,Uczelnia,Adres,Klub}, F = {Student, Uczelnia->Klub; Klub->Adres}. W której postaci normalnej jest ten schemat:",
+  "answers": [
+    {
+      "answer": "I postać normalna;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "II postać normalna,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "III postać normalna,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "postać normalna Boyce'a-Codda.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

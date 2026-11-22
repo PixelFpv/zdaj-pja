@@ -1,0 +1,26 @@
+{
+  "id": "3645",
+  "reason": "PSA może założyć każdy podmiot, nie może jej założyć wyłącznie jednoosobowa sp. z o.o. (art. 300^1 § 2 KSH, por. 3708)",
+  "answers": [
+    {
+      "answer": "Jednoosobową spółkę z o.o.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Spółkę akcyjną publiczną",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Osoby fizyczne",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Spółkę akcyjną niepubliczną",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

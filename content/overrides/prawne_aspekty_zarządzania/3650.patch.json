@@ -1,0 +1,26 @@
+{
+  "id": "3650",
+  "reason": "Powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "Tylko w sytuacjach określonych w przepisach kodeksu spółek handlowych&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Po upływie co najmniej 6 miesięcy sprawowania kadencji członka rady nadzorczej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Tylko z ważnych powodów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W każdym czasie",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

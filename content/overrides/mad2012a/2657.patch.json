@@ -1,0 +1,21 @@
+{
+  "id": "2657",
+  "reason": "E(X²) na ogół nie jest równe (E X)²",
+  "answers": [
+    {
+      "answer": "równą B(X^2)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "większą niż B(X)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "równą (B(X))^2",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

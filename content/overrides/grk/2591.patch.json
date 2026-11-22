@@ -1,0 +1,21 @@
+{
+  "id": "2591",
+  "reason": "W systemie CAVE może uczestniczyć kilka osób w okularach stereoskopowych",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">W systemach VR możliwe jest wskazywanie i chwytanie obiektów za pomocą sztucznej rękawiczki&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">W systemach CAVE możliwy jest udział kilku osób wyposażonych w okulary umożliwiające widzenie stereoskopowe&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">&nbsp;System śledzenia głowy dostarcza informacji w postaci 6 współ.&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

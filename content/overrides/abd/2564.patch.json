@@ -1,0 +1,27 @@
+{
+  "id": "2564",
+  "reason": "Brak klucza: poziom nadania nie decyduje o sile (por. 3031)",
+  "question": "Jakie prawa są ważniejsze?",
+  "answers": [
+    {
+      "answer": "<span>nalozone na tabele</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>nalozone na role&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>nalozone na schemat</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>sa jednakowo ważne</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

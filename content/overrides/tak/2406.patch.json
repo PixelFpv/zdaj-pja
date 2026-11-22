@@ -1,0 +1,26 @@
+{
+  "id": "2406",
+  "reason": "Klucz publiczny do szyfrowania ogłasza odbiorca (por. 3164)",
+  "answers": [
+    {
+      "answer": "Nadawca",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nadawca i Odbiorca",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Odbiorca",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Router",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

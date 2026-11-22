@@ -1,0 +1,26 @@
+{
+  "id": "1984",
+  "reason": "Brak klucza: tryb high-safety jest w pełni synchroniczny, a mirroring ma dokładnie jeden serwer lustrzany",
+  "answers": [
+    {
+      "answer": "Istnieje możliwość takiej konfiguracji. aby zapasowy serwer był zawsze w pełni zsynchronizowany z głównym",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W tej konfiguracji możliwa jest praca z zapasową bazą danych włączenie z aktualizacją",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może istnieć tylko jeden serwer zapasowy",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W tej konfiguracji możliwa jest praca z zapasową bazą danych, ale tylko do odczytu",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

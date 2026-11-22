@@ -1,0 +1,26 @@
+{
+  "id": "1756",
+  "reason": "DENY z roli księgowość blokuje DELETE; pomaga usunięcie z tej roli albo zdjęcie DENY, a samo nadanie DELETE nie (DENY wygrywa)",
+  "answers": [
+    {
+      "answer": "Usunięcie użytkownika z roli \"kadry\"",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usunięcie użytkownika z roli \"księgowośc\"",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usunięcie DENY na DELETE w roli \"księgowośc\"",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dodanie użytkownikowi prawa DELETE",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

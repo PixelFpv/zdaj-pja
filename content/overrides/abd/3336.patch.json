@@ -1,0 +1,21 @@
+{
+  "id": "3336",
+  "reason": "Brak klucza; odpowiedzi 1 i 3 były identyczne",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p>DECLARE avg_sal numeric;<br> BEGIN<br> <strong>select avg(sal) into avg_sal from client;</strong><br> END;</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>$BODY$<br> <strong>DECLARE avg_sal numeric:=(SELECT COALESCE(AVG(Salary),0) FROM Client);</strong><br> BEGIN<br> <br> END;</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>$BODY$<br> DECLARE avg_sal numeric;<br> BEGIN<br> <strong>avg_sal:=10;</strong><br> END;</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

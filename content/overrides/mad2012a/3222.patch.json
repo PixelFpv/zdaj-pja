@@ -1,0 +1,26 @@
+{
+  "id": "3222",
+  "reason": "Brak klucza: nic z tego nie wynika",
+  "answers": [
+    {
+      "answer": "a = b",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "b nie ma brata",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "a i b są tej samej płci",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

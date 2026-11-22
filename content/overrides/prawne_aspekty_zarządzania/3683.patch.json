@@ -1,0 +1,26 @@
+{
+  "id": "3683",
+  "reason": "Od 2021 r. zgłoszenia do CRBR dokonuje się w ciągu 14 dni od wpisu do KRS",
+  "answers": [
+    {
+      "answer": "W ciągu 30 dni od rejestracji spółki w KRS-ie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W ciągu 21 dni od rejestracji spółki w KRS-ie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W ciągu 14 dni od rejestracji spółki w KRS-ie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "W ciągu 7 dni od rejestracji spółki w KRS-ie",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

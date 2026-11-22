@@ -1,0 +1,26 @@
+{
+  "id": "719",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "SELECT COUNT (*) FROM emp, dept WHERE dept.loc = 'DALLAS' AND emp.deptno = dept.deptno GROUP BY dept.deptno;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT COUNT (*) FROM emp WHERE deptno =  (SELECT deptno FROM  dept WHERE loc = 'DALLAS')",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT COUNT (*) FROM emp, dept WHERE dept.loc = 'DALLAS' GROUP BY dept.deptno;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT COUNT (*) FROM emp, dept WHERE emp.deptno = dept.deptno GROUP BY dept,deptno HAVING dept.loc = 'DALLAS';",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

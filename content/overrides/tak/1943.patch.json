@@ -1,0 +1,26 @@
+{
+  "id": "1943",
+  "reason": "Brak poprawnej odpowiedzi: John Backus stworzył FORTRAN",
+  "answers": [
+    {
+      "answer": "Tranzystora",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Myszy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Komputera IBM 404",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "języka FORTRAN",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

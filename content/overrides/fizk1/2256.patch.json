@@ -1,0 +1,26 @@
+{
+  "id": "2256",
+  "reason": "Długość fali podstawowej zależy tylko od długości struny (λ = 2L)",
+  "answers": [
+    {
+      "answer": "prędkości rozchodzenia się fali (prędkości fazowej) w strunie",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "siły napinającej struny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "długość struny",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "liniowej gęstości masy struny",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

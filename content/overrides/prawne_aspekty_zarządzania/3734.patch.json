@@ -1,0 +1,26 @@
+{
+  "id": "3734",
+  "reason": "Przewozy lotnicze wymagają koncesji; sprzedaż alkoholu wymaga zezwolenia",
+  "answers": [
+    {
+      "answer": "Sprzedaż napojów alkoholowych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Działalność biurowa",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Przewóz lotniczy",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usługi detektywistyczne",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

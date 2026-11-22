@@ -1,0 +1,31 @@
+{
+  "id": "1172",
+  "reason": "Brak klucza: graf ma cykle i dwie składowe",
+  "answers": [
+    {
+      "answer": "pełny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "acykliczny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "spójny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "drzewem",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

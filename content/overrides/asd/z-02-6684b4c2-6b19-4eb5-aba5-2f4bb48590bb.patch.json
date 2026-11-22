@@ -1,0 +1,21 @@
+{
+  "id": "z-02-6684b4c2-6b19-4eb5-aba5-2f4bb48590bb",
+  "reason": "Brak klucza: H=[11,13,16,14,17], PostOrder 14,17,13,16,11, wierzchołki wewnętrzne 11 i 13",
+  "answers": [
+    {
+      "answer": "Etykiety wierzchołków kopca-drzewa $H$ wypisane w kolejności PostOrder tworzą ciąg: $17,14,13,16,11$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Liczba wierzchołków wewnętrznych kopca-drzewa $H$ jest równa dokładnie $2$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Liczba wierzchołków wewnętrznych kopca-drzewa $H$ jest równa dokładnie $0$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

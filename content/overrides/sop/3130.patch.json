@@ -1,0 +1,26 @@
+{
+  "id": "3130",
+  "reason": "Czas reakcji to czas od akcji użytkownika do reakcji systemu, a nie czas oczekiwania na procesor",
+  "answers": [
+    {
+      "answer": "Czas oczekiwania przez proces na przydział urządzenia wyjścia.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;Czas oczekiwania przez proces na przydział procesora.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Czas, jaki upływa od wykonania przez programistę jakiejś akcji do zareagowania przez proces na tę akcję.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Czas, jaki upływa od wykonania przez użytkownika jakiejś akcji do zareagowania przez proces na tę akcję.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

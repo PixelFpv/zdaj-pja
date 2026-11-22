@@ -1,0 +1,26 @@
+{
+  "id": "2464",
+  "reason": "Porównanie sal = job kończy się błędem konwersji (por. 2444, 2466)",
+  "answers": [
+    {
+      "answer": "SELECT empno FROM emp WHERE empno=empno;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT 1 FROM emp WHERE 1&lt;&gt;1;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT 1 FROM emp WHERE 1=1;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT empno FROM emp WHERE sal = job;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

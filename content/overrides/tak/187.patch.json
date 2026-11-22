@@ -1,0 +1,26 @@
+{
+  "id": "187",
+  "reason": "Brak klucza: OCR rozpoznaje tekst ze skanów, a nie charakter pisma",
+  "answers": [
+    {
+      "answer": "rozpoznajemy charakter pisma ręcznego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "weryfikujemy podpisy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "przygotowujemy dokumenty tekstowe do druku",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

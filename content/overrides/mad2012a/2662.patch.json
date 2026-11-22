@@ -1,0 +1,21 @@
+{
+  "id": "2662",
+  "reason": "Relacja pusta jest przeciwzwrotna, symetryczna i przechodnia",
+  "answers": [
+    {
+      "answer": "zachodzi, jeśli jest to relacja pusta na zbiorze pustym",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zachodzi dla pewnego skończonego zbioru",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nie istnieje",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

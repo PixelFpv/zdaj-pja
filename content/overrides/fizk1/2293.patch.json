@@ -1,0 +1,26 @@
+{
+  "id": "2293",
+  "reason": "1 C = 1 A·s",
+  "answers": [
+    {
+      "answer": "1 Amper [A]",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 Volt [V]",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 Coulomb [C]",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "[A 'x' s] // 'x' to znak jak 2 plusy jeden pod drugim",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

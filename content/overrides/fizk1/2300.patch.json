@@ -1,0 +1,27 @@
+{
+  "id": "2300",
+  "reason": "Przyspieszenie kątowe nie jest zawsze stałe; literówka w treści",
+  "question": "Przyspieszenie kątowe:",
+  "answers": [
+    {
+      "answer": "występuje w ruchu obrotowym",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "występuje w ruchu liniowym",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest zawsze stałe",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest wyktorem leżącym na osi obrotu i skierowanym zgodnie z regułą śruby<br>prawoskrętnej",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

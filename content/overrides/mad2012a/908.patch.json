@@ -1,0 +1,21 @@
+{
+  "id": "908",
+  "reason": "Relacja symetryczna i przechodnia nie musi być zwrotna (np. pusta)",
+  "answers": [
+    {
+      "answer": "Suma relacji przeciwsymetrycznej i symetrycznej jest relacją symetryczną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeśli r jest relacją symetryczną i przechodnią, to r jest zwrotna",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Przecięcie dwóch relacji zwrotnych jest relacją zwrotną",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

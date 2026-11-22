@@ -1,0 +1,21 @@
+{
+  "id": "3149",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "(pνq)&lt;-&gt;p",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "(pΛq)&lt;-&gt;q",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "(~pΛq)&lt;-&gt;p",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

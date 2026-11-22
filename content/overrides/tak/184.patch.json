@@ -1,0 +1,21 @@
+{
+  "id": "184",
+  "reason": "Podział czasu nie przyspiesza obliczeń",
+  "answers": [
+    {
+      "answer": "umożliwiająca transfer danych w określonych ramkach czasowych w sieci",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "umożliwiająca wykonywanie przez jeden procesor kilku jednocześnie działających procesów",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pozwalająca komputerowi na przyspieszenie obliczeń",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3150",
+  "reason": "Brak klucza: zasada szufladkowa dla reszt mod n",
+  "answers": [
+    {
+      "answer": "mają tą samą parzystość",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "są parzyste",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "różnią się o wielokrotność n",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

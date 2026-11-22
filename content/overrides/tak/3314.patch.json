@@ -1,0 +1,26 @@
+{
+  "id": "3314",
+  "reason": "Brak poprawnej odpowiedzi (por. pytanie społeczności o Euklides3)",
+  "answers": [
+    {
+      "answer": "<p class=\"MsoNormal\">sześcienną ze względu na rozmiar argumentów</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">wykładniczą ze względu na rozmiar argumentów</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">liniową ze względu na rozmiar argumentów</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kwadratową ze względu na rozmiar argumentów",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

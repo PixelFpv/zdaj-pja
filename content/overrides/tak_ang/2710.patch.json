@@ -1,0 +1,21 @@
+{
+  "id": "2710",
+  "reason": "Błąd tłumaczenia: rozwinięcie jest nieskończone, więc opcja miała brzmieć „skończone”",
+  "answers": [
+    {
+      "answer": "a finite expansion",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">a periodic expansion of the length less than 1111</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">a periodic expansion of the length equal 1111</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

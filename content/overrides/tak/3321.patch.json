@@ -1,0 +1,21 @@
+{
+  "id": "3321",
+  "reason": "Brak klucza: tylko 10000000 + 00000001 = 10000001 jest poprawne",
+  "answers": [
+    {
+      "answer": "<span>01111111 + 01111111 = 11111110</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>10000000 + 00000001 = 10000001&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">11110000 + 10001111 = 11111111</p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

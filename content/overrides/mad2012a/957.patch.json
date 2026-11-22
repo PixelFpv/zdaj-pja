@@ -1,0 +1,31 @@
+{
+  "id": "957",
+  "reason": "Powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "${n\\choose k}$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${n\\choose n-k}$",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${n!\\over (n-k)!}$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$k^n$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${n^k}$",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

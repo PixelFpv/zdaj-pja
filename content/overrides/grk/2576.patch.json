@@ -1,0 +1,27 @@
+{
+  "id": "2576",
+  "reason": "Brak klucza: w Bresenhamie dla (2,1)-(10,5) (4,2) to trzeci piksel, nie czwarty; nachylenie ma znaczenie; DDA używa liczb rzeczywistych",
+  "question": "Rysowanie odcinka na rastrze",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">Nachylenie odcinka nie ma znaczenia</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">W algorytmie DDA wykorzystuje się jedynie obliczenia całkowitoliczbowe&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">W algorytmie Bresenhama czwarty piksel odcinka o wierzchołkach (2,1), (10,5) ma współrzędne (4,2)&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

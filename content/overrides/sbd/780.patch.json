@@ -1,0 +1,26 @@
+{
+  "id": "780",
+  "reason": "Funkcja PL/SQL może być też specyfikacją wywołania metody Java",
+  "answers": [
+    {
+      "answer": "funkcję PL/SQL;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "klasę Java;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "funkcję PL/SQL związaną z metodą klasy Java;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "procedurę PL/SQL.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

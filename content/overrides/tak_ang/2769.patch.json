@@ -1,0 +1,21 @@
+{
+  "id": "2769",
+  "reason": "Liczba ścieżek to cylindry razy liczba powierzchni (por. tak 1929)",
+  "answers": [
+    {
+      "answer": "the same as the number of the cylinders",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "set by the manufacturer",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "relative to the formatting options",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

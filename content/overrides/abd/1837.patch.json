@@ -1,0 +1,26 @@
+{
+  "id": "1837",
+  "reason": "Domyślny READ COMMITTED: odczyt czeka na zwolnienie blokady, nie widzi niezatwierdzonej zmiany",
+  "answers": [
+    {
+      "answer": "Zobaczy tabelę bez zmienionego rekordu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zobaczy błąd",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Będzie czekad na zwolnienie blokady",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zobaczy całą tabelę wraz ze zmienionym rekordem",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

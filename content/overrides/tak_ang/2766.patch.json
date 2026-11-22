@@ -1,0 +1,26 @@
+{
+  "id": "2766",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "a USB port",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "a network card",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "a stable connection",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

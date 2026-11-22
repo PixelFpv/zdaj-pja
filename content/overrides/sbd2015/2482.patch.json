@@ -1,0 +1,26 @@
+{
+  "id": "2482",
+  "reason": "Funkcja PL/SQL może mieć parametry OUT (por. z-01)",
+  "answers": [
+    {
+      "answer": "<span>Nie można zadeklarować parametru typu OUT</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Wywołanie funkcji odbywa się przez jej nazwę</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>nazwa funkcji może zostać przeciżona</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>funkcji definiowane w bazie danych mogą być użyte w poleceniach SQL</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2976",
+  "reason": "Brak klucza",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące \"maintenance plans\" w MS SQL Server:",
+  "answers": [
+    {
+      "answer": "mogą zawierać wiele pod-planów (subplans) z których każdy jest uruchamiany osobnym harmonogramem i zawiera osobne zadania&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą składać się z wielu powiązanych ze soba kroków&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą uruchomić polecenie SQL",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą wykonać kopię zapasową bazy dancyh&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

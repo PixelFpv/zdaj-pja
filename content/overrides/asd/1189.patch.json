@@ -1,0 +1,36 @@
+{
+  "id": "1189",
+  "reason": "Powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "n+1",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2n",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2n + 2ln n",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "logn",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nlogn",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "n2",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

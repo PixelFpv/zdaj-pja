@@ -1,0 +1,21 @@
+{
+  "id": "3231",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "|A|+|B|&gt;=|A∪B|",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "|A|+|B|=|A∪B|+|(A∪B)/'backslash'(A⊕B)|",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "|A|+|B|&gt;|A∪B|+|A∩B|",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

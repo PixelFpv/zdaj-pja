@@ -1,0 +1,26 @@
+{
+  "id": "771",
+  "reason": "BFILE jest tylko do odczytu, jego zawartości nie można zmieniać w bazie",
+  "answers": [
+    {
+      "answer": "BLOB,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "CLOB,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "BFILE,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "NCLOB.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

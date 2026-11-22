@@ -1,0 +1,21 @@
+{
+  "id": "2774",
+  "reason": "Brak klucza (por. tak 1934)",
+  "answers": [
+    {
+      "answer": "for any data no operation is executed more times if we consider only one order of magnitude",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "executing one of them takes longer than all other operations",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "they execute the fastest for any given data",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

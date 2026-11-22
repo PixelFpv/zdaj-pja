@@ -1,0 +1,26 @@
+{
+  "id": "2265",
+  "reason": "W polu centralnym masy punktowej prędkość mniejsza od kosmicznej daje elipsę; parabola tylko w polu jednorodnym (por. 2295)",
+  "answers": [
+    {
+      "answer": "linia prosta",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "elipsa",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "parabola",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "hiperbola",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

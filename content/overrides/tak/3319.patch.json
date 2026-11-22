@@ -1,0 +1,22 @@
+{
+  "id": "3319",
+  "reason": "Zbędna liczba w treści",
+  "question": "(101) jest okresem rozwinięcia liczby",
+  "answers": [
+    {
+      "answer": "<span>3/7&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "6/7",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1/7",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

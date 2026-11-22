@@ -1,0 +1,26 @@
+{
+  "id": "882",
+  "reason": "Brak poprawnej odpowiedzi: zaprzeczenie implikacji to (x<y) ∧ (x²≥y²)",
+  "answers": [
+    {
+      "answer": "$\\exists_{x\\in R}\\exists_{y\\in R}[(x\\geq y)\\land (x^2\\leq y^2)]$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$\\exists_{x\\in R}\\exists_{y\\in R}[(x\\geq y)\\land (x^2 &lt; y^2)]$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$\\exists_{x\\in R}\\exists_{y\\in R}[(x\\geq y)\\land (x^2 &gt; y^2)]$",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "$\\exists_{x\\in R}\\exists_{y\\in R}[(x < y)\\land (x^2\\geq y^2)]$",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

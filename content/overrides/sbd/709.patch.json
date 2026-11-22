@@ -1,0 +1,26 @@
+{
+  "id": "709",
+  "reason": "Pusta odpowiedź",
+  "answers": [
+    {
+      "answer": "SELECT ename, job, sal FROM emp e WHERE sal = (SELECT MIN(sal)FROM emp WHERE job = e.job);",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT ename, job, sal FROM emp WHERE( sal,job) in (SELECT MIN(sal),job FROM emp GROUP BY job );",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT ename, job, sal FROM emp  WHERE sal = (SELECT MIN(sal)FROM emp GROUP BY job );",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT ename, job, MIN(sal) FROM emp GROUP BY job;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

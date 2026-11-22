@@ -1,0 +1,26 @@
+{
+  "id": "2582",
+  "reason": "Literówka n = 1 zamiast n − 1; stopień krzywej Béziera to n − 1",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">Liczba punktów sterujących jednoznacznie określa stopień wielomianu opisującego krzywą&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">Istotna jest kolejność numerowania punktów sterujących&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">Algorytm de Casteijau umożliwia konstrukcyjne generowanie punktów krzywej&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Przy n punktach sterujących stopień wielomianu opisującego krzywą jest równy n − 1",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2972",
+  "reason": "Brak klucza",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące alarmów (alerts) w MS SQL Server:",
+  "answers": [
+    {
+      "answer": "mogą być uruchamiane przez wystąpienie błędu o określonym numerze",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą być uruchamiane ręcznie przez administratora",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wystąpienie alarmu może spowodować wysłanie powiedomienia e-mailem",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą być uruchamiane przez zdarzenie związane z licznikiem \"performance\"",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

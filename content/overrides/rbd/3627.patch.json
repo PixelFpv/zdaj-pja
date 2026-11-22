@@ -1,0 +1,26 @@
+{
+  "id": "3627",
+  "reason": "Klucz {Sklep} jest jednoatrybutowy, więc schemat jest w 2NF, ale nie w 3NF",
+  "answers": [
+    {
+      "answer": "jest w I postaci normalnej<br><br>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest w II postaci normalnej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest w III postaci normalnej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest w postaci normalnej Boyce'a-Codda<br><br>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2214",
+  "reason": "Państwo ma wielu prezydentów w czasie, a prezydent kieruje jednym państwem, więc to nie jest wiele–wiele",
+  "answers": [
+    {
+      "answer": "wymagającym dodatkowej encji asocjacyjnej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jeden - wiele",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wiele - wiele",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wiele - jeden",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

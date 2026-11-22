@@ -1,0 +1,26 @@
+{
+  "id": "2222",
+  "reason": "W T-SQL wymagana jest składnia TRUNCATE TABLE emp",
+  "answers": [
+    {
+      "answer": "DELETE FROM emp WHERE empno = NULL;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "TRUNCATE emp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "INSERT INTO emp (ename, job) SELECT ename, job FROM emp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "UPDATE emp SET sal = sal WHERE sal = sal;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

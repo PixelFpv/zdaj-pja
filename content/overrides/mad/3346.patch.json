@@ -1,0 +1,26 @@
+{
+  "id": "3346",
+  "reason": "Brak klucza: wartość zdań sprzecznych wynika z samej budowy",
+  "answers": [
+    {
+      "answer": "Zdania złożone",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zdania sprzeczne",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zdania proste",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zadne&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

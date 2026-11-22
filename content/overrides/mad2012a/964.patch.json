@@ -1,0 +1,36 @@
+{
+  "id": "964",
+  "reason": "Kule nierozróżnialne: C(4,3)=4 bez pustych urn, C(8,3)=56 z pustymi",
+  "answers": [
+    {
+      "answer": "${5\\choose 3}$ gdy urny nie mogą być puste",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${5\\choose 3}$ gdy urny mogą być puste",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${9\\choose 6}$ gdy urny mogą być puste",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${6\\choose 4}$ gdy urny nie mogą być puste",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${4\\choose 3}$ gdy urny nie mogą być puste",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "${8\\choose 3}$ gdy urny mogą być puste",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "781",
+  "reason": "W bazie Oracle przechowuje się kod PL/SQL i Javy; kod C to zewnętrzne biblioteki, Visual Basic nie jest obsługiwany",
+  "answers": [
+    {
+      "answer": "C,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Java,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "PL/SQL,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "VisualBasic.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2900",
+  "reason": "Odpowiedzi-zapychacze „false”",
+  "answers": [
+    {
+      "answer": "sets of tracks created by the producer on which bits are written",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "spirally distributed surface fragments above which heads are moving",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Equaidistant from the center fragments of disk surface on all the plates;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3458",
+  "reason": "Rekursję realizuje się na stosie, nie na kopcu (por. 3595)",
+  "answers": [
+    {
+      "answer": "stosu systemowego",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kopca systemowego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "buforów",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

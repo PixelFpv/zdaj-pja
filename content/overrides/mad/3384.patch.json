@@ -1,0 +1,21 @@
+{
+  "id": "3384",
+  "reason": "Relacja xy = 1 jest symetryczna ((2, 1/2) i (1/2, 2)), więc nie jest asymetryczna",
+  "answers": [
+    {
+      "answer": "funkcją częściową",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "asymetryczna",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "funkcja całkowitą",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

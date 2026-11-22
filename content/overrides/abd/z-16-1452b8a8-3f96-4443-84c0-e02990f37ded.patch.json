@@ -1,0 +1,26 @@
+{
+  "id": "z-16-1452b8a8-3f96-4443-84c0-e02990f37ded",
+  "reason": "Brak klucza: DENY INSERT na bazie wygrywa, UPDATE z roli",
+  "answers": [
+    {
+      "answer": "SELECT",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "INSERT",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "UPDATE",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "DELETE",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

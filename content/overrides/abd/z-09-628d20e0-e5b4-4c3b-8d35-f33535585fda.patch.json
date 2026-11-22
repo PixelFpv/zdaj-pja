@@ -1,0 +1,26 @@
+{
+  "id": "z-09-628d20e0-e5b4-4c3b-8d35-f33535585fda",
+  "reason": "Brak klucza (por. 1976)",
+  "answers": [
+    {
+      "answer": "Może zmniejszyć fizyczny rozmiar pliku z danymi",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Może zmniejszyć fizyczny rozmiar pliku z dziennikiem transakcji",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usuwa nieaktywne transakcje z dziennika transakcji",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dokonuje kompresji danych w plikach *.mdf podobnej do tej stosowanej w narzędziach do archiwizacji (np. ZIP lub RAR)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

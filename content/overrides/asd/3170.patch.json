@@ -1,0 +1,21 @@
+{
+  "id": "3170",
+  "reason": "Brak klucza: 5 to najmniejsza liczba dająca czas liniowy",
+  "answers": [
+    {
+      "answer": "Jest liczbą najmniejszą możliwą, a testy pokozaly ze optymalna w srednim przypadku sposród wszystkich pozostalych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jest jedyną liczbą która spowoduje, że koszt spadnie do liniowego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest liczba nieparzysta a czwórka choć równie dobra, dawalaby rezultaty tez dobre ale z gorsza stalą",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

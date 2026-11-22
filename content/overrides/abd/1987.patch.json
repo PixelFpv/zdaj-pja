@@ -1,0 +1,26 @@
+{
+  "id": "1987",
+  "reason": "Brak klucza: usuwanie z tabeli podrzędnej Komentarze nie narusza klucza obcego",
+  "answers": [
+    {
+      "answer": "Usunięcie rekordu z tabeli Komentarze powiedzie się zawsze",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usunięcie rekordu z tabeli Komentarze zawsze spowoduje błąd",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usunięcie rekordu z tabeli Komentarze może spowodować błąd (nie zawsze)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Usunięcie rekordu z tabeli Artykuł powiedzie się zawsze",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

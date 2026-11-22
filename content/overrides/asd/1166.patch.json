@@ -1,0 +1,26 @@
+{
+  "id": "1166",
+  "reason": "Brak klucza: graf jest cyklem, nie jest drzewem, pełny ani acykliczny",
+  "answers": [
+    {
+      "answer": "drzewem",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pełny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "acykliczny",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

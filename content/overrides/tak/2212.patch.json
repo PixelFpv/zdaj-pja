@@ -1,0 +1,26 @@
+{
+  "id": "2212",
+  "reason": "Złożoność pesymistyczną odnosi się do wszystkich możliwych danych (por. 2624)",
+  "answers": [
+    {
+      "answer": "konkretnych danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wszystkich możliwych do wyobrażenia algorytmów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "konkretnego rozkładu pewnej zmiennej losowej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wszystkich możliwych danych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

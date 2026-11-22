@@ -1,0 +1,26 @@
+{
+  "id": "274",
+  "reason": "Sesja anonimowa (null session) do IPC$ nie wymaga włączonego konta Gościa",
+  "answers": [
+    {
+      "answer": "nawiązanie nie uwierzytelnionego połączenia z komputerem o IP=10.1.1.1",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nawiązanie uwierzytelnionego połączenia z komputerem o IP=10.1.1.1",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nawiązanie nie uwierzytelnionego połączenia z komputerem o IP=10.1.1.1, tylko w sytuacji, gdy na zdalnym komputerze konto Gościa jest uaktywnione",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "nawiązanie uwierzytelnionego połączenia z komputerem o IP=10.1.1.1 po dalszym podaniu konta i hasła użytkownika",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

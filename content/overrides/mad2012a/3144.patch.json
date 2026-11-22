@@ -1,0 +1,22 @@
+{
+  "id": "3144",
+  "reason": "Brak klucza; zgubione symbole w treści",
+  "question": "Niech A={1,2,3,4,5}. Niech S będzie zbiorem wszystkich podzbiorów A. Definiujemy na S relację następująco: X r Y wttw X ∪ {1} = Y ∪ {1}.",
+  "answers": [
+    {
+      "answer": "r jest relacją przechodnią",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją antysymetryczną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją zwrotna",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

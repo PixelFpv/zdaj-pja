@@ -1,0 +1,21 @@
+{
+  "id": "2352",
+  "reason": "Prawdopodobieństwo tunelowania zależy od szerokości i kształtu bariery",
+  "answers": [
+    {
+      "answer": "od szerokości potencjału",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "od czynności eksperymentatora",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "od kształtu potencjału",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2691",
+  "reason": "Brak poprawnej odpowiedzi",
+  "answers": [
+    {
+      "answer": "<span lang=\"EN-US\">10^6 bytes</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">2^30 bytes</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">2^33 bits</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2^20 bytes",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

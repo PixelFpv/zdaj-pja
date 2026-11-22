@@ -1,0 +1,21 @@
+{
+  "id": "3166",
+  "reason": "Brak klucza: każda z instrukcji może przepełnić zakres (por. 3586)",
+  "answers": [
+    {
+      "answer": "instrukcja y=x+y-y moze spowodowac blad",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "instrukcja y=x-y+y moze spowodowac blad",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "instrukcja y=-x moze spowodowac blad",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

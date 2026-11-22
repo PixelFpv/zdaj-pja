@@ -1,0 +1,26 @@
+{
+  "id": "2945",
+  "reason": "Zbędny przecinek przed WHERE czynił zapytanie niepoprawnym",
+  "answers": [
+    {
+      "answer": "SELECT DISTINCT Imie, Nazwisko FROM Klienci, Zakupy;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT DITINCT Imie, Nazwisko FROM Klienci LEFT OUTER JOIN Zakupy ON Klienci.Id_Klienta = Zakupy.Id_Klienta;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT DISTINCT Imie, Nazwisko FROM Klienci, Produkty WHERE Klienci.Id_Klienta = Produkty.Id_Produktu;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT DISTINCT Imie, Nazwisko FROM Klienci, Zakupy , Produkty WHERE Klienci.Id_Klienta = Zakupy.Id_Klienta AND Produkty.Id_Produktu = Zakupy.Id_Produktu;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

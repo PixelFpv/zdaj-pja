@@ -1,0 +1,21 @@
+{
+  "id": "2898",
+  "reason": "Odpowiedzi-zapychacze „Wrong”",
+  "answers": [
+    {
+      "answer": "Transfering images to text files&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "verifying signatures",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "preparing text documents for printing",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

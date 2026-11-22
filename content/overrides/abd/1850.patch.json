@@ -1,0 +1,26 @@
+{
+  "id": "1850",
+  "reason": "Zadeklarowane tabele tymczasowe DB2 są zawsze w schemacie SESSION",
+  "answers": [
+    {
+      "answer": "tworzone są przy użyciu instrukcji CREATE USER TEMPORARY TABLE mojatabela (....)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tworzone są przy użyciu instrukcji DECLARE GLOBAL TEMPORARY TABLE mojatabela(....)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą byd współdzielone przez kilku użytkowników bazy danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tworzone są zawsze w schemacie session",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

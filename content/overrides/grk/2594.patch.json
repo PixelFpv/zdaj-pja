@@ -1,0 +1,26 @@
+{
+  "id": "2594",
+  "reason": "Zbędny nawias",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">w rzucie perspektywicznym bryła widzenia jest prostopadłościanem&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w rzucie ukośnym promienie rzutujące są do siebie równoległe&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w rzucie perspektywicznym odcinki równoległe do siebie i równoległe do płaszczyzny rzutu przecinają się w jednym punkcie&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w rzucie równoległym ortogonalnym odcinki równoległe do siebie pozostają równoległe po wykonaniu rzutowania na płaszczyznę ekranu",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

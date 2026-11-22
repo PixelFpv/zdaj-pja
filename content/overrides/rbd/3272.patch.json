@@ -1,0 +1,26 @@
+{
+  "id": "3272",
+  "reason": "Brak klucza (por. 391)",
+  "answers": [
+    {
+      "answer": "Domy(ID_DOMU, adres, id_zwierze, rodzaj) Obok_siebie(ID_DOMU1, IDDOMU_2) Zjada(ID_ZW_JE, ID_ZW_ZJADANE)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Domy(ID_DOMU, adres) Zwierzęta(ID_ZWIERZE, id_rodzaju, id_domu) Rodzaje(ID_RODZAJU, rodzaj) Sąsiedzi(ID_ZWIERZE 1, id_zwierze 2) Zjada(ID_RODZAJ_JE, ID_RODZAJ_ZJADANE)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Domy(ID_DOMU, adres, id_zwierze) Zwierzęta(ID_ZWIERZE, rodzaj, id_zw_zjadane)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Domy(ID_DOMU, adres) Zwierzęta(ID_ZWIERZE, id_rodzaju, id_domu) Rodzaje(ID_RODZAJU, rodzaj) Obok_siebie(ID_DOMU1, ID_DOMU2) Zjada(ID_RODZAJ_JE, ID_RODZ_ZJADANE)",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

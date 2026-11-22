@@ -1,0 +1,26 @@
+{
+  "id": "2627",
+  "reason": "Połączenia PPP nie chronią przed przechwyceniem (por. 155)",
+  "answers": [
+    {
+      "answer": "Połączeń ppp",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Haseł jednorazowych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Haseł wielokrotnych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "szyfrowania",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "3320",
+  "reason": "Trzecia odpowiedź była wklejona dwa razy, tekst z Worda bez polskich znaków",
+  "answers": [
+    {
+      "answer": "obliczają przybliżoną postać funkcji pierwotnej i odejmują jej wartość w początku przedziału od wartości z końca przedziału",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "uzyskiwanie coraz lepszych wyników przez zwiększanie liczby punktów podziału badanego odcinka kończy się w pewnym momencie i ze względu na kumulowanie się błędów zaokrągleń dalsze zwiększanie ich liczby nie tylko powoduje wzrost kosztu obliczeniowego, ale wręcz może spowodować pogorszenie wyniku",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "stosując jedną z metod wyznaczania całki Riemanna (przybliżając wartość pola przez sumy prostokątów o małych podstawach), otrzymujemy tym lepsze wyniki, im krótsze podstawy",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ],
+  "question": "Kwadratury, czyli algorytmy przybliżania całek oznaczonych metodami przybliżonymi, charakteryzują się tym, że",
+  "isMarkdown": false
+}

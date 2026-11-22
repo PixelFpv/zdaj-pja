@@ -1,0 +1,26 @@
+{
+  "id": "2394",
+  "reason": "Przyznawanie uprawnień też chroni przed nieautoryzowanym dostępem (por. 792)",
+  "answers": [
+    {
+      "answer": "<span>wprowadzenie kont i haseł</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>słownik danych</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>kopia zapasowa</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<table>\n<tbody>\n<tr>\n<td>przyznawanie uprawnień do wykonywania operacji na obiektach</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

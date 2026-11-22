@@ -1,0 +1,21 @@
+{
+  "id": "3294",
+  "reason": "Zgodne z PMBOK są grupy: inicjacji, planowania, wykonawcze, kontrolne i końcowe, więc odpowiedź 2 jest zgodna",
+  "answers": [
+    {
+      "answer": "inicjacji, planowania, kontrolne, wykonawcze, testowania, końcowe",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "inicjacji, planowania, kontrolne, wykonawcze, końcowe",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "planowania, kontrolne, wykonawcze, końcowe",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2216",
+  "reason": "Układ przegrany w Nim ma XOR równy 0: 3⊕4⊕7 = 0 i 2⊕4⊕6 = 0",
+  "answers": [
+    {
+      "answer": "3 4 7",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1 9 10",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "2 4 6",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

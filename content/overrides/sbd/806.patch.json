@@ -1,0 +1,26 @@
+{
+  "id": "806",
+  "reason": "Wielowersyjność opiera się na segmentach wycofań, nie na dzienniku powtórzeń",
+  "answers": [
+    {
+      "answer": "dziennik powtórzeń,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pliki śladu,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "segmenty wycofań,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "kopia zapasowa.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

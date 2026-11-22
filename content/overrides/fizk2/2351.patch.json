@@ -1,0 +1,21 @@
+{
+  "id": "2351",
+  "reason": "ħ = 1,0549·10⁻³⁴ J·s, nie 10⁻⁴³",
+  "answers": [
+    {
+      "answer": "h = h/2 pi = 1,054887 * 10 ^ -43 J s",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "h = h/2 pi = 1,054887 * 10 ^ -18 J s",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "h = h/2 pi = 1,054887 * 10 ^ -27 erg s",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

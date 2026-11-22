@@ -1,0 +1,26 @@
+{
+  "id": "1955",
+  "reason": "Kopiec da się przebudować na odwrotny w O(n) (budowa kopca jest liniowa)",
+  "answers": [
+    {
+      "answer": "przekształcić w kopiec odwrotny(z najmniejszym, a nie największym elementem w każdym korzeniu) w czasie O(n)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "rozebrać w czasie O(n)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "utworzyć w czasie O(n)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "scalić z innym kopcem n-elementowym (czyli utworzyć nowy kopiec z tych dwóch) w czasie O(n)",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

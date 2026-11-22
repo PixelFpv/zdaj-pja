@@ -1,0 +1,27 @@
+{
+  "id": "526",
+  "reason": "Literówka",
+  "question": "Co rozumiemy pod pojeciem Warsaw Interbank Bid Rate (WIBID)?",
+  "answers": [
+    {
+      "answer": "Wysokości oprocentowania kredytów długoterminowych.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Roczna stopa procentowa jaką banki zapłacą za środki przyjęte w depozyt.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Oprocentowanie kredytów w ramach rynku kapitałowego.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Na rynku pieniężnym WIBID dokonujemy sprzedaży bonów skarbowych długoterminowych.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

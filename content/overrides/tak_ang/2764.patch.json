@@ -1,0 +1,21 @@
+{
+  "id": "2764",
+  "reason": "Wiedeń to nie polskie miasto; literówka w wieku",
+  "answers": [
+    {
+      "answer": "at the turn of the XVIII and XIX century",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "in the XX century",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "in Vienna",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

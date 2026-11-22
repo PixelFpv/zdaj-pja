@@ -1,0 +1,21 @@
+{
+  "id": "3219",
+  "reason": "Brak klucza: |z1−z2| ≥ 0 zawsze, więc jest jedna klasa",
+  "answers": [
+    {
+      "answer": "tyle, ile wynosi moc zbioru liczb naturalnych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "skończoną liczbę",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tyle, ile wynosi moc zbioru liczb rzeczywistych",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

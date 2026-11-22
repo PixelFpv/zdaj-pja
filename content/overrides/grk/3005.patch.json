@@ -1,0 +1,21 @@
+{
+  "id": "3005",
+  "reason": "Brak klucza: 640×480×3 B ≈ 0,9 MB; na piksel przypada ok. 65 ns; transmisja trwa ok. 130 s",
+  "answers": [
+    {
+      "answer": "<p><span><span><span>do zapamiętania obrazu (bez kompresji) potrzebna jest pamięć min. </span><span>0.5 MB</span></span></span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>przy częstotl</span><span>.</span><span> wyświetlania obrazu 50 Hz czas dostępny dla jednego piksela to 30 ns</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span><span><span>jeżeli korzystamy z modemu 56 kb/s to czas przesyłania obrazu wynosi 6 s</span></span></span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

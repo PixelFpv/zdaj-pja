@@ -1,0 +1,26 @@
+{
+  "id": "3329",
+  "reason": "postgres_fdw trzeba włączyć przez CREATE EXTENSION w danej bazie",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p>Pozwala na komunikację z zewnętrznym serwerem PostgreSQL</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<table width=\"665\" cellspacing=\"0\" cellpadding=\"2\"><colgroup><col width=\"661\"> </colgroup>\n<tbody>\n<tr>\n<td width=\"661\">\n<p>Rozszerzenie nie jest domyślnie dostępne. W celu jego instalacji należy jednorazowo uruchomić komendę CREATE EXTENSION postgres_fdw w ramach konkretnej bazy danych.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>W celu stworzenia roli należy najpierw dodać login</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>Pozwala na komunikację z dowolnym serwerem/relacyjną bazą danych</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

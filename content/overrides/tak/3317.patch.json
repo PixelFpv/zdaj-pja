@@ -1,0 +1,26 @@
+{
+  "id": "3317",
+  "reason": "Brak poprawnej odpowiedzi (por. 1916)",
+  "answers": [
+    {
+      "answer": "<p class=\"MsoNormal\">parametry biometryczne odbiorcy</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">parametry biometryczne nadawcy</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p class=\"MsoNormal\">hasla jednorazowe</p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "szyfrowanie",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

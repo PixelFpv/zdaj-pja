@@ -1,0 +1,26 @@
+{
+  "id": "2695",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "<span lang=\"EN-US\">8 bits</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">16 bits</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">different sequences of bites relative to the chosen font</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

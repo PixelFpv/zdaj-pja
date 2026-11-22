@@ -1,0 +1,26 @@
+{
+  "id": "2800",
+  "reason": "Połączenia PPP nie chronią przed przechwyceniem (por. 2716)",
+  "answers": [
+    {
+      "answer": "ppp connections are used",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "single-use passwords are used",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "multi-use passwords are used",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "encryption is used",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

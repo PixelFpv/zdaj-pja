@@ -1,0 +1,22 @@
+{
+  "id": "3066",
+  "reason": "Zniekształcona treść, brak klucza (Deep Blue, 1997)",
+  "question": "When did a chess computer first beat the reigning world champion?",
+  "answers": [
+    {
+      "answer": "More than 10 years ago",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "NEVER",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "5 Years Ago",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

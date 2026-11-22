@@ -1,0 +1,36 @@
+{
+  "id": "z-06-e1906659-7693-4fbc-b824-e348b6bc5938",
+  "reason": "SMTP też korzysta z TCP, a nie z UDP",
+  "answers": [
+    {
+      "answer": "DNS",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "HTTP",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ARP",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "FTP",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SMTP",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ICMP",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2909",
+  "reason": "Brak poprawnej odpowiedzi (por. 1936)",
+  "answers": [
+    {
+      "answer": "konwersji danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wzmacniania sygnału przy transmisji danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "przekierowywania ruchu na masgistrali",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zapamiętywania danych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2874",
+  "reason": "Zniekształcona nazwa kolumny",
+  "answers": [
+    {
+      "answer": "<span data-sheets-value=\"{\" 1\":2,\"2\":\"klient(id_klienta,=\"\" imiu0119,=\"\" nazwisko,=\"\" adres)nksiu0105u017cka(id_ksiu0104u017bki,=\"\" tytuu0142,=\"\" autor)nwypou017cyczenie(id_klienta,=\"\" id_ksiu0105u017cki,=\"\" data_wypou017cyczenia,=\"\" data_zwrotu)\"}\"=\"\" data-sheets-userformat=\"{\" 2\":513,\"3\":{\"1\":0},\"12\":0}\"=\"\">Klient(ID_KLIENTA, imię, nazwisko, adres)<br>Książka(ID_KSIĄŻKI, tytuł, autor)<br>Wypożyczenie(ID_KLIENTA, id_książki, data_wypożyczenia, data_zwrotu)</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;Klient(ID_KLIENTA, imiu0119, nazwisko, adres)nKsiu0105u017cka(ID_KSIu0104u017bKI, tytuu0142, autor)nWypou017cyczenie(ID_KLIENTA, ID_KSIu0104u017bKI, data_wypou017cyczenia, data_zwrotu)&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">Klient(ID_KLIENTA, imię, nazwisko, adres)<br>Książka(ID_KSIĄŻKI, tytuł, autor)<br>Wypożyczenie(ID_KLIENTA, ID_KSIĄŻKI, data_wypożyczenia, data_zwrotu)</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{\" 1\":2,\"2\":\"klient(id_klienta,=\"\" imiu0119,=\"\" nazwisko,=\"\" adres)nksiu0105u017cka(id_ksiu0104u017bki,=\"\" tytuu0142,=\"\" autor)nwypou017cyczenie(id_klienta,=\"\" id_c,=\"\" data_wypou017byczenia,=\"\" data_zwrotu)\"}\"=\"\" data-sheets-userformat=\"{\" 2\":513,\"3\":{\"1\":0},\"12\":0}\"=\"\">Klient(ID_KLIENTA, imię, nazwisko, adres)<br>Książka(ID_KSIĄŻKI, tytuł, autor)<br>Wypożyczenie(ID_KLIENTA, ID_KSIĄŻKI, DATA_WYPOŻYCZENIA, data_zwrotu)</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;Klient(ID_KLIENTA, imiu0119, nazwisko, adres)nKsiu0105u017cka(ID_KSIu0104u017bKI, tytuu0142, autor)nWypou017cyczenie(ID_KLIENTA, ID_KSIu0104u017bKI, DATA_WYPOu017bYCZENIA, DATA_ZWROTU)&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">Klient(ID_KLIENTA, imię, nazwisko, adres)<br>Książka(ID_KSIĄŻKI, tytuł, autor)<br>Wypożyczenie(ID_KLIENTA, ID_KSIĄŻKI, DATA_WYPOŻYCZENIA, DATA_ZWROTU)</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

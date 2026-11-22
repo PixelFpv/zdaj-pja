@@ -1,0 +1,26 @@
+{
+  "id": "z-15-159342df-7ad2-49ae-9ec8-a96eaecdd981",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Pojedyncza kopia zapasowa dotyczy zawsze jednej bazy danych.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeden plik może zawierać wiele kopii zapasowych różnych baz danych.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Kopia zapasowa bazy danych użytkownika nie zawiera uprawnień na poziomie obiektów",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Kopia zapasowa zawiera również obiekty takie jak procedury składowane czy wyzwalacze.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

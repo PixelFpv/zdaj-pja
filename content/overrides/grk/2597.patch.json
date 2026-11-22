@@ -1,0 +1,26 @@
+{
+  "id": "2597",
+  "reason": "C6500 (D65) to barwa biała, nie czarna",
+  "answers": [
+    {
+      "answer": "<span lang=\"PL\">w modelu HSV składowa nasycenia jest określana w stopniach&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w CIE xyz barwa uzyskana po zmieszaniu dwóch barw jest reprezentowana przez pkt będący na przedłużeniu odcinka łączącego punkty reprezentujące barwy składowe&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">barwa C6500 oznacza barwę czarną&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"PL\">w modelu CIE xyz reprezentowane są wszystkie barwy widzialne&nbsp;</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

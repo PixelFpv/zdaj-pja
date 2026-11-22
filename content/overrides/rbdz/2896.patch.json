@@ -1,0 +1,26 @@
+{
+  "id": "2896",
+  "reason": "Państwo ma wielu prezydentów w czasie, a prezydent kieruje jednym państwem",
+  "answers": [
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;wymagaju0105cym dodatkowej encji asocjacyjnej&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">wymagającym dodatkowej encji asocjacyjnej</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;jeden - wiele&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">jeden - wiele</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;wiele - wiele&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">wiele - wiele</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;wiele - jeden&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:513,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0}\">wiele - jeden</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

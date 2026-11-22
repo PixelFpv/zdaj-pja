@@ -1,0 +1,26 @@
+{
+  "id": "992",
+  "reason": "Synchronizacji zegarów wymaga slotted ALOHA (szczeliny czasowe), a nie 802.11 z RTS/CTS",
+  "answers": [
+    {
+      "answer": "Protokół 802.11 z rezerwacjami (DFWMAC-DCF z RTS/CTS)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "CSMA/CA",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "CSMA/CD",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Slotted Aloha",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

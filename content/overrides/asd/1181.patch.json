@@ -1,0 +1,21 @@
+{
+  "id": "1181",
+  "reason": "Złożoność obliczeniowa jest zawsze nie mniejsza od pamięciowej (por. 1178, 1182)",
+  "answers": [
+    {
+      "answer": "pierwsza jest (zawsze) gorsza od drugiej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pierwsza jest (zawsze) nie lepsza od drugiej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "mogą być sobie równe",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

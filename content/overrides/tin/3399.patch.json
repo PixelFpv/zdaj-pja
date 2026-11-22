@@ -1,0 +1,26 @@
+{
+  "id": "3399",
+  "reason": ":xyz to symbol, więc :xyz.class zwraca Symbol",
+  "answers": [
+    {
+      "answer": "klasę Method",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "klasę Symbol",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "błąd - literały w języku Ruby nie implementują metod",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "błąd - wyrażenie rozpoczęte dwukropkiem niezgodne ze składnią języka",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2025",
+  "reason": "Dwie opcje sklejone w jedną",
+  "answers": [
+    {
+      "answer": "less",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "twice as much",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "four times as much",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "more than 4 times as much",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "the same",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

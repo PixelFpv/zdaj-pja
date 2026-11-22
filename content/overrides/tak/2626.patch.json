@@ -1,0 +1,21 @@
+{
+  "id": "2626",
+  "reason": "2/5 = 0,(0110), a 1/10 = 0,0(0011)",
+  "answers": [
+    {
+      "answer": "2/5",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "1/10",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "4/5",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

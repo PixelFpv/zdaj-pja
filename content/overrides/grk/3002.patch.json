@@ -1,0 +1,21 @@
+{
+  "id": "3002",
+  "reason": "W rzucie ukośnym promienie są równoległe; rzut ortogonalny zachowuje długość tylko odcinków równoległych do rzutni",
+  "answers": [
+    {
+      "answer": "<p><span>w rzucie perspektywicznym istotna jest odległość obserwatora od ekranu&nbsp;</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>w rzutowaniu ortogonalnym odległość odcinków zawsze zostaje zachowana</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<p><span>w rzucie ukośnym promienie rzutujące przecinają się w jednym punkcie&nbsp;</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

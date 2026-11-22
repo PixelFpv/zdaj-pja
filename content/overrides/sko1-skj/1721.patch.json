@@ -1,0 +1,26 @@
+{
+  "id": "1721",
+  "reason": "Zamknięty port TCP odpowiada segmentem RST, a nie ICMP (por. 1873)",
+  "answers": [
+    {
+      "answer": "komputer, z którym chcemy nawiązać połączenie TCP, ma zamkniety wybrany przez nas port",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "komputer, do którego chcemy wysłać pakiet UDP, ma zamkniety wybrany przez nas port",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zatłoczoną sieć",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "komputer, z którym się chcemy skontaktować jest wyłączony",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

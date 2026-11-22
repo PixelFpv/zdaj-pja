@@ -1,0 +1,21 @@
+{
+  "id": "3382",
+  "reason": "Brak klucza: wariancja jest nieujemna",
+  "answers": [
+    {
+      "answer": "jest dodatnia,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "należy do zakresu [0,1],",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "jest nieujemna.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

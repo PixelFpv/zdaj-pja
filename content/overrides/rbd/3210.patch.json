@@ -1,0 +1,26 @@
+{
+  "id": "3210",
+  "reason": "Brak klucza: warunek NrKonta = NrKonta odrzuca wiersze z NULL",
+  "answers": [
+    {
+      "answer": "&nbsp;relacja Osoba",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "relacja pusta",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;instrukcja jest niepoprawna składniowo",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;zawsze podzbiór relacji z rekordów, gdzie NrKonta ma wartość nie będącą NULL",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

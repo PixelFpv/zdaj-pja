@@ -1,0 +1,27 @@
+{
+  "id": "2967",
+  "reason": "Dopisek w treści",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące konfiguracji typu \"log shipping\" w MS SQL Server:",
+  "answers": [
+    {
+      "answer": "w tej konfiguracji możliwa jest praca z zapasową bazą danych włącznie z aktualizacją&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "istnieje możliwość takiej konfiguracji, aby zapasowy serwer był zawsze w pełni zsynchronizowany z głównym&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "w tej konfiguracji możliwa jest praca z zapasową bazą danych, ale tylko do odczytu&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "może istnieć tylko jeden serwer zapasowy&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

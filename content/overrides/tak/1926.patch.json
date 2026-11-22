@@ -1,0 +1,26 @@
+{
+  "id": "1926",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "port USB",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "karte sieciową",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "stale lącze",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

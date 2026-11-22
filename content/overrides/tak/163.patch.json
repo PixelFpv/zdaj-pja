@@ -1,0 +1,21 @@
+{
+  "id": "163",
+  "reason": "Przy tej samej liczbie bitów system zmiennopozycyjny nie zwiększa liczby wartości ani dokładności w całym przedziale, tylko zakres",
+  "answers": [
+    {
+      "answer": "zwiększa liczbę reprezentowanych wartości",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwiększa dokładność w całym przedziale reprezentowalności",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "zwiększa zakres reprezentowalności",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

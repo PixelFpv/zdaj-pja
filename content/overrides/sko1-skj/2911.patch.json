@@ -1,0 +1,27 @@
+{
+  "id": "2911",
+  "reason": "Brak klucza: kabel kategorii 5 służy do 100BaseTX; literówki",
+  "question": "Kategoria 5. kabla UTP umożliwia stosowanie technologii",
+  "answers": [
+    {
+      "answer": "10Base2",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "10Base5",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "10BaseF",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "100BaseTX",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "z-04-e464ab22-fdee-4794-bd62-2458e3320e86",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Dla konta logowania (login) możemy bezpośrednio przypisać prawo SELECT do tabeli.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Dla użytkownika (user) możemy bezpośrednio przypisać prawo SELECT do tabeli",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Konto logowania (login) jest zawsze tworzone dla jednej bazy danych",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Użytkownik (user) jest zawsze tworzony dla jednej bazy danych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

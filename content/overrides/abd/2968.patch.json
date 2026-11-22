@@ -1,0 +1,27 @@
+{
+  "id": "2968",
+  "reason": "Brak klucza (por. 2973)",
+  "question": "Zaznacz poprawne stwierdzenia dotyczące opcji \"recovery model\" w MS SQL Server:",
+  "answers": [
+    {
+      "answer": "przy ustawieniu na \"simple\" wszystkie operacje będą zapisywane w dzienniku i przechowywane tam aż do wyczyszczenia dziennika&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ta opcja nie ma wpływu na rozmiar pliku z dziennikiem transakcji",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ustawienie \"simple\" pozwala zaoszczędzić miejsce na dysku&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "model \"full\" jest zalecany dla baz danych, w których zależy nam na bezpieczeństwie dancyh&nbsp;",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

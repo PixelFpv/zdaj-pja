@@ -1,0 +1,21 @@
+{
+  "id": "2747",
+  "reason": "Podział czasu nie przyspiesza obliczeń",
+  "answers": [
+    {
+      "answer": "allowing for data transfer in the selected time spans in the network",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "allowing for execution of multiple processes simultaneously by a single processor",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "allowing the computer to speed up the calculations",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

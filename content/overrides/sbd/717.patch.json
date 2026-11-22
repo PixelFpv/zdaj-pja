@@ -1,0 +1,26 @@
+{
+  "id": "717",
+  "reason": "Literówka",
+  "answers": [
+    {
+      "answer": "SELECT job, AVG(sal) FROM emp GROUP BY job HAVING AVG (sal) &gt; =3000;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT job, AVG(sal) FROM emp HAVING AVG (sal) &gt; =3000 GROUP BY job;",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT job, AVG(sal) FROM emp GROUP BY job WHERE AVG (sal) &gt; =3000;",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SELECT job, AVG(sal) FROM emp WHERE AVG (sal) &gt; =3000 GROUP BY job;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

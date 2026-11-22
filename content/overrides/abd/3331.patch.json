@@ -1,0 +1,26 @@
+{
+  "id": "3331",
+  "reason": "Brak klucza: poprawne są wersje z RETURNS void i DECLARE przed BEGIN",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p>CREATE OR REPLACE FUNCTION public.dodaj(<br> &nbsp; &nbsp; firstname text,<br> &nbsp; &nbsp; lastname text,<br> &nbsp; &nbsp; address text)<br> &nbsp; RETURNS void AS<br> $BODY$<br> DECLARE avg_sal numeric;<br> BEGIN<br> avg_sal:=(SELECT COALESCE(AVG(Salary),0) FROM Client);<br> INSERT INTO Client (FirstName, LastName, Address, Salary) VALUES(FirstName, LastName, Address, avg_sal);<br> END;<br> $BODY$<br> &nbsp; LANGUAGE plpgsql VOLATILE<br> &nbsp; COST 100;</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>CREATE OR REPLACE FUNCTION public.dodaj(<br> &nbsp; &nbsp; firstname text,<br> &nbsp; &nbsp; lastname text,<br> &nbsp; &nbsp; address text)<br> $BODY$<br> DECLARE avg_sal numeric:=(SELECT COALESCE(AVG(Salary),0) FROM Client);<br> BEGIN<br> INSERT INTO Client (FirstName, LastName, Address, Salary) VALUES(FirstName, LastName, Address, avg_sal);<br> END;<br> $BODY$<br> &nbsp; LANGUAGE plpgsql VOLATILE<br> &nbsp; COST 100;</p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>CREATE OR REPLACE FUNCTION public.dodaj(<br> &nbsp; &nbsp; firstname text,<br> &nbsp; &nbsp; lastname text,<br> &nbsp; &nbsp; address text)<br> &nbsp; RETURNS void AS</p>\n<p>&nbsp;</p>\n<p>$BODY$<br> BEGIN<br> DECLARE avg_sal numeric:=(SELECT COALESCE(AVG(Salary),0) FROM Client);<br> INSERT INTO Client (FirstName, LastName, Address, Salary) VALUES(FirstName, LastName, Address, avg_sal);<br> END;<br> $BODY$<br> &nbsp; LANGUAGE plpgsql VOLATILE<br> &nbsp; COST 100;</p>\n<p>&nbsp;</p>\n<p></p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p>CREATE OR REPLACE FUNCTION public.dodaj(<br> &nbsp; &nbsp; firstname text,<br> &nbsp; &nbsp; lastname text,<br> &nbsp; &nbsp; address text)<br> &nbsp; RETURNS void AS<br> $BODY$<br> DECLARE avg_sal numeric:=(SELECT COALESCE(AVG(Salary),0) FROM Client);<br> BEGIN<br> INSERT INTO Client (FirstName, LastName, Address, Salary) VALUES(FirstName, LastName, Address, avg_sal);<br> END;<br> $BODY$<br> &nbsp; LANGUAGE plpgsql VOLATILE<br> &nbsp; COST 100;</p>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

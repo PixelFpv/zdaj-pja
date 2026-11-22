@@ -1,0 +1,26 @@
+{
+  "id": "2734",
+  "reason": "Brak klucza; zbędny dopisek",
+  "answers": [
+    {
+      "answer": "<span lang=\"EN-US\">the arguments are represented exactly</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span lang=\"EN-US\">the result will be exact</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Odpowi<span>the result wouldn’t have to be rounded</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "none of the above",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

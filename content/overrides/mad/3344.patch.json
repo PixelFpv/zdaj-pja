@@ -1,0 +1,21 @@
+{
+  "id": "3344",
+  "reason": "Brak klucza: wiemy tylko, że istnieje wysoki nieinteligentny, więc o inteligencji nie da się wnioskować ze wzrostu",
+  "answers": [
+    {
+      "answer": "Niscy ludzie są inteligentni",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wysocy ludzie nie są inteligentni",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Wzrost nie pozwala na jednoznaczne wnioskowanie o inteligencji",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

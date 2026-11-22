@@ -1,0 +1,26 @@
+{
+  "id": "3291",
+  "reason": "Gdy start testów wyznacza koniec planowania (just-in-time), jest to zależność SF",
+  "answers": [
+    {
+      "answer": "FS",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SF",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "SS",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "FF",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

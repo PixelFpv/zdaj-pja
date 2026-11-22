@@ -1,0 +1,26 @@
+{
+  "id": "3606",
+  "reason": "Podzielność w Z nie jest antysymetryczna: -2 | 2 i 2 | -2",
+  "answers": [
+    {
+      "answer": "Niech r będzie relacją określoną w zbiorze {0, 1, 2, 3}, taką że r={(0, 1), (1, 2), (2, 3)}. Wówczas r jest relacją porządku liniowego.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Niech r będzie relacją określoną w zbiorze wszystkich podzbiorów zbioru liczb naturalnych, taką że A r B wttw A jest podzbiorem B. Wówczas r jest relacją porządku częściowego.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Niech r będzie relacją określoną w zbiorze liczb całkowitych, taką że a r b wttw a | b. Wówczas r jest relacją antysymetryczną.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Niech r będzie relacją określoną w zbiorze liczb naturalnych dodatnich, taką że a r b wttw a | b. Wówczas r jest relacją porządku liniowego.</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

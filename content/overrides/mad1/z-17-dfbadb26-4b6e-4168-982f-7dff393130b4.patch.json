@@ -1,0 +1,21 @@
+{
+  "id": "z-17-dfbadb26-4b6e-4168-982f-7dff393130b4",
+  "reason": "Odpowiedzi 2 i 3 identyczne z różnym kluczem; {1} nie jest najmniejszy, a {1,2,3,4} nie należy do A",
+  "answers": [
+    {
+      "answer": "Kresem górnym zbioru {{1, 2, 4}, {2, 3, 4}} jest zbiór {1, 2, 3, 4}.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Elementem najmniejszym w tym zbiorze jest {1}.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

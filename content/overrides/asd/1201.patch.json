@@ -1,0 +1,21 @@
+{
+  "id": "1201",
+  "reason": "Brak klucza; twórców było dwóch",
+  "answers": [
+    {
+      "answer": "nazwy uniwersyteckiej ligi siatkówki, której pasjonatami byli jej twórcy",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pierwszych liter angielskiego skrótu opisującego najważniejszą cechę tej struktury",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pierwszych liter nazwisk twórców tej metody (Adelson-Velski i Landis)",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

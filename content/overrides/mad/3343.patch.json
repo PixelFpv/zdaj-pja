@@ -1,0 +1,21 @@
+{
+  "id": "3343",
+  "reason": "Brak klucza: zbiór liczb pierwszych jest przeliczalny",
+  "answers": [
+    {
+      "answer": "R",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Zbiór liczb pierwszych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "{1,5,2,6}",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

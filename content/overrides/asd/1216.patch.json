@@ -1,0 +1,26 @@
+{
+  "id": "1216",
+  "reason": "Częściowa poprawność nie obejmuje własności stopu, za to wymaga kroku indukcyjnego niezmiennika",
+  "answers": [
+    {
+      "answer": "własność stopu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "krok indukcyjny",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "czy niezmiennik pętli jest prawdziwy po wejściu do pętli dla danych spełniających warunek początkowy",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "czy niezmiennik pętli jest prawdziwy po wejściu do pętli dla każdych danych wejściowych",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3326",
+  "reason": "Brak klucza: funkcja wyzwalacza zwraca NULL albo wiersz o strukturze tabeli",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p><span><span><span><span><span><span><span><span>Z wyzwalacza musimy zwracać zmienną wierszową, której struktura będzie dokładnie taka sama jak struktura wiersza tabeli na której uruchomiliśmy wyzwalacz.</span></span></span></span></span></span></span></span></p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<table width=\"665\" cellspacing=\"0\" cellpadding=\"2\"><colgroup><col width=\"661\"> </colgroup>\n<tbody>\n<tr>\n<td width=\"661\">\n<p>Z wyzwalacza musimy zwracać wartość NULL lub zmienną wierszową, której struktura będzie dokładnie taka sama jak struktura wiersza tabeli na której uruchomiliśmy wyzwalacz.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span><span><span><span><span><span><span><span>Z wyzwalacza musimy zwracać wartość NULL.</span></span></span></span></span></span></span></span></p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span><span><span><span><span><span><span><span>Z wyzwalacza możemy zwrócić dowolną wartość (INT, VARCHAR, ...)</span></span></span></span></span></span></span></span></p>\n<p></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

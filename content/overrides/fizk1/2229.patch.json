@@ -1,0 +1,21 @@
+{
+  "id": "2229",
+  "reason": "Większe naprężenie zwiększa prędkość fali, więc przy tej samej częstotliwości długość fali rośnie",
+  "answers": [
+    {
+      "answer": "zmaleje",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pozostanie taka sama",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "wzrośnie",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

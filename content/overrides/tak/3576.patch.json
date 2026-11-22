@@ -1,0 +1,16 @@
+{
+  "id": "3576",
+  "reason": "Powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "<span>zaprojektowana przez Charlesa Babbage’a maszyna analityczna</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>zaprojektowana przez Farkkasa von Kempelena maszyna grająca w szachy</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

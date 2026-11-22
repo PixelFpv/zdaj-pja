@@ -1,0 +1,21 @@
+{
+  "id": "z-12-1082d416-b7c8-471d-a99e-85b2a62853da",
+  "reason": "Brak klucza: wszystkie trzy obiegi są poprawne (por. 3511)",
+  "answers": [
+    {
+      "answer": "Obieg prefiksowy d lewo-prawo daje kolejno 5 2 4 9 6 7 15",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Obieg postfiksowy d lewo-prawo daje kolejno 4 2 7 6 15 9 5",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Obieg infiksowy d prawo-lewo daje kolejno 15 9 7 6 5 4 2",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

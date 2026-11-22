@@ -1,0 +1,27 @@
+{
+  "id": "2082",
+  "reason": "Zbędny dopisek „Treść pytania” w treści",
+  "question": "If a virtual image is formed along the principal axis 10.0 cm from a concave mirror with the focal length 15.0 cm, what is the object distance from the mirror?",
+  "answers": [
+    {
+      "answer": "30.0 cm",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "10.0 cm",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "12.4 cm",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "6.0 cm",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2150",
+  "reason": "Usunięto „??” z odpowiedzi",
+  "answers": [
+    {
+      "answer": "Servlet",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>&nbsp;&nbsp;</span><span lang=\"\\&quot;EN-US\\&quot;\">Strona JSP</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>Komponent Entity Bean</span><span>&nbsp;</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>&nbsp;</span><span>Adapter JDBC</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

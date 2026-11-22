@@ -1,0 +1,26 @@
+{
+  "id": "2385",
+  "reason": "Brak klucza (por. 727)",
+  "answers": [
+    {
+      "answer": "<span>rodzaj procedury</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>typ zmiennej</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<table>\n<tbody>\n<tr>\n<td>obszar roboczy używany do wykonania instrukcji SQL</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>narzędzie do podnoszenia wyjątków</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

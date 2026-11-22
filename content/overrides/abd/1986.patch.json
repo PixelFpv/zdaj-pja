@@ -1,0 +1,26 @@
+{
+  "id": "1986",
+  "reason": "Brak klucza: kopia zawiera uprawnienia do obiektów, reszta prawdziwa (por. 1747)",
+  "answers": [
+    {
+      "answer": "Pojedyncza kopia zapasowa dotyczy zawsze jednej bazy danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeden plik może zawierać klika kopii zapasowych danej bazy z różnych punktów w czasie",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Jeden plik może zawierać wiele kopii zapasowych różnych baz danych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Kopia zapasowa bazy danych użytkownika nie zawiera uprawnień na poziomie obiektów",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

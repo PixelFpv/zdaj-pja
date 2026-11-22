@@ -1,0 +1,26 @@
+{
+  "id": "815",
+  "reason": "Indeks haszowany obsługuje zapytania równościowe, nie daje uporządkowania",
+  "answers": [
+    {
+      "answer": "możliwość wypisywania pozycji danych w kolejności uporządkowanej względem wartości klucza wyszukiwania,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "realizację zapytań równościowych względem wartości klucza wyszukiwania,",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "realizację zapytań zakresowych względem wartości klucza wyszukiwania,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "aktualizację wartości klucza wyszukiwania.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

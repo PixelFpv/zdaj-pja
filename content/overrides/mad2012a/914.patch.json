@@ -1,0 +1,26 @@
+{
+  "id": "914",
+  "reason": "Brak klucza: relacja nie jest antysymetryczna, zwrotna ani przechodnia",
+  "answers": [
+    {
+      "answer": "r jest relacją antysymetryczną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją zwrotną",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "r jest relacją przechodnia",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "żadne z powyższych",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

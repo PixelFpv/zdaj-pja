@@ -1,0 +1,26 @@
+{
+  "id": "z-13-316a3e87-45b8-4a87-be3d-9b9f83cb63ce",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "Najpierw pełny z weekendu, następnie wszystkie po kolei kopie dziennika transakcji wykonane po pełnym.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Najpierw pełny z weekendu, a następnie log ze środy z godz. 12:00.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Nie da się odtworzyć tej bazy, gdyż brakuje kopii różnicowej.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Najpierw pełny, a następnie wszystkie logi wykonane od ostatniego restartu serwera.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

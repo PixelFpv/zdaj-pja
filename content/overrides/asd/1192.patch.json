@@ -1,0 +1,26 @@
+{
+  "id": "1192",
+  "reason": "W grafie pełnym listy incydencji mają rozmiar Θ(n²), nie Θ(n); powtórzona odpowiedź",
+  "answers": [
+    {
+      "answer": "rozmiar tablicy list incydencji grafu G jest rzędu ?(n2)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "rozmiar macierzy sąsiedztwa grafu G jest rzędu ?(n2)",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "rozmiar macierzy sąsiedztwa grafu G jest rzędu ?(n)",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "rozmiar tablicy list incydencji grafu G jest rzędu ?(n)",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

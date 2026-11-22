@@ -1,0 +1,26 @@
+{
+  "id": "788",
+  "reason": "Serwlet łączy się z bazą przez JDBC",
+  "answers": [
+    {
+      "answer": "serwer WWW Apache",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "protokół HTTP",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "powiązania bazodanowe,",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "powiązania JDBC.",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3457",
+  "reason": "Pamięć wirtualna rozszerza pamięć operacyjną o dysk",
+  "answers": [
+    {
+      "answer": "oprogramowanie rzeczywistości wirtualnej",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "korzystanie z zewnętrznych nośników pamięci w celu rozszerzenia pamięci operacyjnej",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "używanie większej ilości pamięci, niż się faktycznie mieści w RAM",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

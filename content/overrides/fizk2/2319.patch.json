@@ -1,0 +1,21 @@
+{
+  "id": "2319",
+  "reason": "Moment pędu zachowany, moment bezwładności maleje, więc prędkość kątowa rośnie",
+  "answers": [
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>zmaleje</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>wzrośnie</span></p>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "&nbsp;<p></p>\n<p><span>pozostanie bez zmian</span></p>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

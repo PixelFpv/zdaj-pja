@@ -1,0 +1,26 @@
+{
+  "id": "1942",
+  "reason": "Brak poprawnej odpowiedzi (por. 122)",
+  "answers": [
+    {
+      "answer": "Każda zmiana paramterów powierzchni płyty kompaktowej jest nieodwracalna",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Interferencja nowonagrywalnych bitów ze starymi spowodowałaby zbyt wysoki poziom szumu",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Bity są tak gęsto upakowane, że zmiana jednego spowodowałaby kaskadę dalszych zmian",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "powierzchnia płyty ulega nieodwracalnemu uszkodzeniu termicznemu",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3459",
+  "reason": "Brak klucza: notacja O definiuje klasę funkcji i daje ograniczenie górne",
+  "answers": [
+    {
+      "answer": "definiuje nieskończoną klasę funkcji ze zbioru liczb naturalnych w zbiór liczb rzeczywistych nieujemnych",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pozwala uprościć obliczenia złożoności przez podanie asypmtotycznego ograniczenia dolnego",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "definiuje konkretną funkcje ze zbioru liczb naturalnych w zbiór liczb rzeczywistych nieujemnych&nbsp;",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

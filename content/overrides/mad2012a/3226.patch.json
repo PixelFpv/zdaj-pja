@@ -1,0 +1,21 @@
+{
+  "id": "3226",
+  "reason": "Brak klucza",
+  "answers": [
+    {
+      "answer": "<span>|A x B| =|A|.|B|</span>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>|A / (</span><span>backslash</span><span>) B|=|A|-|B|</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>|A⊕B|=|A|+|B|-2|A∩B|</span>",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

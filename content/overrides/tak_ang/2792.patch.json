@@ -1,0 +1,26 @@
+{
+  "id": "2792",
+  "reason": "Brak poprawnej odpowiedzi",
+  "answers": [
+    {
+      "answer": "impress lady Lovelace",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "ably add and subtract mechanically",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "be able to find the solution to any function, not only polynomial",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "tabulate values of polynomials approximating known functions",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

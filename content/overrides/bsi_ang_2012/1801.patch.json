@@ -1,0 +1,26 @@
+{
+  "id": "1801",
+  "reason": "Podpis nie potwierdza nazwy odbiorcy (por. 1732)",
+  "answers": [
+    {
+      "answer": "assure the name of the recipient.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "verify the sender by the recipient.",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "encipher the message.",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "hide message contents.",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

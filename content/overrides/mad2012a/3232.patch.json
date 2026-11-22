@@ -1,0 +1,26 @@
+{
+  "id": "3232",
+  "reason": "Brak poprawnej odpowiedzi: 2n razy 5 to 10n",
+  "answers": [
+    {
+      "answer": "10n<sup>2</sup>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "5<sup>2n</sup>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "5n",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "10n",
+      "correct": true,
+      "isMarkdown": false
+    }
+  ]
+}

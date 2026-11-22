@@ -1,0 +1,26 @@
+{
+  "id": "789",
+  "reason": "HttpServletRequest i HttpServletResponse to klasy (parametry), a nie metody",
+  "answers": [
+    {
+      "answer": "doGet",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "doPost",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "HttpServletRequest",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "HttpServletResponse",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

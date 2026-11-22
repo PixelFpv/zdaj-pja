@@ -1,0 +1,26 @@
+{
+  "id": "2040",
+  "reason": "Bateria odpowiada pompie, która dostarcza energii",
+  "answers": [
+    {
+      "answer": "pipes which carry the water through the water circuit",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "pump which supplies energy to move the water from the ground to a high elevation",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "the people which flow from the top of the water ride to the bottom of the water ride",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "the rate at which water is pumped onto the slide",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

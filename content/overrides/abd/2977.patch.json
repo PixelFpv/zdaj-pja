@@ -1,0 +1,22 @@
+{
+  "id": "2977",
+  "reason": "Brak klucza: domyślna rola to postgres",
+  "question": "Zaznacz prawdziwe zdanie dotyczące PostgreSQL:",
+  "answers": [
+    {
+      "answer": "Rola postgresql jest domyślna",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Rola postgres jest domyślna",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "Rola admin jest domyślna",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}

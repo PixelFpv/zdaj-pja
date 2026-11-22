@@ -1,0 +1,21 @@
+{
+  "id": "2392",
+  "reason": "Brak klucza (por. 859)",
+  "answers": [
+    {
+      "answer": "<span>zawsze</span>",
+      "correct": false,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<table>\n<tbody>\n<tr>\n<td>czasem</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>",
+      "correct": true,
+      "isMarkdown": false
+    },
+    {
+      "answer": "<span>nigdy</span>",
+      "correct": false,
+      "isMarkdown": false
+    }
+  ]
+}
