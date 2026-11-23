@@ -2,6 +2,7 @@ import { ChevronLeft, ChevronRight, Shuffle } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CardBack, CardFront, Message, ProgressBar, useKeys } from '../components/Common';
+import { buzz, useSwipe } from '../components/useSwipe';
 import { useI18n } from '../i18n';
 import { shuffle } from '../lib/text';
 import { countStudied } from '../store';
@@ -17,15 +18,25 @@ export function Flashcards({ pool, backTo }: ModeProps) {
 
   const done = index >= deck.length;
   const card = deck[index];
+  const upcoming = deck[index + 1];
+  const knownCount = Object.values(known).filter(Boolean).length;
 
   const go = (next: number) => {
     setFlipped(false);
     setIndex(Math.max(0, next));
   };
+  const swipe = useSwipe(index, (direction) => mark(direction > 0));
+  // Throw the card right (know) or left (not yet), then deal the next one.
   const mark = (value: boolean) => {
-    setKnown({ ...known, [card.id]: value });
+    if (!swipe.flyOut(value ? 1 : -1, () => go(index + 1))) return;
+    buzz(value ? 12 : 20);
+    setKnown((k) => ({ ...k, [card.id]: value }));
     countStudied();
-    go(index + 1);
+  };
+  const flip = () => {
+    if (swipe.consumeDrag()) return;
+    buzz(6);
+    setFlipped((f) => !f);
   };
   const restart = (cards: Card[]) => {
     setDeck(shuffle(cards));
@@ -37,6 +48,7 @@ export function Flashcards({ pool, backTo }: ModeProps) {
     if (done) return;
     if (e.code === 'Space') {
       e.preventDefault();
+      buzz(6);
       setFlipped((f) => !f);
     } else if (e.key === 'ArrowRight') go(Math.min(index + 1, deck.length - 1));
     else if (e.key === 'ArrowLeft') go(index - 1);
@@ -61,15 +73,28 @@ export function Flashcards({ pool, backTo }: ModeProps) {
       <div className="study-bar">
         <span className="muted">{t('study.progress', { a: index + 1, b: deck.length })}</span>
         <ProgressBar value={index} max={deck.length} />
+        <span key={knownCount} className={`tally ${knownCount ? 'pop' : ''}`} title={t('flash.result', { a: knownCount, b: deck.length })}>✓ {knownCount}</span>
         <button type="button" className="icon-btn" onClick={() => restart(deck)} title={t('flash.shuffle')} aria-label={t('flash.shuffle')}><Shuffle size={16} aria-hidden /></button>
       </div>
-      <button type="button" className={`flip ${flipped ? 'flipped' : ''}`} onClick={() => setFlipped(!flipped)} aria-label={t('flash.flip')}>
-        <span className="flip-inner">
-          <span className="flip-face front"><span className="flip-content"><CardFront card={card} /></span></span>
-          <span className="flip-face back"><span className="flip-content"><CardBack card={card} fixLink={false} /></span></span>
-        </span>
-      </button>
-      <p className="hint">{t('flash.hint')}</p>
+      <div className="deck" ref={swipe.deck}>
+        {upcoming && (
+          <div key={index + 1} className="flip-face deck-next" aria-hidden="true">
+            <span className="flip-content"><CardFront card={upcoming} /></span>
+          </div>
+        )}
+        {/* Keyed so a new card starts face up instead of flipping back and showing its answer. */}
+        <button key={index} type="button" className={`flip swipe ${flipped ? 'flipped' : ''}`} onClick={flip} aria-label={t('flash.flip')} {...swipe.handlers}>
+          <span className="swipe-tint" aria-hidden="true" />
+          <span className="swipe-stamp true" aria-hidden="true">{t('flash.know')}</span>
+          <span className="swipe-stamp false" aria-hidden="true">{t('flash.dontKnow')}</span>
+          <span className="flip-inner">
+            <span className="flip-face front"><span className="flip-content"><CardFront card={card} /></span></span>
+            <span className="flip-face back"><span className="flip-content"><CardBack card={card} fixLink={false} /></span></span>
+          </span>
+        </button>
+      </div>
+      <p className="hint touch-only">{t('flash.swipe')}</p>
+      <p className="hint no-touch">{t('flash.hint')}</p>
       <div className="row center">
         <button type="button" className="icon-btn big" disabled={index === 0} onClick={() => go(index - 1)} aria-label={t('common.prev')}><ChevronLeft aria-hidden /></button>
         <button type="button" className="btn bad" onClick={() => mark(false)}>{t('flash.dontKnow')}</button>
